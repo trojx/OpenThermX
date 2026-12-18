@@ -1,0 +1,30 @@
+{
+  "retrieved_UTC": "2026-12-17T06:33:31.737759+00:00",
+  "endpoint": "https://www.jlc-smt.com/api/smtComponentOrder/componentSearchController/selectPasteComponentList",
+  "queries": {
+    "GRM21BR71H104KA01L": {
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "CL21B105KBFNNNE": {
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "0805W8F1002T5E": {
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "CL31A226KAHNNNE": {
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "0805W8F3302T5E": {
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "0805W8F2202T5E": {
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "CC0805KRX7R9BB104": {
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "ZMM4V7": {
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    }
+  }
+}

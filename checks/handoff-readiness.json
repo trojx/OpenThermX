@@ -1,0 +1,29 @@
+{
+  "baseline": "V5-source-based-36",
+  "approved_implementation_inputs_valid": true,
+  "approved_BOM_and_logical_parts": 36,
+  "SMT_top_target": 34,
+  "THT_or_mixed": 2,
+  "free_fee_snapshot_positions": 31,
+  "procurement_pin_and_source_GPIO_contracts_match": true,
+  "legacy_prepare_gate_disabled": true,
+  "input_integrity": {
+    "files": 13,
+    "unchanged": true,
+    "mismatches": []
+  },
+  "legacy_CAD_and_generators_preserved": {
+    "files": 70,
+    "unchanged": true,
+    "mismatches": []
+  },
+  "protected_older_files": {
+    "files": 541,
+    "unchanged": true,
+    "mismatches": []
+  },
+  "broken_local_links": [],
+  "CAD_generators_ready_without_adaptation": true,
+  "new_36_part_CAD_ERC_DRC_performed": true,
+  "new_36_part_native_epro2_generated": true
+}

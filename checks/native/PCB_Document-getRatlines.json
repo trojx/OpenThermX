@@ -1,0 +1,45 @@
+{
+  "title": "分页读取飞线",
+  "remarks": "纯只读：不写入选区，也不触发界面事件\n\nADD since EDA v4.1.93",
+  "visibility": "beta",
+  "params": [
+    {
+      "name": "options",
+      "type": "IPCB_RatlineQueryOptions",
+      "description": "查询参数",
+      "required": false,
+      "inlineType": {
+        "type": "object",
+        "properties": {
+          "net": {
+            "type": "string",
+            "x-tsType": "string",
+            "x-itemType": "property",
+            "$comment": "网络名称过滤"
+          },
+          "cursor": {
+            "type": "string",
+            "x-tsType": "string",
+            "x-itemType": "property",
+            "$comment": "分页游标"
+          },
+          "limit": {
+            "type": "number",
+            "x-tsType": "number",
+            "x-itemType": "property",
+            "$comment": "单页数量上限，默认 `200`"
+          }
+        },
+        "required": [],
+        "additionalProperties": false,
+        "x-visibility": "public",
+        "$comment": "飞线查询入参"
+      }
+    }
+  ],
+  "returns": {
+    "type": "{ items: Array<IPCB_Ratline>; nextCursor?: string; hasMore: boolean; total?: number }",
+    "description": "飞线分页结果"
+  },
+  "isAsync": true
+}

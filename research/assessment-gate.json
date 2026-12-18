@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-17",
+  "status": "superseded_by_user_approved_36_part_source_baseline",
+  "assessment_complete_before_CAD": false,
+  "parts": 36,
+  "legacy_47_part_generator_authorized": false,
+  "current_state": "../design-state.json",
+  "handoff": "../IMPLEMENTATION-HANDOFF.md",
+  "archived_original": "archive/47-draft-handoff/assessment-gate.json",
+  "reason": "Old prepare.py reads 47-part assessment inputs; it must be adapted before generation."
+}

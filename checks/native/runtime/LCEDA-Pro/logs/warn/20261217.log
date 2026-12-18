@@ -1,0 +1,238 @@
+[2026-12-17 15:45:32] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 15:46:22] [ERROR] [SERVER] [X-LC-ID-5vq+di8oekLCAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:23] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 15:46:23] [ERROR] [SERVER] [X-LC-ID-JHbSdi8oekKSAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 15:46:23] [ERROR] [SERVER] [X-LC-ID-1Cbidi8oekKuAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:23] [ERROR] [SERVER] [X-LC-ID-X/v5di8oekJKAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:26] [WARN] [SERVER] [X-LC-ID-k2twdy8oekLXAA==] lockFile failed: ENOENT: no such file or directory, open '/tmp/v5-native-bs2ixx5q/OTGateway-V5/eprj3-intro.md'
+[2026-12-17 15:46:27] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 15:46:27] [ERROR] [SERVER] [X-LC-ID-KG3edy8oekJ+AA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 15:46:27] [ERROR] [SERVER] [X-LC-ID-k9zvdy8oekIWAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:31] [ERROR] [SERVER] [X-LC-ID-yoZMeC8oekITAA==] device not found cda41f0ea8bd420984ec1e9f774e8634
+[2026-12-17 15:46:31] [ERROR] [SERVER] [X-LC-ID-yoZMeC8oekITAA==] device not found b43e1a864f5942df8ac8e290dacd10a3
+[2026-12-17 15:46:32] [WARN] [INIT] auto clear log: /work/LCEDA-Pro/logs
+[2026-12-17 15:46:37] [ERROR] [SERVER] [X-LC-ID-vIhtei8oekJDAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:37] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 15:46:37] [ERROR] [SERVER] [X-LC-ID-VZZwei8oekKWAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 15:46:38] [ERROR] [SERVER] [X-LC-ID-Dqh3ei8oekLoAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:39] [ERROR] [SERVER] [X-LC-ID-c2brei8oekKUAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:40] [ERROR] [SERVER] [X-LC-ID-i/Hwei8oekJrAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:41] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 15:46:41] [ERROR] [SERVER] [X-LC-ID-StZFey8oekIyAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 15:46:42] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 15:46:42] [ERROR] [SERVER] [X-LC-ID-/EuQey8oekKoAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 15:46:45] [ERROR] [SERVER] [X-LC-ID-7tvOey8oekItAA==] device not found cda41f0ea8bd420984ec1e9f774e8634
+[2026-12-17 15:46:45] [ERROR] [SERVER] [X-LC-ID-7tvOey8oekItAA==] device not found b43e1a864f5942df8ac8e290dacd10a3
+[2026-12-17 15:46:49] [ERROR] [SERVER] [X-LC-ID-t6xOfS8oekJWAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:53] [ERROR] [SERVER] [X-LC-ID-A0g8fi8oekJtAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:46:55] [ERROR] [SERVER] [X-LC-ID-WkGZfi8oekK5AA==] path 错误: undefined
+[2026-12-17 15:46:55] [ERROR] [SERVER] [X-LC-ID-WkGZfi8oekK5AA==] json api /api/v5/components/L0805" {}
+[2026-12-17 15:46:55] [ERROR] [SERVER] [X-LC-ID-/LSgfi8oekJ5AA==] path 错误: undefined
+[2026-12-17 15:46:55] [ERROR] [SERVER] [X-LC-ID-/LSgfi8oekJ5AA==] json api /api/v5/components/L1206" {}
+[2026-12-17 15:47:07] [ERROR] [SERVER] [X-LC-ID-WGCqgS8oekIdAA==] json api /api/v5/components/basicLibraryFootprintPreview" {}
+[2026-12-17 15:47:14] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 15:47:14] [ERROR] [SERVER] [X-LC-ID-++lngy8oekLOAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 15:49:42] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 15:52:35] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 15:53:26] [ERROR] [SERVER] [X-LC-ID-ZRNL3i8oekKWAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:27] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 15:53:27] [ERROR] [SERVER] [X-LC-ID-xvlO3i8oekL6AA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 15:53:27] [ERROR] [SERVER] [X-LC-ID-1N9Z3i8oekI0AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:28] [ERROR] [SERVER] [X-LC-ID-+7nA3i8oekL8AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:28] [ERROR] [SERVER] [X-LC-ID-FIXB3i8oekKdAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:28] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 15:53:28] [ERROR] [SERVER] [X-LC-ID-CCHE3i8oekKzAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 15:53:29] [WARN] [SERVER] [X-LC-ID-7K7m3i8oekJiAA==] lockFile failed: ENOENT: no such file or directory, open '/tmp/v5-native-932x1t9q/OTGateway-V5/eprj3-intro.md'
+[2026-12-17 15:53:30] [ERROR] [SERVER] [X-LC-ID-P50X3y8oekIJAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:32] [ERROR] [SERVER] [X-LC-ID-e/sZ3y8oekKuAA==] device not found cda41f0ea8bd420984ec1e9f774e8634
+[2026-12-17 15:53:32] [ERROR] [SERVER] [X-LC-ID-e/sZ3y8oekKuAA==] device not found b43e1a864f5942df8ac8e290dacd10a3
+[2026-12-17 15:53:32] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 15:53:32] [ERROR] [SERVER] [X-LC-ID-6OKP3y8oekLGAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 15:53:35] [WARN] [INIT] auto clear log: /work/LCEDA-Pro/logs
+[2026-12-17 15:53:40] [ERROR] [SERVER] [X-LC-ID-lj+H4S8oekLdAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:40] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 15:53:40] [ERROR] [SERVER] [X-LC-ID-wdOI4S8oekKxAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 15:53:40] [ERROR] [SERVER] [X-LC-ID-SCSQ4S8oekIdAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:42] [ERROR] [SERVER] [X-LC-ID-Ijn44S8oekL7AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:42] [ERROR] [SERVER] [X-LC-ID-o4L44S8oekI9AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:46] [ERROR] [SERVER] [X-LC-ID-gzKs4i8oekIYAA==] device not found cda41f0ea8bd420984ec1e9f774e8634
+[2026-12-17 15:53:46] [ERROR] [SERVER] [X-LC-ID-gzKs4i8oekIYAA==] device not found b43e1a864f5942df8ac8e290dacd10a3
+[2026-12-17 15:53:46] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 15:53:46] [ERROR] [SERVER] [X-LC-ID-MEAi4y8oekKrAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 15:53:50] [ERROR] [SERVER] [X-LC-ID-/T4e5C8oekK/AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:54] [ERROR] [SERVER] [X-LC-ID-UwIc5S8oekLxAA==] path 错误: undefined
+[2026-12-17 15:53:54] [ERROR] [SERVER] [X-LC-ID-UwIc5S8oekLxAA==] json api /api/v5/components/HDR-TH_2P-P2.54-V-M-1" {}
+[2026-12-17 15:53:55] [ERROR] [SERVER] [X-LC-ID-koVB5S8oekIPAA==] path 错误: undefined
+[2026-12-17 15:53:55] [ERROR] [SERVER] [X-LC-ID-koVB5S8oekIPAA==] json api /api/v5/components/HDR-TH_5P-P2.54-V-M" {}
+[2026-12-17 15:53:55] [ERROR] [SERVER] [X-LC-ID-Fw9N5S8oekLYAA==] path 错误: undefined
+[2026-12-17 15:53:55] [ERROR] [SERVER] [X-LC-ID-Fw9N5S8oekLYAA==] json api /api/v5/components/HDR-TH_6P-P2.54-V-M-1" {}
+[2026-12-17 15:53:56] [ERROR] [SERVER] [X-LC-ID-R4li5S8oekL4AA==] path 错误: undefined
+[2026-12-17 15:53:56] [ERROR] [SERVER] [X-LC-ID-R4li5S8oekL4AA==] json api /api/v5/components/HDR-TH_8P-P2.54-V-M" {}
+[2026-12-17 15:53:56] [ERROR] [SERVER] [X-LC-ID-YNdw5S8oekJ8AA==] path 错误: undefined
+[2026-12-17 15:53:56] [ERROR] [SERVER] [X-LC-ID-YNdw5S8oekJ8AA==] json api /api/v5/components/HDR-TH_10P-P2.54-V-M-1" {}
+[2026-12-17 15:53:56] [ERROR] [SERVER] [X-LC-ID-mxt75S8oekJnAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-tODi5S8oekJ/AA==] path 错误: undefined
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-tODi5S8oekJ/AA==] json api /api/v5/components/HDR-TH_2P-P2.54-V-F" {}
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-eeDu5S8oekLwAA==] path 错误: undefined
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-eeDu5S8oekLwAA==] json api /api/v5/components/HDR-TH_4P-P2.54-V-F" {}
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-AXL05S8oekIWAA==] path 错误: undefined
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-AXL05S8oekIWAA==] json api /api/v5/components/HDR-TH_5P-P2.54-V-F" {}
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-usn65S8oekKJAA==] path 错误: undefined
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-usn65S8oekKJAA==] json api /api/v5/components/HDR-TH_6P-P2.54-V-F" {}
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-EMEH5i8oekJRAA==] path 错误: undefined
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-EMEH5i8oekJRAA==] json api /api/v5/components/HDR-TH_7P-P2.54-V-F" {}
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-XAQS5i8oekKjAA==] path 错误: undefined
+[2026-12-17 15:53:58] [ERROR] [SERVER] [X-LC-ID-XAQS5i8oekKjAA==] json api /api/v5/components/HDR-TH_8P-P2.54-V-F-1" {}
+[2026-12-17 15:53:59] [ERROR] [SERVER] [X-LC-ID-i+4h5i8oekKUAA==] path 错误: undefined
+[2026-12-17 15:53:59] [ERROR] [SERVER] [X-LC-ID-i+4h5i8oekKUAA==] json api /api/v5/components/HDR-TH_9P-P2.54-V-F-1" {}
+[2026-12-17 15:54:01] [ERROR] [SERVER] [X-LC-ID-FMe65i8oekIGAA==] path 错误: undefined
+[2026-12-17 15:54:01] [ERROR] [SERVER] [X-LC-ID-FMe65i8oekIGAA==] json api /api/v5/components/MINI-USB-SMD_MINI-5PTP" {}
+[2026-12-17 15:54:12] [ERROR] [SERVER] [X-LC-ID-X56A6S8oekJSAA==] json api /api/v5/components/basicLibraryFootprintPreview" {}
+[2026-12-17 15:54:18] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 15:54:18] [ERROR] [SERVER] [X-LC-ID-dobt6i8oekK3AA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 15:56:03] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 15:57:45] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 15:59:24] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 16:02:56] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 16:03:17] [ERROR] [SERVER] [X-LC-ID-BWRkbjAoekJ/AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:17] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 16:03:17] [ERROR] [SERVER] [X-LC-ID-2SRpbjAoekKiAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 16:03:17] [ERROR] [SERVER] [X-LC-ID-1CtxbjAoekIkAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:19] [ERROR] [SERVER] [X-LC-ID-Bn3YbjAoekIPAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:19] [ERROR] [SERVER] [X-LC-ID-oK7hbjAoekK3AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:19] [WARN] [SERVER] [X-LC-ID-KPkDbzAoekKrAA==] lockFile failed: ENOENT: no such file or directory, open '/tmp/v5-native-4disa8ti/OTGateway-V5/eprj3-intro.md'
+[2026-12-17 16:03:20] [ERROR] [SERVER] [X-LC-ID-22w1bzAoekKJAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:22] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 16:03:22] [ERROR] [SERVER] [X-LC-ID-SSSvbzAoekJMAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 16:03:22] [ERROR] [SERVER] [X-LC-ID-GsQ1bzAoekKqAA==] device not found cda41f0ea8bd420984ec1e9f774e8634
+[2026-12-17 16:03:22] [ERROR] [SERVER] [X-LC-ID-GsQ1bzAoekKqAA==] device not found b43e1a864f5942df8ac8e290dacd10a3
+[2026-12-17 16:03:30] [ERROR] [SERVER] [X-LC-ID-iFeccTAoekKyAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:30] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 16:03:30] [ERROR] [SERVER] [X-LC-ID-W1qicTAoekL7AA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 16:03:30] [ERROR] [SERVER] [X-LC-ID-TSOrcTAoekISAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:32] [ERROR] [SERVER] [X-LC-ID-yMYMcjAoekK+AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:32] [ERROR] [SERVER] [X-LC-ID-1gsScjAoekLMAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:36] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 16:03:36] [ERROR] [SERVER] [X-LC-ID-ntIJczAoekLTAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 16:03:36] [ERROR] [SERVER] [X-LC-ID-hCmtcjAoekLLAA==] device not found cda41f0ea8bd420984ec1e9f774e8634
+[2026-12-17 16:03:36] [ERROR] [SERVER] [X-LC-ID-hCmtcjAoekLLAA==] device not found b43e1a864f5942df8ac8e290dacd10a3
+[2026-12-17 16:03:40] [ERROR] [SERVER] [X-LC-ID-F7kYdDAoekJmAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:42] [ERROR] [SERVER] [X-LC-ID-m1yTdDAoekL+AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:03:56] [WARN] [INIT] auto clear log: /work/LCEDA-Pro/logs
+[2026-12-17 16:03:56] [ERROR] [SERVER] [X-LC-ID-rXQNeDAoekLqAA==] json api /api/v5/components/basicLibraryFootprintPreview" {}
+[2026-12-17 16:15:42] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 16:16:02] [ERROR] [SERVER] [X-LC-ID-NRJQKTEoekINAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:02] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 16:16:02] [ERROR] [SERVER] [X-LC-ID-MiBWKTEoekLIAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 16:16:03] [ERROR] [SERVER] [X-LC-ID-oNFeKTEoekKEAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:04] [ERROR] [SERVER] [X-LC-ID-lkbMKTEoekLHAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:04] [ERROR] [SERVER] [X-LC-ID-AeDMKTEoekLOAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:05] [WARN] [SERVER] [X-LC-ID-L6P1KTEoekKFAA==] lockFile failed: ENOENT: no such file or directory, open '/tmp/v5-native-e9anb1a2/OTGateway-V5/eprj3-intro.md'
+[2026-12-17 16:16:06] [ERROR] [SERVER] [X-LC-ID-UU5CKjEoekI6AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:16] [ERROR] [SERVER] [X-LC-ID-xMSaLDEoekLSAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:16] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 16:16:16] [ERROR] [SERVER] [X-LC-ID-j9ieLDEoekJrAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 16:16:16] [ERROR] [SERVER] [X-LC-ID-buKmLDEoekJQAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:16] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 16:16:16] [ERROR] [SERVER] [X-LC-ID-IIioLDEoekI2AA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 16:16:18] [ERROR] [SERVER] [X-LC-ID-YVoLLTEoekJEAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:18] [ERROR] [SERVER] [X-LC-ID-VIYOLTEoekLHAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:23] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 16:16:23] [ERROR] [SERVER] [X-LC-ID-PC9NLjEoekI1AA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 16:16:26] [ERROR] [SERVER] [X-LC-ID-2FYfLzEoekKCAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:29] [ERROR] [SERVER] [X-LC-ID-MWvvLzEoekJzAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:16:42] [WARN] [INIT] auto clear log: /work/LCEDA-Pro/logs
+[2026-12-17 16:45:22] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 16:45:42] [ERROR] [SERVER] [X-LC-ID-bjTi2zIoekIQAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:45:42] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 16:45:42] [ERROR] [SERVER] [X-LC-ID-q0jq2zIoekL5AA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 16:45:43] [ERROR] [SERVER] [X-LC-ID-6bTx2zIoekI1AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:45:44] [ERROR] [SERVER] [X-LC-ID-1Idd3DIoekKYAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:45:44] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 16:45:44] [ERROR] [SERVER] [X-LC-ID-qypo3DIoekI/AA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 16:45:44] [ERROR] [SERVER] [X-LC-ID-KnVo3DIoekKeAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:45:45] [WARN] [SERVER] [X-LC-ID-Gkh/3DIoekLVAA==] lockFile failed: ENOENT: no such file or directory, open '/tmp/v5-native-xv_hshf4/OTGateway-V5/eprj3-intro.md'
+[2026-12-17 16:45:46] [ERROR] [SERVER] [X-LC-ID-dT3J3DIoekI+AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:45:55] [ERROR] [SERVER] [X-LC-ID-DpHx3jIoekIWAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:45:55] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 16:45:55] [ERROR] [SERVER] [X-LC-ID-wkv23jIoekLDAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 16:45:55] [ERROR] [SERVER] [X-LC-ID-WuD+3jIoekIhAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:45:57] [ERROR] [SERVER] [X-LC-ID-/cFg3zIoekIKAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:45:57] [ERROR] [SERVER] [X-LC-ID-UYJj3zIoekJqAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:45:58] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 16:45:58] [ERROR] [SERVER] [X-LC-ID-iP6m3zIoekK4AA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 16:46:01] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 16:46:01] [ERROR] [SERVER] [X-LC-ID-HiNY4DIoekKgAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 16:46:05] [ERROR] [SERVER] [X-LC-ID-7ZBw4TIoekLQAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:46:08] [ERROR] [SERVER] [X-LC-ID-d5c04jIoekJUAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 16:46:22] [WARN] [INIT] auto clear log: /work/LCEDA-Pro/logs
+[2026-12-17 17:01:19] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 17:01:39] [ERROR] [SERVER] [X-LC-ID-ujBxxTMoekKYAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:01:39] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 17:01:39] [ERROR] [SERVER] [X-LC-ID-+rR1xTMoekJVAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 17:01:39] [ERROR] [SERVER] [X-LC-ID-6Pt+xTMoekLfAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:01:41] [ERROR] [SERVER] [X-LC-ID-OjjjxTMoekKhAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:01:41] [ERROR] [SERVER] [X-LC-ID-Zl/qxTMoekLXAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:01:41] [WARN] [SERVER] [X-LC-ID-RsINxjMoekLJAA==] lockFile failed: ENOENT: no such file or directory, open '/tmp/v5-native-ciy5536s/OTGateway-V5/eprj3-intro.md'
+[2026-12-17 17:01:43] [ERROR] [SERVER] [X-LC-ID-UcpRxjMoekLrAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:01:43] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 17:01:43] [ERROR] [SERVER] [X-LC-ID-BPNTxjMoekIVAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 17:01:51] [ERROR] [SERVER] [X-LC-ID-0YV8yDMoekI5AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:01:52] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 17:01:52] [ERROR] [SERVER] [X-LC-ID-jeiByDMoekJbAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 17:01:52] [ERROR] [SERVER] [X-LC-ID-NjiKyDMoekKiAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:01:53] [ERROR] [SERVER] [X-LC-ID-FaP0yDMoekJ9AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:01:53] [ERROR] [SERVER] [X-LC-ID-JLT2yDMoekKjAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:01:55] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 17:01:55] [ERROR] [SERVER] [X-LC-ID-VqdOyTMoekIiAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 17:01:58] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 17:01:58] [ERROR] [SERVER] [X-LC-ID-/n8kyjMoekKqAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 17:02:02] [ERROR] [SERVER] [X-LC-ID-ZQUgyzMoekLrAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:02:05] [ERROR] [SERVER] [X-LC-ID-ZbjayzMoekK9AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:02:19] [WARN] [INIT] auto clear log: /work/LCEDA-Pro/logs
+[2026-12-17 17:14:21] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 17:14:45] [ERROR] [SERVER] [X-LC-ID-VbJohTQoekKiAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:14:45] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 17:14:45] [ERROR] [SERVER] [X-LC-ID-1UVvhTQoekIMAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 17:14:46] [ERROR] [SERVER] [X-LC-ID-VCB3hTQoekJNAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:14:47] [ERROR] [SERVER] [X-LC-ID-gy/lhTQoekIVAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:14:47] [ERROR] [SERVER] [X-LC-ID-5lzwhTQoekL7AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:14:48] [WARN] [SERVER] [X-LC-ID-lWAKhjQoekLFAA==] lockFile failed: ENOENT: no such file or directory, open '/tmp/v5-native-v_a5yisc/OTGateway-V5/eprj3-intro.md'
+[2026-12-17 17:14:49] [ERROR] [SERVER] [X-LC-ID-pZ9IhjQoekK5AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:14:49] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 17:14:49] [ERROR] [SERVER] [X-LC-ID-OEVuhjQoekIBAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 17:14:59] [ERROR] [SERVER] [X-LC-ID-WE2siDQoekKvAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:14:59] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 17:14:59] [ERROR] [SERVER] [X-LC-ID-pCWyiDQoekKiAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 17:14:59] [ERROR] [SERVER] [X-LC-ID-+Yq5iDQoekIcAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:15:01] [ERROR] [SERVER] [X-LC-ID-zSkmiTQoekLRAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:15:01] [ERROR] [SERVER] [X-LC-ID-87omiTQoekImAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:15:05] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 17:15:05] [ERROR] [SERVER] [X-LC-ID-B+gbijQoekJvAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 17:15:09] [ERROR] [SERVER] [X-LC-ID-2tQ7izQoekJIAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:15:12] [ERROR] [SERVER] [X-LC-ID-EvgJjDQoekLJAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:15:21] [WARN] [INIT] auto clear log: /work/LCEDA-Pro/logs
+[2026-12-17 17:17:20] [ERROR] unhandledRejection {"errno":8,"code":"SQLITE_READONLY"}
+[2026-12-17 17:17:40] [ERROR] [SERVER] [X-LC-ID-eSUMsDQoekI8AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:17:40] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 17:17:40] [ERROR] [SERVER] [X-LC-ID-nogRsDQoekLTAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 17:17:40] [ERROR] [SERVER] [X-LC-ID-iEsYsDQoekIdAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:17:42] [ERROR] [SERVER] [X-LC-ID-5uSAsDQoekKCAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:17:42] [ERROR] [SERVER] [X-LC-ID-xJKNsDQoekKrAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:17:42] [WARN] [SERVER] [X-LC-ID-OMqosDQoekKBAA==] lockFile failed: ENOENT: no such file or directory, open '/tmp/v5-native-hs6fd99b/OTGateway-V5/eprj3-intro.md'
+[2026-12-17 17:17:43] [ERROR] [SERVER] [X-LC-ID-YSzhsDQoekKoAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:17:45] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 17:17:45] [ERROR] [SERVER] [X-LC-ID-P0disTQoekIPAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 17:17:53] [ERROR] [SERVER] [X-LC-ID-0nw7szQoekLMAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:17:53] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}
+[2026-12-17 17:17:53] [ERROR] [SERVER] [X-LC-ID-3rQ/szQoekIvAA==] json api exception {"url":"/hm.js","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"hm.baidu.com"}}
+[2026-12-17 17:17:53] [ERROR] [SERVER] [X-LC-ID-mDlIszQoekK+AA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:17:55] [ERROR] [SERVER] [X-LC-ID-x3GyszQoekJvAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:17:55] [ERROR] [SERVER] [X-LC-ID-Cw60szQoekKRAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:17:57] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 17:17:57] [ERROR] [SERVER] [X-LC-ID-/agvtDQoekLVAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}
+[2026-12-17 17:18:03] [ERROR] [SERVER] [X-LC-ID-B2jAtTQoekLrAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:18:06] [ERROR] [SERVER] [X-LC-ID-/h1+tjQoekKeAA==] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"pro.lceda.cn"}
+[2026-12-17 17:18:20] [WARN] [INIT] auto clear log: /work/LCEDA-Pro/logs
+[2026-12-17 17:18:28] [ERROR] [SERVER] {"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}
+[2026-12-17 17:18:28] [ERROR] [SERVER] [X-LC-ID-AVbDuzQoekJzAA==] json api exception {"url":"/datacollect/dataAccess/logs","error":{"errno":-3001,"code":"EAI_AGAIN","syscall":"getaddrinfo","hostname":"datasink.jlc.com"}}

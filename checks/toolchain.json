@@ -1,0 +1,27 @@
+{
+  "KiCad": "9.0.8",
+  "native_client": "JLCEDA Pro 4.1.128.eafc08c8",
+  "native_OFFLINE": true,
+  "network": "bwrap --unshare-all",
+  "KiCad_environment": "/tmp/ot-kicad/env.sh",
+  "KiCad_runtime_messages": [
+    "Missing /usr/share/kicad/schemas/api.v1.schema.json",
+    "libcurl.so.4: no version information available"
+  ],
+  "KiCad_commands_returned_success": true,
+  "KiCad_ERC_DRC_JSON_zero": true,
+  "native_polyline_getState_Polygon_mismatch": {
+    "primitive": "e540",
+    "reported_outline_mm": [
+      2.00000108,
+      1.25000004
+    ],
+    "client_persisted_outline_mm": [
+      50,
+      35
+    ],
+    "resolution": "verify actual client-imported PCB1.epcb2 outline and all pads/tracks/vias/fills against KiCad; keep SDK discrepancy explicit"
+  },
+  "hardware_measurements": false,
+  "CAM_or_manufacturing_APIs_called": false
+}

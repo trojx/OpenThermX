@@ -1,0 +1,29 @@
+{
+  "time_utc": "2026-12-17T09:22:28.407589+00:00",
+  "status": "PASS",
+  "archive_sha256": "8c44164c1a278da165ff8d2a061c6aba5ce0e7cc845332adc1d86be9a1fa6ddc",
+  "lint": {
+    "command": "/usr/local/python3.12.15/bin/ruff check --no-cache tools/assembly.py tools/verify_assembly.py tools/test_assembly.py tools/easy_sch.py tools/easy_pcb.py tools/native_verify.py tools/verify_consistency.py",
+    "result": "All checks passed!"
+  },
+  "regression": {
+    "command": "source /tmp/ot-kicad/env.sh; python3 -B tools/test_assembly.py -v",
+    "tests": 6,
+    "result": "OK"
+  },
+  "syntax": {
+    "method": "ast.parse",
+    "files": 7,
+    "result": "PASS"
+  },
+  "source_sha256": {
+    "assembly.py": "083a1b5534af999eb3d8b4e22db1af82cedc364c572e2130343a93d0cfb4853a",
+    "verify_assembly.py": "d837a1f4f6a579ab4da1ce36d501d375ff823e5a254f615263faf725be9fa9f5",
+    "test_assembly.py": "b61c13d3afa381e688f2a613526cbec778769336f757a2634130d28f3869bcb0",
+    "easy_sch.py": "62f027995e547ec030a9594cc07e813f09b6dfe6f38d59207a147ccbffd78bd9",
+    "easy_pcb.py": "0dfb0236e58e648e93c89e2f5b32894450918ad92e92fb023e61f1d0f1fe7d0e",
+    "native_verify.py": "30a6e44d7ef89df34872e456b0cc1bb979d3d60074ea8127edac91cb633e8f68",
+    "verify_consistency.py": "74165948065501fb807c0e2d975610a91257494f350dca4429e55050383a5908"
+  },
+  "online_factory_check_performed": false
+}

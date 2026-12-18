@@ -1,0 +1,104 @@
+{
+  "status": "assessment_complete_for_declared_single_USB_supply_and_top_SMT; hardware_validation_pending",
+  "power": {
+    "single_USB_input": true,
+    "regulated_VBUS_target_V": [
+      4.75,
+      5.25
+    ],
+    "specified_supply_min_A": 1,
+    "3V3_capacity_budget_A": 0.65,
+    "3V3_screen_V": [
+      3.1845,
+      3.432
+    ],
+    "input_current_at4_75V_Ron140mohm_eff85_A": 0.5618233592451314,
+    "TPS2553_Rlim_ohm": 32400,
+    "limit_min_A": 0.7291434929235622,
+    "limit_max_A": 0.8821463303523565,
+    "buck_input_min_screen_V": 4.671344729705682,
+    "switch_loss_W": 0.04419036817908775,
+    "direct_input_cap_nominal_uF": 1,
+    "direct_input_cap_plus10pct_uF": 1.1,
+    "original_direct_cap_nominal_uF": 57,
+    "general_USB2_100mA_before_enum_and500mA_after_supported_at_full_load": false,
+    "short_transient_peak_is_bounded_by_DC_Ilim_max": false,
+    "reverse_protection": "TPS2553 built-in reverse voltage cutoff; no second source or 24V stage",
+    "supervisor": "TLV803EA29DBZR open drain,2.93V nominal;130..270ms release delay;RESET button may ground EN without shorting push-pull output",
+    "undervoltage_monitor_is_3V0_operation_guarantee": false
+  },
+  "OT_receiver": {
+    "architecture": "all-current 1.2ohm shunt+INA190A1 gain25+TLV6700 fixed thresholds+TLP2361 logic isolation",
+    "Rshunt_ohm": 1.2,
+    "Rshunt_tolerance": 0.001,
+    "Rshunt_TCR_ppm_K": 25,
+    "extra_land_trace_allowance_ohm": 0.005,
+    "shunt_range_ohm": [
+      1.1926,
+      1.2073999999999996
+    ],
+    "gain_range": [
+      24.943,
+      25.057000000000002
+    ],
+    "offset_allowance_uV": 33.71426371781149,
+    "rising_threshold_mA": [
+      13.061332360132527,
+      13.609461061406604
+    ],
+    "falling_threshold_mA": [
+      12.763849283134963,
+      13.474993818706025
+    ],
+    "output_at11_5mA_upper_V": 0.34876372900597713,
+    "output_at14_5mA_lower_V": 0.43049088122008666,
+    "comparator_falling_min_V": 0.387,
+    "comparator_rising_max_V": 0.404,
+    "protocol_11_5_14_5mA_screen_pass": true,
+    "shunt_drop_at23mA_upper_V": 0.02777019999999999,
+    "GPIO35_high_means": "LOW bus current; inverted relative to V4",
+    "collector_available_at5mA_VBE1_beta25_A": 0.001864507546325728,
+    "side_quiescent_and_min_regulation_A": 0.0003062828282828283,
+    "side_supply_margin_A": 0.0015582247180428996,
+    "old_AMC23C12_reused": false,
+    "reference_regulator": "TLVH431A 23.2k/10k,nominal4.1168V;22uF single output cap for phase-margin region per datasheet Fig5-15..17,not a general capacitor array",
+    "dynamic_proof": "INA190 bandwidth and TLV6700 delays support 1kbit/s design; measured full chain and 0/25/65C sweep still required",
+    "TX": "retains LTV-817 and BCP53; R4 330->150ohm improves LED drive; voltage/edge corners based on curves and require sample tests"
+  },
+  "placement": {
+    "status": "actual_47_part_envelopes_fit_top_only_not_routing_proof",
+    "seed": 0,
+    "placements": 47,
+    "SMT_top": 45,
+    "SMT_bottom": 0,
+    "THT_top": 2,
+    "closest_envelope_gap_mm": [
+      0.29999999999999716,
+      "CN1",
+      "Q1"
+    ],
+    "minimum_hole_center_to_envelope_mm": [
+      3.2006568857033075,
+      "R13",
+      [
+        4,
+        31
+      ]
+    ],
+    "sum_envelope_area_mm2": 857.4010329999999,
+    "board_mm": [
+      50,
+      35
+    ],
+    "copper_layers": 2,
+    "new_power_and_OT_circuit_included": true,
+    "routing_proven": false,
+    "RF_access_rectangle_mm": [
+      9,
+      2.5,
+      17,
+      8.5
+    ]
+  },
+  "production_release": false
+}

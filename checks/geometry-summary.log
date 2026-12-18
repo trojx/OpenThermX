@@ -1,0 +1,96 @@
+{
+  "package_envelopes": {
+    "top": {
+      "hole_to_envelope_mm": [
+        3.20066,
+        "R13",
+        "H1"
+      ],
+      "envelope_gap_mm": [
+        0.3,
+        "CN1",
+        "Q1"
+      ]
+    },
+    "bottom": {
+      "hole_to_envelope_mm": [
+        4.485,
+        "U11",
+        "H1"
+      ],
+      "envelope_gap_mm": [
+        9.85946,
+        "U11",
+        "EP7"
+      ]
+    }
+  },
+  "layers": {
+    "F.Cu": {
+      "OT_to_digital_copper_mm": 1.3499999999999943,
+      "hole_center_to_copper_mm": {
+        "H1": 3.027663209420279,
+        "H2": 3.0276634687406454,
+        "H3": 3.0276637871583545,
+        "H4": 3.027663481167295
+      }
+    },
+    "B.Cu": {
+      "OT_to_digital_copper_mm": 0.8999999999999913,
+      "hole_center_to_copper_mm": {
+        "H1": 3.0276634687406516,
+        "H2": 3.0276634687406454,
+        "H3": 3.0276636168812217,
+        "H4": 3.0276634687406516
+      }
+    }
+  },
+  "USB": {
+    "USB_D+": {
+      "main_mm": 6.855573952066305,
+      "connector_crossover_mm": 1.7727922061357835,
+      "uniform_0_37mm_length_mm": 0.9499999999999886,
+      "main_projection_outside_B_GND_mm": 2.604799422322305,
+      "projection_x_ge_9mm_outside_B_GND_mm": 0.0,
+      "explicit_data_vias": 0
+    },
+    "USB_D-": {
+      "main_mm": 6.855573952066305,
+      "connector_crossover_mm": 1.7727922061357835,
+      "uniform_0_37mm_length_mm": 0.9499999999999886,
+      "main_projection_outside_B_GND_mm": 1.6891288244866616,
+      "projection_x_ge_9mm_outside_B_GND_mm": 0.0,
+      "explicit_data_vias": 0
+    }
+  },
+  "Q1_OT_C_filled_area_mm2": 30.47383204368053,
+  "mechanical": {
+    "outline_mm": [
+      50,
+      35
+    ],
+    "hole_diameter_mm": 2.2,
+    "hole_centers_lower_left_mm": [
+      [
+        4,
+        4
+      ],
+      [
+        46,
+        4
+      ],
+      [
+        46,
+        31
+      ],
+      [
+        4,
+        31
+      ]
+    ],
+    "hole_keepout_diameter_mm": 6,
+    "USB_plug_and_header_wire_rectangles": "Dwgs.User; engineering envelopes, no enclosure supplied",
+    "header_mating": "vertical +Z; reserve >=15mm top access and route wire exits beyond board north",
+    "RF_mating": "Dwgs.User RF ACCESS projection; external antenna feed exits north-west; no digital ground crossing OT band"
+  }
+}

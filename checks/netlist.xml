@@ -1,0 +1,1342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/pcb/V5/OTGateway.kicad_sch</source>
+    <date>2026-12-17T17:00:53+0800</date>
+    <tool>Eeschema 9.0.8+1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>OpenTherm Gateway   /   USB 5 V</title>
+        <company>ESP32-S3-WROOM-1U-N4</company>
+        <rev>V5</rev>
+        <date>2026-12-17</date>
+        <source>OTGateway.kicad_sch</source>
+        <comment number="1" value="50 × 35 mm    /    34 top SMT + 2 THT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C5">
+      <value>CL21B105KBFNNNE</value>
+      <footprint>V5:C5</footprint>
+      <fields>
+        <field name="LCSC">C28323</field>
+        <field name="Source">G.C4</field>
+        <field name="Rating">1µF / 50V</field>
+        <field name="Footprint">V5:C5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="C_H" description=""/>
+      <property name="LCSC" value="C28323"/>
+      <property name="Source" value="G.C4"/>
+      <property name="Rating" value="1µF / 50V"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e924c80-1cc1-5d4f-8fb7-c628722eba03</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>CL21A106KAYNNNE</value>
+      <footprint>V5:C6</footprint>
+      <fields>
+        <field name="LCSC">C15850</field>
+        <field name="Source">G.C5</field>
+        <field name="Rating">10uF / 25V</field>
+        <field name="Footprint">V5:C6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="C_H" description=""/>
+      <property name="LCSC" value="C15850"/>
+      <property name="Source" value="G.C5"/>
+      <property name="Rating" value="10uF / 25V"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7244be4c-c2be-50db-9a93-ca64efddaf52</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>CC0805KRX7R9BB104</value>
+      <footprint>V5:C7</footprint>
+      <fields>
+        <field name="LCSC">C49678</field>
+        <field name="Source">G.C6</field>
+        <field name="Rating">100nF / 50V</field>
+        <field name="Footprint">V5:C7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="C_H" description=""/>
+      <property name="LCSC" value="C49678"/>
+      <property name="Source" value="G.C6"/>
+      <property name="Rating" value="100nF / 50V"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>928dc1e9-6f37-508e-8b13-dabadbcce4be</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>CL21A106KAYNNNE</value>
+      <footprint>V5:C8</footprint>
+      <fields>
+        <field name="LCSC">C15850</field>
+        <field name="Source">备份预留后级</field>
+        <field name="Rating">10µF / 25V</field>
+        <field name="Footprint">V5:C8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="C_H" description=""/>
+      <property name="LCSC" value="C15850"/>
+      <property name="Source" value="备份预留后级"/>
+      <property name="Rating" value="10µF / 25V"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>56dc7364-c065-5b75-bbb7-0b93762f8be7</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>CL31A226KAHNNNE</value>
+      <footprint>V5:C9</footprint>
+      <fields>
+        <field name="LCSC">C12891</field>
+        <field name="Source">备份预留后级</field>
+        <field name="Rating">22µF / 25V</field>
+        <field name="Footprint">V5:C9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="C_H" description=""/>
+      <property name="LCSC" value="C12891"/>
+      <property name="Source" value="备份预留后级"/>
+      <property name="Rating" value="22µF / 25V"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7331c048-4653-5696-b541-dc57faf8e25d</tstamps>
+    </comp>
+    <comp ref="CN1">
+      <value>ZX-XH2.54-2PZZ</value>
+      <footprint>V5:CN1</footprint>
+      <fields>
+        <field name="LCSC">C7429632</field>
+        <field name="Source">N.CN1</field>
+        <field name="Rating">ZX-XH2.54-2PZZ</field>
+        <field name="Footprint">V5:CN1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_CN1" description=""/>
+      <property name="LCSC" value="C7429632"/>
+      <property name="Source" value="N.CN1"/>
+      <property name="Rating" value="ZX-XH2.54-2PZZ"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a618c05-722d-512d-92b4-2ce0fa5453f6</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>1N4148WS</value>
+      <footprint>V5:D1</footprint>
+      <fields>
+        <field name="LCSC">C2128</field>
+        <field name="Source">N.D1</field>
+        <field name="Rating">1N4148WS</field>
+        <field name="Footprint">V5:D1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_D1" description=""/>
+      <property name="LCSC" value="C2128"/>
+      <property name="Source" value="N.D1"/>
+      <property name="Rating" value="1N4148WS"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96f7b77b-144e-559a-8cab-6b6dc4bfdfd1</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>1N4148WS</value>
+      <footprint>V5:D2</footprint>
+      <fields>
+        <field name="LCSC">C2128</field>
+        <field name="Source">N.D2</field>
+        <field name="Rating">1N4148WS</field>
+        <field name="Footprint">V5:D2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_D2" description=""/>
+      <property name="LCSC" value="C2128"/>
+      <property name="Source" value="N.D2"/>
+      <property name="Rating" value="1N4148WS"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0cbbf197-681d-57bd-b1d9-06222dda797b</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>1N4148WS</value>
+      <footprint>V5:D3</footprint>
+      <fields>
+        <field name="LCSC">C2128</field>
+        <field name="Source">N.D3</field>
+        <field name="Rating">1N4148WS</field>
+        <field name="Footprint">V5:D3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_D3" description=""/>
+      <property name="LCSC" value="C2128"/>
+      <property name="Source" value="N.D3"/>
+      <property name="Rating" value="1N4148WS"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f7684f6a-8c5a-5959-aa41-933f0f769edf</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>1N4148WS</value>
+      <footprint>V5:D4</footprint>
+      <fields>
+        <field name="LCSC">C2128</field>
+        <field name="Source">N.D4</field>
+        <field name="Rating">1N4148WS</field>
+        <field name="Footprint">V5:D4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_D4" description=""/>
+      <property name="LCSC" value="C2128"/>
+      <property name="Source" value="N.D4"/>
+      <property name="Rating" value="1N4148WS"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86e89d2e-7ca9-5e26-9b23-cbcfc4d47eeb</tstamps>
+    </comp>
+    <comp ref="L2">
+      <value>VLS3012CX-2R2M-1 2.2µH</value>
+      <footprint>V5:L2</footprint>
+      <fields>
+        <field name="LCSC">C2683174</field>
+        <field name="Source">备份预留后级</field>
+        <field name="Rating">VLS3012CX-2R2M-1 2.2µH</field>
+        <field name="Footprint">V5:L2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Inductor" description=""/>
+      <property name="LCSC" value="C2683174"/>
+      <property name="Source" value="备份预留后级"/>
+      <property name="Rating" value="VLS3012CX-2R2M-1 2.2µH"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d5c2b9bc-6b11-5dfa-917e-0358617f92e5</tstamps>
+    </comp>
+    <comp ref="LED1">
+      <value>KT-0805Y</value>
+      <footprint>V5:LED1</footprint>
+      <fields>
+        <field name="LCSC">C2296</field>
+        <field name="Source">G.L1</field>
+        <field name="Rating">KT-0805Y</field>
+        <field name="Footprint">V5:LED1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_LED1" description=""/>
+      <property name="LCSC" value="C2296"/>
+      <property name="Source" value="G.L1"/>
+      <property name="Rating" value="KT-0805Y"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>95bcb1ac-5567-5b34-9996-73533544e93c</tstamps>
+    </comp>
+    <comp ref="LED2">
+      <value>KT-0805Y</value>
+      <footprint>V5:LED2</footprint>
+      <fields>
+        <field name="LCSC">C2296</field>
+        <field name="Source">G.L2</field>
+        <field name="Rating">KT-0805Y</field>
+        <field name="Footprint">V5:LED2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_LED2" description=""/>
+      <property name="LCSC" value="C2296"/>
+      <property name="Source" value="G.L2"/>
+      <property name="Rating" value="KT-0805Y"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3fe5c027-6bc1-5646-85e2-a0528c73cca6</tstamps>
+    </comp>
+    <comp ref="LED3">
+      <value>KT-0805Y</value>
+      <footprint>V5:LED3</footprint>
+      <fields>
+        <field name="LCSC">C2296</field>
+        <field name="Source">G.L3</field>
+        <field name="Rating">KT-0805Y</field>
+        <field name="Footprint">V5:LED3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_LED3" description=""/>
+      <property name="LCSC" value="C2296"/>
+      <property name="Source" value="G.L3"/>
+      <property name="Rating" value="KT-0805Y"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8016e7a3-4c25-5d77-849c-05cefd9fc5ed</tstamps>
+    </comp>
+    <comp ref="Q1">
+      <value>BCP53-16</value>
+      <footprint>V5:Q1</footprint>
+      <fields>
+        <field name="LCSC">C41375110</field>
+        <field name="Source">N.Q1</field>
+        <field name="Rating">BCP53-16</field>
+        <field name="Footprint">V5:Q1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_Q1" description=""/>
+      <property name="LCSC" value="C41375110"/>
+      <property name="Source" value="N.Q1"/>
+      <property name="Rating" value="BCP53-16"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dce1b6c9-cbd8-58fd-b6a7-1130c6589b79</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>0805W8F3300T5E</value>
+      <footprint>V5:R1</footprint>
+      <fields>
+        <field name="LCSC">C17630</field>
+        <field name="Source">N.R1</field>
+        <field name="Rating">330Ω</field>
+        <field name="Footprint">V5:R1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C17630"/>
+      <property name="Source" value="N.R1"/>
+      <property name="Rating" value="330Ω"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a003d15e-d174-5c47-be7d-7489575ce85f</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>0805W8F2200T5E</value>
+      <footprint>V5:R2</footprint>
+      <fields>
+        <field name="LCSC">C17557</field>
+        <field name="Source">N.R2</field>
+        <field name="Rating">220Ω</field>
+        <field name="Footprint">V5:R2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C17557"/>
+      <property name="Source" value="N.R2"/>
+      <property name="Rating" value="220Ω"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1cc237c6-9826-5910-a162-51933fdae08c</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>0805W8F1000T5E</value>
+      <footprint>V5:R3</footprint>
+      <fields>
+        <field name="LCSC">C17408</field>
+        <field name="Source">N.R3</field>
+        <field name="Rating">100Ω</field>
+        <field name="Footprint">V5:R3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C17408"/>
+      <property name="Source" value="N.R3"/>
+      <property name="Rating" value="100Ω"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd1b1863-9f90-505f-b684-55cd284eb421</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>0805W8F3300T5E</value>
+      <footprint>V5:R4</footprint>
+      <fields>
+        <field name="LCSC">C17630</field>
+        <field name="Source">N.R4</field>
+        <field name="Rating">330Ω</field>
+        <field name="Footprint">V5:R4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C17630"/>
+      <property name="Source" value="N.R4"/>
+      <property name="Rating" value="330Ω"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cca410be-cf15-53a3-894d-856227ed887a</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>0805W8F1501T5E</value>
+      <footprint>V5:R5</footprint>
+      <fields>
+        <field name="LCSC">C4310</field>
+        <field name="Source">N.R5</field>
+        <field name="Rating">1.5kΩ</field>
+        <field name="Footprint">V5:R5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C4310"/>
+      <property name="Source" value="N.R5"/>
+      <property name="Rating" value="1.5kΩ"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0334218-9fff-57aa-96a3-fd467a146827</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>0805W8F1002T5E</value>
+      <footprint>V5:R11</footprint>
+      <fields>
+        <field name="LCSC">C17414</field>
+        <field name="Source">G.R11</field>
+        <field name="Rating">10kΩ</field>
+        <field name="Footprint">V5:R11</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C17414"/>
+      <property name="Source" value="G.R11"/>
+      <property name="Rating" value="10kΩ"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4eb09c61-ee6f-5268-96f1-b8a2cd24ee23</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>0805W8F5101T5E 5.1kΩ</value>
+      <footprint>V5:R12</footprint>
+      <fields>
+        <field name="LCSC">C27834</field>
+        <field name="Source">G.R12</field>
+        <field name="Rating">5.1kΩ</field>
+        <field name="Footprint">V5:R12</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C27834"/>
+      <property name="Source" value="G.R12"/>
+      <property name="Rating" value="5.1kΩ"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9cc86cfb-1070-5d96-ac0e-b0d86c6d97c1</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>0805W8F5101T5E 5.1kΩ</value>
+      <footprint>V5:R13</footprint>
+      <fields>
+        <field name="LCSC">C27834</field>
+        <field name="Source">G.R13</field>
+        <field name="Rating">5.1kΩ</field>
+        <field name="Footprint">V5:R13</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C27834"/>
+      <property name="Source" value="G.R13"/>
+      <property name="Rating" value="5.1kΩ"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9b908bbb-4a8d-5264-9370-0532041e305d</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>0805W8F3300T5E</value>
+      <footprint>V5:R14</footprint>
+      <fields>
+        <field name="LCSC">C17630</field>
+        <field name="Source">G.R1</field>
+        <field name="Rating">330Ω</field>
+        <field name="Footprint">V5:R14</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C17630"/>
+      <property name="Source" value="G.R1"/>
+      <property name="Rating" value="330Ω"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9861ae3-97e3-599d-b851-2c518cfc7820</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>0805W8F3300T5E</value>
+      <footprint>V5:R15</footprint>
+      <fields>
+        <field name="LCSC">C17630</field>
+        <field name="Source">G.R9</field>
+        <field name="Rating">330Ω</field>
+        <field name="Footprint">V5:R15</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C17630"/>
+      <property name="Source" value="G.R9"/>
+      <property name="Rating" value="330Ω"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6dcec3b3-4e9b-5dc1-919f-068f3076d890</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>0805W8F3300T5E</value>
+      <footprint>V5:R16</footprint>
+      <fields>
+        <field name="LCSC">C17630</field>
+        <field name="Source">G.R8</field>
+        <field name="Rating">330Ω</field>
+        <field name="Footprint">V5:R16</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="R_H" description=""/>
+      <property name="LCSC" value="C17630"/>
+      <property name="Source" value="G.R8"/>
+      <property name="Rating" value="330Ω"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c483157f-635d-549e-ad90-c0c52162e68d</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>TS-1088-AR02016</value>
+      <footprint>V5:SW1</footprint>
+      <fields>
+        <field name="LCSC">C720477</field>
+        <field name="Source">G.SW1</field>
+        <field name="Rating">TS-1088-AR02016</field>
+        <field name="Footprint">V5:SW1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Push" description=""/>
+      <property name="LCSC" value="C720477"/>
+      <property name="Source" value="G.SW1"/>
+      <property name="Rating" value="TS-1088-AR02016"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c8aebdae-206c-5d02-b88e-36c5d07bd47f</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>TS-1088-AR02016</value>
+      <footprint>V5:SW2</footprint>
+      <fields>
+        <field name="LCSC">C720477</field>
+        <field name="Source">G.SW2</field>
+        <field name="Rating">TS-1088-AR02016</field>
+        <field name="Footprint">V5:SW2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Push" description=""/>
+      <property name="LCSC" value="C720477"/>
+      <property name="Source" value="G.SW2"/>
+      <property name="Rating" value="TS-1088-AR02016"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0375e0ed-2420-5b25-947b-31a218fdeff8</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>LTV-817S-TA1-C</value>
+      <footprint>V5:U1</footprint>
+      <fields>
+        <field name="LCSC">C109227</field>
+        <field name="Source">N.U1</field>
+        <field name="Rating">LTV-817S-TA1-C</field>
+        <field name="Footprint">V5:U1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_U1" description=""/>
+      <property name="LCSC" value="C109227"/>
+      <property name="Source" value="N.U1"/>
+      <property name="Rating" value="LTV-817S-TA1-C"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ab4cca6-9578-54a5-a2c3-218b602f6972</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>LTV-817S-TA1-C</value>
+      <footprint>V5:U2</footprint>
+      <fields>
+        <field name="LCSC">C109227</field>
+        <field name="Source">N.U2</field>
+        <field name="Rating">LTV-817S-TA1-C</field>
+        <field name="Footprint">V5:U2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_U2" description=""/>
+      <property name="LCSC" value="C109227"/>
+      <property name="Source" value="N.U2"/>
+      <property name="Rating" value="LTV-817S-TA1-C"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5df01984-eae5-537f-a126-9de6b429bb30</tstamps>
+    </comp>
+    <comp ref="U8">
+      <value>TPS62162DSGR</value>
+      <footprint>V5:U8</footprint>
+      <fields>
+        <field name="LCSC">C40256</field>
+        <field name="Source">备份预留后级</field>
+        <field name="Rating">TPS62162DSGR</field>
+        <field name="Footprint">V5:U8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_U8" description=""/>
+      <property name="LCSC" value="C40256"/>
+      <property name="Source" value="备份预留后级"/>
+      <property name="Rating" value="TPS62162DSGR"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa64ee40-1b06-541d-abd2-e32b79f80a5b</tstamps>
+    </comp>
+    <comp ref="U10">
+      <value>ESP32-S3-WROOM-1U-N4</value>
+      <footprint>V5:U10</footprint>
+      <fields>
+        <field name="LCSC">C2980296</field>
+        <field name="Source">G.U10</field>
+        <field name="Rating">ESP32-S3-WROOM-1U-N4</field>
+        <field name="Footprint">V5:U10</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_U10" description=""/>
+      <property name="LCSC" value="C2980296"/>
+      <property name="Source" value="G.U10"/>
+      <property name="Rating" value="ESP32-S3-WROOM-1U-N4"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5cdd423b-fc8c-59f3-ac18-a778b13bb5f1</tstamps>
+    </comp>
+    <comp ref="U11">
+      <value>TYPE-C 14PLC-H10.0</value>
+      <footprint>V5:U11</footprint>
+      <fields>
+        <field name="LCSC">C3151746</field>
+        <field name="Source">G.U11</field>
+        <field name="Rating">TYPE-C 14PLC-H10.0</field>
+        <field name="Footprint">V5:U11</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_U11" description=""/>
+      <property name="LCSC" value="C3151746"/>
+      <property name="Source" value="G.U11"/>
+      <property name="Rating" value="TYPE-C 14PLC-H10.0"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49d67492-084b-59d3-b560-22e85f91b106</tstamps>
+    </comp>
+    <comp ref="ZD1">
+      <value>BZT52C4V7</value>
+      <footprint>V5:ZD1</footprint>
+      <fields>
+        <field name="LCSC">C19077400</field>
+        <field name="Source">N.U3</field>
+        <field name="Rating">4.7V / BZT52C4V7</field>
+        <field name="Footprint">V5:ZD1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_ZD1" description=""/>
+      <property name="LCSC" value="C19077400"/>
+      <property name="Source" value="N.U3"/>
+      <property name="Rating" value="4.7V / BZT52C4V7"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17e99e67-a6a5-57d8-a6e6-b32ed9dca04f</tstamps>
+    </comp>
+    <comp ref="ZD2">
+      <value>BZT52C4V3</value>
+      <footprint>V5:ZD2</footprint>
+      <fields>
+        <field name="LCSC">C19077399</field>
+        <field name="Source">N.U4</field>
+        <field name="Rating">4.3V / BZT52C4V3</field>
+        <field name="Footprint">V5:ZD2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_ZD2" description=""/>
+      <property name="LCSC" value="C19077399"/>
+      <property name="Source" value="N.U4"/>
+      <property name="Rating" value="4.3V / BZT52C4V3"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17d0ec87-7f9c-5661-b7fc-61e83bae16b4</tstamps>
+    </comp>
+    <comp ref="ZD3">
+      <value>BZT52B15</value>
+      <footprint>V5:ZD3</footprint>
+      <fields>
+        <field name="LCSC">C22395570</field>
+        <field name="Source">N.U5</field>
+        <field name="Rating">15V ±2% / BZT52B15</field>
+        <field name="Footprint">V5:ZD3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="V5" part="Part_ZD3" description=""/>
+      <property name="LCSC" value="C22395570"/>
+      <property name="Source" value="N.U5"/>
+      <property name="Rating" value="15V ±2% / BZT52B15"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="OTGateway.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db53b10f-a64b-510d-b38d-0361997fa8ce</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="V5" part="C_H">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Inductor">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">Inductor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_CN1">
+      <fields>
+        <field name="Reference">CN</field>
+        <field name="Value">Part_CN1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OT1" type="passive"/>
+        <pin num="2" name="OT2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_D1">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_D2">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_D3">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_D4">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Part_D4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_LED1">
+      <fields>
+        <field name="Reference">LED</field>
+        <field name="Value">Part_LED1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_LED2">
+      <fields>
+        <field name="Reference">LED</field>
+        <field name="Value">Part_LED2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_LED3">
+      <fields>
+        <field name="Reference">LED</field>
+        <field name="Value">Part_LED3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Part_Q1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="C" type="passive"/>
+        <pin num="3" name="E" type="passive"/>
+        <pin num="4" name="C_TAB" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LED_A" type="passive"/>
+        <pin num="2" name="LED_K" type="passive"/>
+        <pin num="3" name="E" type="open_emitter"/>
+        <pin num="4" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_U10">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="3V3" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="GPIO4" type="bidirectional"/>
+        <pin num="5" name="GPIO5" type="bidirectional"/>
+        <pin num="6" name="GPIO6" type="bidirectional"/>
+        <pin num="7" name="GPIO7" type="bidirectional"/>
+        <pin num="8" name="GPIO15" type="bidirectional"/>
+        <pin num="9" name="GPIO16" type="bidirectional"/>
+        <pin num="10" name="GPIO17" type="bidirectional"/>
+        <pin num="11" name="GPIO18" type="bidirectional"/>
+        <pin num="12" name="GPIO8" type="bidirectional"/>
+        <pin num="13" name="GPIO19_USB_D-" type="bidirectional"/>
+        <pin num="14" name="GPIO20_USB_D+" type="bidirectional"/>
+        <pin num="15" name="GPIO3" type="bidirectional"/>
+        <pin num="16" name="GPIO46" type="bidirectional"/>
+        <pin num="17" name="GPIO9" type="bidirectional"/>
+        <pin num="18" name="GPIO10" type="output"/>
+        <pin num="19" name="GPIO11" type="output"/>
+        <pin num="20" name="GPIO12" type="bidirectional"/>
+        <pin num="21" name="GPIO13" type="bidirectional"/>
+        <pin num="22" name="GPIO14" type="bidirectional"/>
+        <pin num="23" name="GPIO21" type="bidirectional"/>
+        <pin num="24" name="GPIO47" type="bidirectional"/>
+        <pin num="25" name="GPIO48" type="bidirectional"/>
+        <pin num="26" name="GPIO45" type="bidirectional"/>
+        <pin num="27" name="GPIO0_BOOT" type="input"/>
+        <pin num="28" name="GPIO35_OT_RX" type="input"/>
+        <pin num="29" name="GPIO36_OT_TX" type="output"/>
+        <pin num="30" name="GPIO37" type="bidirectional"/>
+        <pin num="31" name="GPIO38" type="bidirectional"/>
+        <pin num="32" name="GPIO39" type="bidirectional"/>
+        <pin num="33" name="GPIO40" type="bidirectional"/>
+        <pin num="34" name="GPIO41" type="bidirectional"/>
+        <pin num="35" name="GPIO42" type="bidirectional"/>
+        <pin num="36" name="RXD0" type="bidirectional"/>
+        <pin num="37" name="TXD0" type="bidirectional"/>
+        <pin num="38" name="GPIO2" type="bidirectional"/>
+        <pin num="39" name="GPIO1" type="bidirectional"/>
+        <pin num="40" name="GND" type="power_in"/>
+        <pin num="41" name="EP_GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_U11">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U11</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="0" name="GND" type="passive"/>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="5V_SYS" type="passive"/>
+        <pin num="A5" name="USB_CC1" type="passive"/>
+        <pin num="A6" name="USB_D+" type="passive"/>
+        <pin num="A7" name="USB_D-" type="passive"/>
+        <pin num="A9" name="5V_SYS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="5V_SYS" type="passive"/>
+        <pin num="B5" name="USB_CC2" type="passive"/>
+        <pin num="B6" name="USB_D+" type="passive"/>
+        <pin num="B7" name="USB_D-" type="passive"/>
+        <pin num="B9" name="5V_SYS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_U2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LED_A" type="passive"/>
+        <pin num="2" name="LED_K" type="passive"/>
+        <pin num="3" name="E" type="open_emitter"/>
+        <pin num="4" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_U8">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Part_U8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PGND" type="power_in"/>
+        <pin num="2" name="VIN" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="AGND" type="power_in"/>
+        <pin num="5" name="FB_GND" type="input"/>
+        <pin num="6" name="VOS" type="input"/>
+        <pin num="7" name="SW" type="power_out"/>
+        <pin num="8" name="PG" type="open_collector"/>
+        <pin num="9" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_ZD1">
+      <fields>
+        <field name="Reference">ZD</field>
+        <field name="Value">Part_ZD1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_ZD2">
+      <fields>
+        <field name="Reference">ZD</field>
+        <field name="Value">Part_ZD2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Part_ZD3">
+      <fields>
+        <field name="Reference">ZD</field>
+        <field name="Value">Part_ZD3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="" type="passive"/>
+        <pin num="K" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="Push">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="V5" part="R_H">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="V5">
+      <uri>/home/pcb/V5/V5.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="3V3_SYS" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="L2" pin="2" pintype="passive"/>
+      <node ref="LED1" pin="A" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U10" pin="2" pinfunction="3V3" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="C" pintype="passive"/>
+      <node ref="U8" pin="6" pinfunction="VOS" pintype="input"/>
+    </net>
+    <net code="2" name="5V_SYS" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="U11" pin="A4" pinfunction="5V_SYS" pintype="passive"/>
+      <node ref="U11" pin="A9" pinfunction="5V_SYS" pintype="passive"/>
+      <node ref="U11" pin="B4" pinfunction="5V_SYS" pintype="passive"/>
+      <node ref="U11" pin="B9" pinfunction="5V_SYS" pintype="passive"/>
+      <node ref="U8" pin="2" pinfunction="VIN" pintype="power_in"/>
+      <node ref="U8" pin="3" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="3" name="ESP_EN" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+      <node ref="U10" pin="3" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="4" name="ESP_IO0" class="Default">
+      <node ref="SW2" pin="1" pintype="passive"/>
+      <node ref="U10" pin="27" pinfunction="GPIO0_BOOT" pintype="input"/>
+    </net>
+    <net code="5" name="GND" class="Default">
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="LED_K" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U10" pin="40" pinfunction="GND" pintype="power_in"/>
+      <node ref="U10" pin="41" pinfunction="EP_GND" pintype="power_in"/>
+      <node ref="U11" pin="0" pinfunction="GND" pintype="passive"/>
+      <node ref="U11" pin="A1" pinfunction="GND" pintype="passive"/>
+      <node ref="U11" pin="A12" pinfunction="GND" pintype="passive"/>
+      <node ref="U11" pin="B1" pinfunction="GND" pintype="passive"/>
+      <node ref="U11" pin="B12" pinfunction="GND" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="PGND" pintype="power_in"/>
+      <node ref="U8" pin="4" pinfunction="AGND" pintype="power_in"/>
+      <node ref="U8" pin="5" pinfunction="FB_GND" pintype="input"/>
+      <node ref="U8" pin="8" pinfunction="PG" pintype="open_collector"/>
+      <node ref="U8" pin="9" pinfunction="EP" pintype="power_in"/>
+    </net>
+    <net code="6" name="LED1_K" class="Default">
+      <node ref="LED1" pin="K" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+    </net>
+    <net code="7" name="LED2_DRV" class="Default">
+      <node ref="LED2" pin="A" pintype="passive"/>
+      <node ref="U10" pin="18" pinfunction="GPIO10" pintype="output"/>
+    </net>
+    <net code="8" name="LED2_K" class="Default">
+      <node ref="LED2" pin="K" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+    </net>
+    <net code="9" name="LED3_DRV" class="Default">
+      <node ref="LED3" pin="A" pintype="passive"/>
+      <node ref="U10" pin="19" pinfunction="GPIO11" pintype="output"/>
+    </net>
+    <net code="10" name="LED3_K" class="Default">
+      <node ref="LED3" pin="K" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+    </net>
+    <net code="11" name="OT1" class="Default">
+      <node ref="CN1" pin="1" pinfunction="OT1" pintype="passive"/>
+      <node ref="D1" pin="A" pintype="passive"/>
+      <node ref="D3" pin="K" pintype="passive"/>
+    </net>
+    <net code="12" name="OT2" class="Default">
+      <node ref="CN1" pin="2" pinfunction="OT2" pintype="passive"/>
+      <node ref="D2" pin="A" pintype="passive"/>
+      <node ref="D4" pin="K" pintype="passive"/>
+    </net>
+    <net code="13" name="OT_B" class="Default">
+      <node ref="Q1" pin="1" pinfunction="B" pintype="input"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="C" pintype="passive"/>
+      <node ref="ZD3" pin="K" pintype="passive"/>
+    </net>
+    <net code="14" name="OT_C" class="Default">
+      <node ref="Q1" pin="2" pinfunction="C" pintype="passive"/>
+      <node ref="Q1" pin="4" pinfunction="C_TAB" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="ZD1" pin="K" pintype="passive"/>
+    </net>
+    <net code="15" name="OT_E1" class="Default">
+      <node ref="U1" pin="3" pinfunction="E" pintype="open_emitter"/>
+      <node ref="ZD2" pin="K" pintype="passive"/>
+    </net>
+    <net code="16" name="OT_N" class="Default">
+      <node ref="D3" pin="A" pintype="passive"/>
+      <node ref="D4" pin="A" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="LED_K" pintype="passive"/>
+      <node ref="ZD1" pin="A" pintype="passive"/>
+      <node ref="ZD2" pin="A" pintype="passive"/>
+      <node ref="ZD3" pin="A" pintype="passive"/>
+    </net>
+    <net code="17" name="OT_P" class="Default">
+      <node ref="D1" pin="K" pintype="passive"/>
+      <node ref="D2" pin="K" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="E" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="OT_RX" class="Default">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U10" pin="28" pinfunction="GPIO35_OT_RX" pintype="input"/>
+      <node ref="U2" pin="3" pinfunction="E" pintype="open_emitter"/>
+    </net>
+    <net code="19" name="OT_RX_A" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="LED_A" pintype="passive"/>
+    </net>
+    <net code="20" name="OT_TX" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U10" pin="29" pinfunction="GPIO36_OT_TX" pintype="output"/>
+    </net>
+    <net code="21" name="TPS_SW" class="Default">
+      <node ref="L2" pin="1" pintype="passive"/>
+      <node ref="U8" pin="7" pinfunction="SW" pintype="power_out"/>
+    </net>
+    <net code="22" name="TX_A" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="LED_A" pintype="passive"/>
+    </net>
+    <net code="23" name="USB_CC1" class="Default">
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U11" pin="A5" pinfunction="USB_CC1" pintype="passive"/>
+    </net>
+    <net code="24" name="USB_CC2" class="Default">
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U11" pin="B5" pinfunction="USB_CC2" pintype="passive"/>
+    </net>
+    <net code="25" name="USB_D+" class="Default">
+      <node ref="U10" pin="14" pinfunction="GPIO20_USB_D+" pintype="bidirectional"/>
+      <node ref="U11" pin="A6" pinfunction="USB_D+" pintype="passive"/>
+      <node ref="U11" pin="B6" pinfunction="USB_D+" pintype="passive"/>
+    </net>
+    <net code="26" name="USB_D-" class="Default">
+      <node ref="U10" pin="13" pinfunction="GPIO19_USB_D-" pintype="bidirectional"/>
+      <node ref="U11" pin="A7" pinfunction="USB_D-" pintype="passive"/>
+      <node ref="U11" pin="B7" pinfunction="USB_D-" pintype="passive"/>
+    </net>
+    <net code="27" name="unconnected-(U10-GPIO1-Pad39)" class="Default">
+      <node ref="U10" pin="39" pinfunction="GPIO1" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(U10-GPIO2-Pad38)" class="Default">
+      <node ref="U10" pin="38" pinfunction="GPIO2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(U10-GPIO3-Pad15)" class="Default">
+      <node ref="U10" pin="15" pinfunction="GPIO3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(U10-GPIO4-Pad4)" class="Default">
+      <node ref="U10" pin="4" pinfunction="GPIO4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(U10-GPIO5-Pad5)" class="Default">
+      <node ref="U10" pin="5" pinfunction="GPIO5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(U10-GPIO6-Pad6)" class="Default">
+      <node ref="U10" pin="6" pinfunction="GPIO6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(U10-GPIO7-Pad7)" class="Default">
+      <node ref="U10" pin="7" pinfunction="GPIO7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(U10-GPIO8-Pad12)" class="Default">
+      <node ref="U10" pin="12" pinfunction="GPIO8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(U10-GPIO9-Pad17)" class="Default">
+      <node ref="U10" pin="17" pinfunction="GPIO9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(U10-GPIO12-Pad20)" class="Default">
+      <node ref="U10" pin="20" pinfunction="GPIO12" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(U10-GPIO13-Pad21)" class="Default">
+      <node ref="U10" pin="21" pinfunction="GPIO13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U10-GPIO14-Pad22)" class="Default">
+      <node ref="U10" pin="22" pinfunction="GPIO14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(U10-GPIO15-Pad8)" class="Default">
+      <node ref="U10" pin="8" pinfunction="GPIO15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(U10-GPIO16-Pad9)" class="Default">
+      <node ref="U10" pin="9" pinfunction="GPIO16" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(U10-GPIO17-Pad10)" class="Default">
+      <node ref="U10" pin="10" pinfunction="GPIO17" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U10-GPIO18-Pad11)" class="Default">
+      <node ref="U10" pin="11" pinfunction="GPIO18" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(U10-GPIO21-Pad23)" class="Default">
+      <node ref="U10" pin="23" pinfunction="GPIO21" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(U10-GPIO37-Pad30)" class="Default">
+      <node ref="U10" pin="30" pinfunction="GPIO37" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(U10-GPIO38-Pad31)" class="Default">
+      <node ref="U10" pin="31" pinfunction="GPIO38" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(U10-GPIO39-Pad32)" class="Default">
+      <node ref="U10" pin="32" pinfunction="GPIO39" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(U10-GPIO40-Pad33)" class="Default">
+      <node ref="U10" pin="33" pinfunction="GPIO40" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(U10-GPIO41-Pad34)" class="Default">
+      <node ref="U10" pin="34" pinfunction="GPIO41" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(U10-GPIO42-Pad35)" class="Default">
+      <node ref="U10" pin="35" pinfunction="GPIO42" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(U10-GPIO45-Pad26)" class="Default">
+      <node ref="U10" pin="26" pinfunction="GPIO45" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U10-GPIO46-Pad16)" class="Default">
+      <node ref="U10" pin="16" pinfunction="GPIO46" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U10-GPIO47-Pad24)" class="Default">
+      <node ref="U10" pin="24" pinfunction="GPIO47" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U10-GPIO48-Pad25)" class="Default">
+      <node ref="U10" pin="25" pinfunction="GPIO48" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U10-RXD0-Pad36)" class="Default">
+      <node ref="U10" pin="36" pinfunction="RXD0" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U10-TXD0-Pad37)" class="Default">
+      <node ref="U10" pin="37" pinfunction="TXD0" pintype="bidirectional+no_connect"/>
+    </net>
+  </nets>
+</export>

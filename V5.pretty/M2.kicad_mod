@@ -1,0 +1,5 @@
+(footprint "M2" (version 20241229)(generator "pcbnew")(layer "F.Cu")
+(property "Reference" "REF**" (at 0 0 0)(layer "F.Fab") (hide yes)(effects(font(size 0.55 0.55)(thickness 0.09))))
+(property "Value" "M2 NPTH" (at 0 0 0)(layer "F.Fab") (hide yes)(effects(font(size 0.55 0.55)(thickness 0.09))))
+(attr exclude_from_pos_files exclude_from_bom board_only)
+(pad "" np_thru_hole circle (at 0 0)(size 2.2 2.2)(drill 2.2)(layers "*.Cu" "*.Mask")))

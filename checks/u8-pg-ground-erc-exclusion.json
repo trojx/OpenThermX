@@ -1,0 +1,10 @@
+{
+  "scope": "One KiCad pin_to_pin exclusion for unused U8 PG(8), intentionally grounded per TI instructions; no global rule changes",
+  "record": "pin_to_pin|5080000|495300|67a1892d-e427-5ce5-8631-5e67e202e363|d3ab0523-70e2-52d6-8735-66742f92dab9|/739c553c-e63e-59c5-b447-492703f42792/|/739c553c-e63e-59c5-b447-492703f42792/|/739c553c-e63e-59c5-b447-492703f42792/",
+  "comment": "U8 PG(8) is unused and grounded as permitted by TI SLVSAM2E section 8.3.3; GND PWR_FLAG is a KiCad modeling conflict.",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/tps62162.pdf",
+  "datasheet_section": "SLVSAM2E, 8.3.3: unused PG may be connected to GND",
+  "original_diagnostic": "u8-pg-ground-erc-before-local-exclusion.json",
+  "visible_note": "Power-supply group on both editable schematics and schematic previews",
+  "native_handling": "Native ERC accepts the grounded PG output; no native rule override is required"
+}

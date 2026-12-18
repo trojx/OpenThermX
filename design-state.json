@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "baseline_id": "V5-source-based-36",
+  "user_confirmation": "Approved 36-part source/newpcb design; implementation authorized and completed in this session.",
+  "status": {
+    "documentation_and_logical_inputs": "synchronized",
+    "schematic": "completed_36_parts_KiCad_and_native_ERC_passed",
+    "PCB": "completed_routed_50x35mm_2layer_34_top_SMT_2_top_THT_or_mixed",
+    "native_epro2": "corrected_standard_packages_and_grouped_BOM_native_import_passed",
+    "generators": "adapted_to_approved_36_part_inputs",
+    "next_action": "Corrected epro2 is ready for the user to repeat the online factory check; online check and hardware measurements remain unperformed."
+  },
+  "counts": {
+    "total": 36,
+    "SMT_top": 34,
+    "SMT_bottom": 0,
+    "THT_or_mixed_top": 2,
+    "mechanical_holes": 4,
+    "fill_to_47": false
+  },
+  "constraints": {
+    "board_mm": [
+      50,
+      35
+    ],
+    "copper_layers": 2,
+    "ambient_C": [
+      0,
+      65
+    ],
+    "power_entry": "one USB-C power and download port",
+    "input_V": [
+      4.75,
+      5.25
+    ],
+    "specified_source_min_A": 1,
+    "generic_USB2_full_load_claim": false,
+    "module": "ESP32-S3-WROOM-1U-N4",
+    "additional_independent_ICs": false,
+    "capacitor_arrays": false,
+    "source_runtime_baseline_accepted": true,
+    "full_temperature_OT_protocol_certification_claim": false,
+    "create_Trellis_task": false,
+    "manufacturing_exports": false,
+    "uploads_or_orders": false
+  },
+  "authority": {
+    "procurement": "bom-plan.csv",
+    "logical_connections": "design/parts.json",
+    "handoff": "IMPLEMENTATION-HANDOFF.md",
+    "source_evidence": "research/source-baseline/source-evidence.json",
+    "old_gate": "research/assessment-gate.json",
+    "native_procurement_attributes": "design/assembly-metadata.json"
+  },
+  "cancelled_refs": [
+    "U9",
+    "U12",
+    "U13",
+    "U14",
+    "U15",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "R17",
+    "R18",
+    "R19"
+  ],
+  "restored_refs": [
+    "ZD1",
+    "R5"
+  ],
+  "cancelled_IC_families": [
+    "TPS2553",
+    "TLV803E",
+    "INA190",
+    "TLV6700",
+    "TLVH431"
+  ],
+  "pin_contract": {
+    "module_13_GPIO19": "USB_D-",
+    "module_14_GPIO20": "USB_D+",
+    "module_18_GPIO10": "LED2_DRV",
+    "module_19_GPIO11": "LED3_DRV",
+    "module_27_GPIO0": "ESP_IO0",
+    "module_28_GPIO35": "OT_RX, HIGH means high OT current",
+    "module_29_GPIO36": "OT_TX, HIGH means low OT voltage",
+    "module_4_GPIO4": "unused, no USB_PWR_FAULT"
+  },
+  "geometry": {
+    "hole_diameter_mm": 2.2,
+    "hole_keepout_diameter_mm": 6,
+    "hole_centers_lower_left_mm": [
+      [
+        4,
+        4
+      ],
+      [
+        46,
+        4
+      ],
+      [
+        46,
+        31
+      ],
+      [
+        4,
+        31
+      ]
+    ],
+    "placement_to_be_regenerated": false,
+    "placement": "design/placement.json"
+  },
+  "protection": {
+    "older_file_manifest": "checks/protected-before.json",
+    "legacy_CAD_manifest": "design/legacy-cad-before.json",
+    "legacy_CAD_archive": "history/47-part-draft",
+    "approved_inputs_archive": "history/approved-inputs-before-implementation"
+  },
+  "selected_procurement_snapshot": {
+    "date": "2026-12-17",
+    "free_fee_positions": 31,
+    "total_positions": 36
+  },
+  "input_sha256": {
+    "README.md": "2fdc10fe21c624bb2fab806b03c6560b9fe84d12c23441297faf70bc7a1ceb6d",
+    "IMPLEMENTATION-HANDOFF.md": "3e64a3bdce3a4b53432bc84a53e388270a871598849002d3f20ebea73ffdd67e",
+    "bom-plan.csv": "8961d49644f07aef75cc1460c52527bdcb24a9049cc580a175450c110920f05a",
+    "design/parts.json": "26c83e1ea43aa41434a855142f3346f75814f98e1d6f0604a832826ffedc9078",
+    "tools/README.md": "29698a55c31ccea7d9440689619c5da5cb2df7626790a912929676c7b914562a",
+    "research/source-baseline/README.md": "d4bf96f1f11759a4ab57683bd29f241d13addbb3ffda1f7819e9efa9832ae834",
+    "research/source-baseline/source-evidence.json": "15b9b9ac74e70fcee1fa28ff0c1ab362bb356f898c3ea582b336a513a6f97b19",
+    "research/source-baseline/free-fee-matches.json": "4e01543d5506dc77b1b9f1d1960fa0560aa30ec73c5ec4c26a0786daf9844453",
+    "research/source-baseline/official-free-fee-20261217.xlsx": "0aab2decbc23bcb5b450695ded78cac936ec23b74d4f838a12ed083f9bf70ac0",
+    "research/assessment-gate.json": "59715681b53edc0c483e31f01d44c7cadba37d8d71443b7b2ea437e33d02082f",
+    "design/legacy-cad-before.json": "0f8fea70820cbc6e79431b1c0a23e9d7aa1737b14bfb0a7965bd7151d83325d0",
+    "design/placement.json": "515dba01e1b5c3779ca12216d727a473fd7406796670d84c434a6f3527eb73da",
+    "design/assembly-metadata.json": "9dd4e8d3044dbd029d501c220858e9885985b518ecf9bd09f5ef5b4421a87f18"
+  },
+  "verification": {
+    "KiCad_ERC_violations": 0,
+    "KiCad_DRC_violations": 0,
+    "KiCad_unconnected": 0,
+    "native_ERC_violations": 0,
+    "native_DRC_violations": 0,
+    "native_ratlines": 0,
+    "schematic_PCB_BOM_pin_identity_matches": true,
+    "native_client": "4.1.128.eafc08c8",
+    "native_mode": "OFFLINE; bwrap --unshare-all",
+    "native_outline_verification": "client-imported PCB1.epcb2; SDK polygon getter returned wrong geometry for the same ID, recorded as API limitation",
+    "native_pads_and_NPTH_checked": true,
+    "protected_files": 541,
+    "protected_changed": 0,
+    "hardware_measurements_performed": false,
+    "manufacturing_exports": false,
+    "uploads_or_orders": false,
+    "reports": [
+      "checks/erc.json",
+      "checks/drc.json",
+      "checks/consistency.json",
+      "checks/geometry.json",
+      "checks/native/native.json",
+      "checks/native/geometry.json",
+      "checks/protection.json",
+      "checks/assembly.json",
+      "checks/assembly-quality.json"
+    ],
+    "native_BOM_export_rows": 23,
+    "native_BOM_export_quantity": 36,
+    "native_BOM_export_styles": [
+      "schematic default",
+      "schematic with Device/Name",
+      "PCB default",
+      "PCB with Device/Name"
+    ],
+    "native_standard_procurement_packages_checked": true,
+    "BOM_regression_tests_passed": 6,
+    "online_factory_check_performed": false,
+    "BOM_verification_exports": true
+  },
+  "outputs": {
+    "KiCad_schematic": "OTGateway.kicad_sch",
+    "KiCad_PCB": "OTGateway.kicad_pcb",
+    "native_epro2": "嘉立创EDA/OTGateway-V5.epro2",
+    "native_unpacked": "嘉立创EDA/OTGateway-V5/OTGateway-V5.epru",
+    "implementation_record": "IMPLEMENTATION-RESULTS.md",
+    "netlist": "checks/netlist.xml",
+    "BOM": "bom-plan.csv",
+    "artifact_manifest": "checks/artifact-sha256.json",
+    "native_BOM_verification": "checks/native/BOM-pcb-default.tsv"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "query": "边框",
+  "total": 11,
+  "matches": [
+    {
+      "name": "IPCB_PrimitiveFill",
+      "comment": "填充图元",
+      "visibility": "public",
+      "matchedMethods": [
+        "convertToPour"
+      ]
+    },
+    {
+      "name": "IPCB_PrimitivePolyline",
+      "comment": "折线图元",
+      "visibility": "public",
+      "matchedMethods": [
+        "convertToPour"
+      ]
+    },
+    {
+      "name": "IPCB_PrimitivePour",
+      "comment": "覆铜边框图元",
+      "visibility": "public",
+      "matchedMethods": [
+        "getState_PourName",
+        "setState_PourName"
+      ]
+    },
+    {
+      "name": "IPCB_PrimitivePoured",
+      "comment": "覆铜填充图元",
+      "visibility": "public",
+      "matchedMethods": [
+        "getState_PourPrimitiveId"
+      ]
+    },
+    {
+      "name": "IPCB_PrimitiveRegion",
+      "comment": "区域图元",
+      "visibility": "public",
+      "matchedMethods": [
+        "convertToPour"
+      ]
+    },
+    {
+      "name": "ISCH_PrimitiveRectangle",
+      "comment": "矩形图元",
+      "visibility": "public",
+      "matchedMethods": [
+        "getState_Color",
+        "setState_Color"
+      ]
+    },
+    {
+      "name": "PCB_Primitive",
+      "comment": "PCB & 封装 / 图元类",
+      "visibility": "public",
+      "matchedMethods": [
+        "getPrimitiveBoardLine"
+      ]
+    },
+    {
+      "name": "PCB_PrimitivePour",
+      "comment": "PCB & 封装 / 覆铜边框图元类",
+      "visibility": "public",
+      "matchedMethods": [
+        "create",
+        "delete",
+        "modify",
+        "get",
+        "getAllPrimitiveId",
+        "getAll"
+      ]
+    },
+    {
+      "name": "BorderConfig",
+      "comment": "边框配置"
+    },
+    {
+      "name": "ESYS_ImportProjectBoardOutlineSource",
+      "comment": "导入工程板边框来源",
+      "visibility": "public"
+    },
+    {
+      "name": "IPCB_PrimitivePourModifyOptions",
+      "comment": "覆铜边框图元修改参数",
+      "visibility": "public"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "parts": 36,
+  "V3_read_only": "SOD-123 A/K, C720477 switch, C2296 LED A/K",
+  "V4_read_only": "remaining compatible packages including LTV817, BCP53 and TPS62162",
+  "authority": [
+    "bom-plan.csv",
+    "design/parts.json"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "description": "Native project procurement attributes by supplier code; physical footprint definitions remain independent.",
+  "parts": {
+    "C7429632": {
+      "manufacturer_part": "ZX-XH2.54-2PZZ",
+      "manufacturer": "Megastar(兆星)",
+      "package": "插件,P=2.5mm",
+      "value": "ZX-XH2.54-2PZZ",
+      "comment": "ZX-XH2.54-2PZZ",
+      "source": "newpcb/boiler-controller.epru DEVICE META"
+    },
+    "C3151746": {
+      "manufacturer_part": "TYPE-C 14PLC-H10.0",
+      "manufacturer": "SHOU HAN(首韩)",
+      "package": "插件",
+      "value": "TYPE-C 14PLC-H10.0",
+      "comment": "TYPE-C 14PLC-H10.0",
+      "source": "OpenTherm Gateway.epru DEVICE META"
+    },
+    "C2128": {
+      "manufacturer_part": "1N4148WS",
+      "manufacturer": "CJ(江苏长电/长晶)",
+      "package": "SOD-323",
+      "value": "1N4148WS",
+      "comment": "1N4148WS",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C41375110": {
+      "manufacturer_part": "BCP53-16",
+      "manufacturer": "R+O(宏嘉诚)",
+      "package": "SOT-223",
+      "value": "BCP53-16",
+      "comment": "BCP53-16",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C109227": {
+      "manufacturer_part": "LTV-817S-TA1-C",
+      "manufacturer": "LITEON(光宝)",
+      "package": "SMD-4P",
+      "value": "LTV-817S-TA1-C",
+      "comment": "DC输入 隔离电压(rms):5000V",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C19077400": {
+      "manufacturer_part": "BZT52C4V7",
+      "manufacturer": "R+O(宏嘉诚)",
+      "package": "SOD-123",
+      "value": "4.7V / BZT52C4V7",
+      "comment": "BZT52C4V7",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C19077399": {
+      "manufacturer_part": "BZT52C4V3",
+      "manufacturer": "R+O(宏嘉诚)",
+      "package": "SOD-123",
+      "value": "4.3V / BZT52C4V3",
+      "comment": "BZT52C4V3",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C22395570": {
+      "manufacturer_part": "BZT52B15",
+      "manufacturer": "R+O(宏嘉诚)",
+      "package": "SOD-123",
+      "value": "15V ±2% / BZT52B15",
+      "comment": "BZT52B15",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C17630": {
+      "manufacturer_part": "0805W8F3300T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0805",
+      "value": "330Ω",
+      "comment": "厚膜电阻 330Ω ±1% 125mW",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C17557": {
+      "manufacturer_part": "0805W8F2200T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0805",
+      "value": "220Ω",
+      "comment": "厚膜电阻 220Ω ±1% 125mW",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C17408": {
+      "manufacturer_part": "0805W8F1000T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0805",
+      "value": "100Ω",
+      "comment": "厚膜电阻 100Ω ±1% 125mW",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C4310": {
+      "manufacturer_part": "0805W8F1501T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0805",
+      "value": "1.5kΩ",
+      "comment": "厚膜电阻 1.5kΩ ±1% 125mW",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C40256": {
+      "manufacturer_part": "TPS62162DSGR",
+      "manufacturer": "TI(德州仪器)",
+      "package": "WSON-8-EP(2x2)",
+      "value": "TPS62162DSGR",
+      "comment": "TPS62162DSGR",
+      "source": "https://jlcpcb.com/partdetail/TexasInstruments-TPS62162DSGR/C40256"
+    },
+    "C2683174": {
+      "manufacturer_part": "VLS3012CX-2R2M-1",
+      "manufacturer": "TDK",
+      "package": "SMD,3x3mm",
+      "value": "VLS3012CX-2R2M-1 2.2uH",
+      "comment": "VLS3012CX-2R2M-1",
+      "source": "V4/research/catalog-identities.json"
+    },
+    "C15850": {
+      "manufacturer_part": "CL21A106KAYNNNE",
+      "manufacturer": "SAMSUNG(三星)",
+      "package": "0805",
+      "value": "10uF / 25V",
+      "comment": "10uF ±10% 25V",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C12891": {
+      "manufacturer_part": "CL31A226KAHNNNE",
+      "manufacturer": "SAMSUNG(三星)",
+      "package": "1206",
+      "value": "22uF / 25V",
+      "comment": "22uF ±10% 25V",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C2980296": {
+      "manufacturer_part": "ESP32-S3-WROOM-1U-N4",
+      "manufacturer": "ESPRESSIF(乐鑫)",
+      "package": "SMD,19.2x18mm",
+      "value": "ESP32-S3-WROOM-1U-N4",
+      "comment": "ESP32-S3-WROOM-1U-N4",
+      "source": "https://item.szlcsc.com/3401548.html"
+    },
+    "C720477": {
+      "manufacturer_part": "TS-1088-AR02016",
+      "manufacturer": "XUNPU(讯普)",
+      "package": "SMD,4x3mm",
+      "value": "TS-1088-AR02016",
+      "comment": "3.9*3*2mm 立贴 轻触开关",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C17414": {
+      "manufacturer_part": "0805W8F1002T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0805",
+      "value": "10kΩ",
+      "comment": "厚膜电阻 10kΩ ±1% 125mW",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C27834": {
+      "manufacturer_part": "0805W8F5101T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "package": "0805",
+      "value": "5.1kΩ",
+      "comment": "厚膜电阻 5.1kΩ ±1% 125mW",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C28323": {
+      "manufacturer_part": "CL21B105KBFNNNE",
+      "manufacturer": "SAMSUNG(三星)",
+      "package": "0805",
+      "value": "1uF / 50V",
+      "comment": "1uF ±10% 50V",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C49678": {
+      "manufacturer_part": "CC0805KRX7R9BB104",
+      "manufacturer": "YAGEO(国巨)",
+      "package": "0805",
+      "value": "100nF / 50V",
+      "comment": "100nF ±10% 50V",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    },
+    "C2296": {
+      "manufacturer_part": "KT-0805Y",
+      "manufacturer": "KENTO",
+      "package": "0805",
+      "value": "KT-0805Y",
+      "comment": "0805 黄灯 高亮",
+      "source": "V5/research/source-baseline/free-fee-matches.json"
+    }
+  }
+}

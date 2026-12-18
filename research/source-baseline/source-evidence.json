@@ -1,0 +1,1042 @@
+{
+  "G": {
+    "path": "OpenTherm Gateway.epru",
+    "sha256": "c3912b1cfc4634a8cb2f2e24c94f7ec678bb8c2f74bd80d593112350ddd8b5aa",
+    "parts": {
+      "SW2": {
+        "PCB_component_line": 13983,
+        "model": "TS-1088R-02026",
+        "source_catalog_identity": "C455280",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "ESP_IO0",
+          "2": "GND"
+        }
+      },
+      "L1": {
+        "PCB_component_line": 13990,
+        "model": "SZYY0805YG",
+        "source_catalog_identity": "C434435",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "$3N8827",
+          "1": "3.3V_B"
+        }
+      },
+      "L2": {
+        "PCB_component_line": 13995,
+        "model": "SZYY0805YG",
+        "source_catalog_identity": "C434435",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "$3N8868",
+          "1": "LED2"
+        }
+      },
+      "C4": {
+        "PCB_component_line": 14001,
+        "model": "GRM21BR71H104KA01L",
+        "source_catalog_identity": "C77082",
+        "value": null,
+        "name": "100nF",
+        "pins": {
+          "2": "GND",
+          "1": "ESP_EN"
+        }
+      },
+      "L3": {
+        "PCB_component_line": 14008,
+        "model": "SZYY0805YG",
+        "source_catalog_identity": "C434435",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "$3N8909",
+          "1": "LED3"
+        }
+      },
+      "R1": {
+        "PCB_component_line": 14014,
+        "model": "0805W8F1000T5E",
+        "source_catalog_identity": "C17408",
+        "value": "100Ω",
+        "name": "={Value}",
+        "pins": {
+          "2": "$3N8827",
+          "1": "GND"
+        }
+      },
+      "R2": {
+        "PCB_component_line": 14021,
+        "model": "0805W8F4701T5E",
+        "source_catalog_identity": "C17673",
+        "value": "4.7kΩ",
+        "name": "={Value}",
+        "pins": {
+          "2": "3.3V",
+          "1": "TEMP1"
+        }
+      },
+      "R3": {
+        "PCB_component_line": 14027,
+        "model": "0805W8F3300T5E",
+        "source_catalog_identity": "C17630",
+        "value": "330Ω",
+        "name": "={Value}",
+        "pins": {
+          "2": "$3N977",
+          "1": "OT_L"
+        }
+      },
+      "R4": {
+        "PCB_component_line": 14032,
+        "model": "0805W8F2200T5E",
+        "source_catalog_identity": "C17557",
+        "value": "220Ω",
+        "name": "={Value}",
+        "pins": {
+          "2": "$3N979",
+          "1": "$3N974"
+        }
+      },
+      "R5": {
+        "PCB_component_line": 14037,
+        "model": "0805W8F1000T5E",
+        "source_catalog_identity": "C17408",
+        "value": "100Ω",
+        "name": "={Value}",
+        "pins": {
+          "2": "$3N974",
+          "1": "OT_N"
+        }
+      },
+      "R6": {
+        "PCB_component_line": 14042,
+        "model": "0805W8F3300T5E",
+        "source_catalog_identity": "C17630",
+        "value": "330Ω",
+        "name": "={Value}",
+        "pins": {
+          "2": "OT_OUT",
+          "1": "$3N973"
+        }
+      },
+      "R7": {
+        "PCB_component_line": 14047,
+        "model": "0805W8F1501T5E",
+        "source_catalog_identity": "C4310",
+        "value": "1.5kΩ",
+        "name": "={Value}",
+        "pins": {
+          "2": "GND",
+          "1": "OT_IN"
+        }
+      },
+      "R10": {
+        "PCB_component_line": 14053,
+        "model": "0805W8F4701T5E",
+        "source_catalog_identity": "C17673",
+        "value": "4.7kΩ",
+        "name": "={Value}",
+        "pins": {
+          "2": "TEMP2",
+          "1": "3.3V"
+        }
+      },
+      "U2": {
+        "PCB_component_line": 14059,
+        "model": "HLK-PM01",
+        "source_catalog_identity": "C209903",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "4": "$6N2678",
+          "3": "GND",
+          "2": "$6N2675",
+          "1": "N"
+        }
+      },
+      "C5": {
+        "PCB_component_line": 14069,
+        "model": "GRM21BR61C106KE15L",
+        "source_catalog_identity": "C77075",
+        "value": "10uF",
+        "name": "={Value}",
+        "pins": {
+          "2": "3.3V_B",
+          "1": "GND"
+        }
+      },
+      "C6": {
+        "PCB_component_line": 14075,
+        "model": "GRM21BR71H104KA01L",
+        "source_catalog_identity": "C77082",
+        "value": null,
+        "name": "100nF",
+        "pins": {
+          "2": "GND",
+          "1": "3.3V_B"
+        }
+      },
+      "R11": {
+        "PCB_component_line": 14082,
+        "model": "0805W8F5101T5E",
+        "source_catalog_identity": "C27834",
+        "value": "5.1kΩ",
+        "name": "={Value}",
+        "pins": {
+          "2": "3.3V_B",
+          "1": "ESP_EN"
+        }
+      },
+      "U11": {
+        "PCB_component_line": 14088,
+        "model": "TYPE-C 14PLC-H10.0",
+        "source_catalog_identity": "C3151746",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "0": "GND",
+          "B12": "GND",
+          "B9": "5V_B",
+          "B7": "USB_D-",
+          "B6": "USB_D+",
+          "B5": "USB_CC2",
+          "B4": "5V_B",
+          "B1": "GND",
+          "A12": "GND",
+          "A7": "USB_D-",
+          "A6": "USB_D+",
+          "A5": "USB_CC1",
+          "A4": "5V_B",
+          "A1": "GND",
+          "A9": "5V_B"
+        }
+      },
+      "U10": {
+        "PCB_component_line": 14111,
+        "model": "ESP32-S3-WROOM-1U-N4",
+        "source_catalog_identity": "C2980296",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "GND",
+          "2": "3.3V_B",
+          "3": "ESP_EN",
+          "4": "CC_IN_B",
+          "5": "",
+          "6": "",
+          "7": "",
+          "8": "",
+          "9": "CC_OUT_B",
+          "10": "",
+          "11": "",
+          "12": "",
+          "13": "USB_D-",
+          "14": "USB_D+",
+          "15": "",
+          "16": "",
+          "17": "",
+          "18": "LED2",
+          "19": "LED3",
+          "20": "TEMP2_B",
+          "21": "TEMP1_B",
+          "22": "",
+          "23": "",
+          "24": "",
+          "25": "",
+          "26": "",
+          "27": "ESP_IO0",
+          "28": "OT_IN",
+          "29": "OT_OUT",
+          "30": "",
+          "31": "",
+          "32": "",
+          "33": "",
+          "34": "",
+          "35": "",
+          "36": "",
+          "37": "",
+          "38": "",
+          "39": "",
+          "40": "GND",
+          "41": "GND",
+          "e8": "GND",
+          "e9": "GND",
+          "e10": "GND",
+          "e11": "GND",
+          "e12": "GND",
+          "e13": "GND",
+          "e14": "GND",
+          "e15": "GND",
+          "e16": "GND",
+          "e17": "GND",
+          "e18": "GND",
+          "e19": "GND"
+        }
+      },
+      "R14": {
+        "PCB_component_line": 14177,
+        "model": "0805W8F2200T5E",
+        "source_catalog_identity": "C17557",
+        "value": "220Ω",
+        "name": "={Value}",
+        "pins": {
+          "2": "CC_OUT",
+          "1": "CC_OUT_A"
+        }
+      },
+      "R15": {
+        "PCB_component_line": 14183,
+        "model": "0805W8F2200T5E",
+        "source_catalog_identity": "C17557",
+        "value": "220Ω",
+        "name": "={Value}",
+        "pins": {
+          "2": "CC_IN",
+          "1": "CC_IN_A"
+        }
+      },
+      "R16": {
+        "PCB_component_line": 14188,
+        "model": "0805W8F5101T5E",
+        "source_catalog_identity": "C27834",
+        "value": "5.1kΩ",
+        "name": "={Value}",
+        "pins": {
+          "2": "GND",
+          "1": "CC_IN_A"
+        }
+      },
+      "R12": {
+        "PCB_component_line": 14194,
+        "model": "0805W8F5101T5E",
+        "source_catalog_identity": "C27834",
+        "value": "5.1kΩ",
+        "name": "={Value}",
+        "pins": {
+          "2": "GND",
+          "1": "USB_CC1"
+        }
+      },
+      "R13": {
+        "PCB_component_line": 14201,
+        "model": "0805W8F5101T5E",
+        "source_catalog_identity": "C27834",
+        "value": "5.1kΩ",
+        "name": "={Value}",
+        "pins": {
+          "2": "GND",
+          "1": "USB_CC2"
+        }
+      },
+      "F2": {
+        "PCB_component_line": 14207,
+        "model": "MF-MSMF110/16-2",
+        "source_catalog_identity": "C210834",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "5V",
+          "1": "$6N2678"
+        }
+      },
+      "Q1": {
+        "PCB_component_line": 14214,
+        "model": "BC858A",
+        "source_catalog_identity": "C8583",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "$3N977",
+          "2": "OT_L",
+          "3": "$3N979"
+        }
+      },
+      "ZD1": {
+        "PCB_component_line": 14221,
+        "model": "BZV55C4V7",
+        "source_catalog_identity": "C545325",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "OT_N",
+          "1": "$3N979"
+        }
+      },
+      "ZD2": {
+        "PCB_component_line": 14226,
+        "model": "BZV55C15",
+        "source_catalog_identity": "C545332",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "OT_N",
+          "1": "$3N977"
+        }
+      },
+      "ZD3": {
+        "PCB_component_line": 14231,
+        "model": "BZV55C4V3",
+        "source_catalog_identity": "C545324",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "OT_N",
+          "1": "$3N976"
+        }
+      },
+      "PCB_B1": {
+        "PCB_component_line": 14237,
+        "model": "Gainta",
+        "source_catalog_identity": null,
+        "value": null,
+        "name": "D2MG_PCB_B_WITHOUT_TERMINALS",
+        "pins": {
+          "17": "GND",
+          "18": "GND",
+          "19": "",
+          "20": "",
+          "26": "GND",
+          "25": "3.3V_B",
+          "24": "3.3V_B",
+          "27": "OT_1_B",
+          "28": "OT_2_B",
+          "29": "TEMP2_B",
+          "23": "5V_B",
+          "22": "5V_B",
+          "21": "5V_B",
+          "30": "TEMP1_B",
+          "31": "CC_IN_B",
+          "32": "CC_OUT_B"
+        }
+      },
+      "PCB_A1": {
+        "PCB_component_line": 14261,
+        "model": "D2MG_PCB_A",
+        "source_catalog_identity": "",
+        "value": null,
+        "name": "D2MG_PCB_A_WITHOUT_TERMINALS",
+        "pins": {
+          "21": "5V",
+          "22": "5V",
+          "23": "5V",
+          "29": "TEMP2",
+          "28": "OT_2",
+          "27": "OT_1",
+          "24": "3.3V",
+          "25": "3.3V",
+          "26": "GND",
+          "20": "",
+          "19": "",
+          "18": "GND",
+          "17": "GND",
+          "30": "TEMP1",
+          "31": "CC_IN_A",
+          "32": "CC_OUT_A"
+        }
+      },
+      "R8": {
+        "PCB_component_line": 14287,
+        "model": "0805W8F1000T5E",
+        "source_catalog_identity": "C17408",
+        "value": "100Ω",
+        "name": "={Value}",
+        "pins": {
+          "2": "$3N8909",
+          "1": "GND"
+        }
+      },
+      "R9": {
+        "PCB_component_line": 14292,
+        "model": "0805W8F1000T5E",
+        "source_catalog_identity": "C17408",
+        "value": "100Ω",
+        "name": "={Value}",
+        "pins": {
+          "2": "$3N8868",
+          "1": "GND"
+        }
+      },
+      "U6": {
+        "PCB_component_line": 14298,
+        "model": "XY126V-5.0-3P",
+        "source_catalog_identity": "C557647",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "N",
+          "1": "",
+          "3": "L"
+        }
+      },
+      "U7": {
+        "PCB_component_line": 14305,
+        "model": "XY126V-5.0-3P",
+        "source_catalog_identity": "C557647",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "3.3V",
+          "1": "5V",
+          "3": "GND"
+        }
+      },
+      "U8": {
+        "PCB_component_line": 14312,
+        "model": "XY126V-5.0-3P",
+        "source_catalog_identity": "C557647",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "CC_IN",
+          "1": "TEMP2",
+          "3": "CC_OUT"
+        }
+      },
+      "U9": {
+        "PCB_component_line": 14319,
+        "model": "XY126V-5.0-3P",
+        "source_catalog_identity": "C557647",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "OT_2",
+          "1": "OT_1",
+          "3": "TEMP1"
+        }
+      },
+      "U5": {
+        "PCB_component_line": 14327,
+        "model": "PC817X3NIP1B",
+        "source_catalog_identity": "C169111",
+        "value": null,
+        "name": "PC817",
+        "pins": {
+          "1": "$3N974",
+          "3": "OT_IN",
+          "4": "3.3V_B",
+          "2": "OT_N"
+        }
+      },
+      "U4": {
+        "PCB_component_line": 14343,
+        "model": "PC817X3NIP1B",
+        "source_catalog_identity": "C169111",
+        "value": null,
+        "name": "PC817",
+        "pins": {
+          "1": "$3N973",
+          "3": "$3N976",
+          "4": "$3N977",
+          "2": "GND"
+        }
+      },
+      "C1": {
+        "PCB_component_line": 14359,
+        "model": "RVT1C101M0605",
+        "source_catalog_identity": "C37308",
+        "value": null,
+        "name": "100uF",
+        "pins": {
+          "2": "GND",
+          "1": "5V"
+        }
+      },
+      "C2": {
+        "PCB_component_line": 14374,
+        "model": "GRM21BR71H104KA01L",
+        "source_catalog_identity": "C77082",
+        "value": null,
+        "name": "100nF",
+        "pins": {
+          "2": "5V",
+          "1": "GND"
+        }
+      },
+      "C3": {
+        "PCB_component_line": 14388,
+        "model": "RVT1V220M0505",
+        "source_catalog_identity": "C72504",
+        "value": null,
+        "name": "22uF",
+        "pins": {
+          "1": "3.3V",
+          "2": "GND"
+        }
+      },
+      "U1": {
+        "PCB_component_line": 14403,
+        "model": "Wemos_D1_mini_Pro4",
+        "source_catalog_identity": "C2837266",
+        "value": null,
+        "name": "WEMOS_D1_MINI",
+        "pins": {
+          "8": "",
+          "16": "3.3V_B",
+          "1": "",
+          "2": "",
+          "3": "OT_OUT",
+          "4": "OT_IN",
+          "5": "",
+          "6": "CC_OUT_B",
+          "7": "GND",
+          "9": "",
+          "10": "",
+          "11": "CC_IN_B",
+          "12": "TEMP2_B",
+          "13": "TEMP1_B",
+          "14": "LED3",
+          "15": "LED2"
+        }
+      },
+      "U3": {
+        "PCB_component_line": 14425,
+        "model": "AMS1117-3.3",
+        "source_catalog_identity": "C2992570",
+        "value": null,
+        "name": "AMS1117-3.3",
+        "pins": {
+          "4": "3.3V",
+          "3": "5V",
+          "2": "3.3V",
+          "1": "GND"
+        }
+      },
+      "VAR1": {
+        "PCB_component_line": 14441,
+        "model": "VDR-10D391K",
+        "source_catalog_identity": "C283937",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "N",
+          "2": "$6N2675"
+        }
+      },
+      "F1": {
+        "PCB_component_line": 14456,
+        "model": "S6125-M2-0.5A",
+        "source_catalog_identity": "C845172",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "$6N2675",
+          "1": "L"
+        }
+      },
+      "D5": {
+        "PCB_component_line": 14463,
+        "model": "BAV99S,115",
+        "source_catalog_identity": "C96225",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "OT_L",
+          "3": "OT_1_B",
+          "4": "OT_N",
+          "5": "OT_L",
+          "6": "OT_2_B",
+          "1": "OT_N"
+        }
+      },
+      "SW1": {
+        "PCB_component_line": 14473,
+        "model": "TS-1088R-02026",
+        "source_catalog_identity": "C455280",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "ESP_EN",
+          "2": "GND"
+        }
+      }
+    }
+  },
+  "N": {
+    "path": "newpcb/boiler-controller.epru",
+    "sha256": "822106112976c60213e03d0449425a6243ff63429599c9110f7153c37e2bd4ba",
+    "parts": {
+      "D1": {
+        "PCB_component_line": 2371,
+        "model": "1N4148WS",
+        "source_catalog_identity": "C2128",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "OT1",
+          "1": "$1N4"
+        }
+      },
+      "D2": {
+        "PCB_component_line": 2377,
+        "model": "1N4148WS",
+        "source_catalog_identity": "C2128",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "OT2",
+          "1": "$1N4"
+        }
+      },
+      "D3": {
+        "PCB_component_line": 2383,
+        "model": "1N4148WS",
+        "source_catalog_identity": "C2128",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "$1N3",
+          "1": "OT1"
+        }
+      },
+      "D4": {
+        "PCB_component_line": 2389,
+        "model": "1N4148WS",
+        "source_catalog_identity": "C2128",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "$1N3",
+          "1": "OT2"
+        }
+      },
+      "CN1": {
+        "PCB_component_line": 2410,
+        "model": "ZX-XH2.54-2PZZ",
+        "source_catalog_identity": "C7429632",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "OT1",
+          "2": "OT2"
+        }
+      },
+      "Q1": {
+        "PCB_component_line": 2416,
+        "model": "BC858A",
+        "source_catalog_identity": "C968105",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "$1N12",
+          "2": "$1N4",
+          "3": "$1N6"
+        }
+      },
+      "R1": {
+        "PCB_component_line": 2423,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "330",
+        "name": "={Value}",
+        "pins": {
+          "2": "$1N12",
+          "1": "$1N4"
+        }
+      },
+      "R2": {
+        "PCB_component_line": 2429,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "220",
+        "name": "={Value}",
+        "pins": {
+          "2": "$1N6",
+          "1": "$1N11"
+        }
+      },
+      "R3": {
+        "PCB_component_line": 2435,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "100",
+        "name": "={Value}",
+        "pins": {
+          "2": "$1N11",
+          "1": "$1N3"
+        }
+      },
+      "R4": {
+        "PCB_component_line": 2441,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "330",
+        "name": "={Value}",
+        "pins": {
+          "2": "IN",
+          "1": "$1N14"
+        }
+      },
+      "R5": {
+        "PCB_component_line": 2447,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "1.5K",
+        "name": "={Value}",
+        "pins": {
+          "2": "OUT",
+          "1": "GND"
+        }
+      },
+      "U1": {
+        "PCB_component_line": 2453,
+        "model": "PC817C",
+        "source_catalog_identity": "C694856",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "$1N14",
+          "2": "GND",
+          "3": "$1N13",
+          "4": "$1N12"
+        }
+      },
+      "U2": {
+        "PCB_component_line": 2461,
+        "model": "PC817C",
+        "source_catalog_identity": "C694856",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "$1N11",
+          "2": "$1N3",
+          "3": "OUT",
+          "4": "+3V3"
+        }
+      },
+      "U3": {
+        "PCB_component_line": 2469,
+        "model": "ZMM4V7",
+        "source_catalog_identity": "C5345991",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "$1N3",
+          "1": "$1N6"
+        }
+      },
+      "U4": {
+        "PCB_component_line": 2475,
+        "model": "ZMM4V3",
+        "source_catalog_identity": "C5345990",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "$1N3",
+          "1": "$1N13"
+        }
+      },
+      "U5": {
+        "PCB_component_line": 2481,
+        "model": "ZMM15V",
+        "source_catalog_identity": "C5346000",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "$1N3",
+          "1": "$1N12"
+        }
+      },
+      "U6": {
+        "PCB_component_line": 2487,
+        "model": "ESP32C3-SuperMini",
+        "source_catalog_identity": "C9900147397",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "",
+          "2": "",
+          "3": "",
+          "4": "",
+          "5": "",
+          "6": "$1N46",
+          "7": "",
+          "8": "",
+          "9": "IN",
+          "10": "OUT",
+          "11": "",
+          "12": "$1N45",
+          "13": "",
+          "14": "+3V3",
+          "15": "GND",
+          "16": "+5V"
+        }
+      },
+      "C1": {
+        "PCB_component_line": 2519,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "10uF",
+        "name": "={Value}",
+        "pins": {
+          "2": "+24V",
+          "1": "GND"
+        }
+      },
+      "C2": {
+        "PCB_component_line": 2526,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "10nF",
+        "name": "={Value}",
+        "pins": {
+          "2": "$1N35",
+          "1": "$1N31"
+        }
+      },
+      "C3": {
+        "PCB_component_line": 2532,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "100nF",
+        "name": "={Value}",
+        "pins": {
+          "2": "$1N33",
+          "1": "+5V"
+        }
+      },
+      "C4": {
+        "PCB_component_line": 2538,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "47uF",
+        "name": "={Value}",
+        "pins": {
+          "2": "GND",
+          "1": "+5V"
+        }
+      },
+      "CN3": {
+        "PCB_component_line": 2544,
+        "model": "A2502WV-2P",
+        "source_catalog_identity": "C225410",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "GND",
+          "1": "+24V"
+        }
+      },
+      "L1": {
+        "PCB_component_line": 2550,
+        "model": "SWPA4030S6R8MT",
+        "source_catalog_identity": "C62684",
+        "value": "6.8uH",
+        "name": "={Value}",
+        "pins": {
+          "2": "+5V",
+          "1": "$1N31"
+        }
+      },
+      "R6": {
+        "PCB_component_line": 2556,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "100K",
+        "name": "={Value}",
+        "pins": {
+          "2": "$1N29",
+          "1": "GND"
+        }
+      },
+      "R7": {
+        "PCB_component_line": 2562,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "220K",
+        "name": "={Value}",
+        "pins": {
+          "2": "$1N33",
+          "1": "+5V"
+        }
+      },
+      "R8": {
+        "PCB_component_line": 2568,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "30K",
+        "name": "={Value}",
+        "pins": {
+          "2": "GND",
+          "1": "$1N33"
+        }
+      },
+      "CN2": {
+        "PCB_component_line": 2574,
+        "model": "A2502WV-2P",
+        "source_catalog_identity": "C225410",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "2": "GND",
+          "1": "+24V"
+        }
+      },
+      "U7": {
+        "PCB_component_line": 2580,
+        "model": "SY8303AIC",
+        "source_catalog_identity": "C97054",
+        "value": null,
+        "name": "={Manufacturer Part}",
+        "pins": {
+          "1": "$1N33",
+          "2": "$1N29",
+          "3": "GND",
+          "4": "GND",
+          "8": "+24V",
+          "7": "$1N35",
+          "6": "$1N31",
+          "5": "+24V"
+        }
+      },
+      "LED1": {
+        "PCB_component_line": 2597,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": null,
+        "name": "",
+        "pins": {
+          "2": "$1N45",
+          "1": "$1N47"
+        }
+      },
+      "LED2": {
+        "PCB_component_line": 2602,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": null,
+        "name": "",
+        "pins": {
+          "2": "$1N46",
+          "1": "$1N49"
+        }
+      },
+      "R9": {
+        "PCB_component_line": 2607,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "110",
+        "name": "={Value}",
+        "pins": {
+          "2": "GND",
+          "1": "$1N47"
+        }
+      },
+      "R10": {
+        "PCB_component_line": 2613,
+        "model": null,
+        "source_catalog_identity": null,
+        "value": "110",
+        "name": "={Value}",
+        "pins": {
+          "2": "GND",
+          "1": "$1N49"
+        }
+      }
+    }
+  }
+}

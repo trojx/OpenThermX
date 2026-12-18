@@ -1,0 +1,5917 @@
+{
+  "drc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1797499111300
+  },
+  "rats": {
+    "items": [],
+    "hasMore": false,
+    "total": 0
+  },
+  "stack": {
+    "layers": [
+      {
+        "layerId": 3,
+        "layerName": "Top Silkscreen Layer",
+        "layerType": "TOP_SILK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1
+      },
+      {
+        "layerId": 7,
+        "layerName": "Top Paste Mask Layer",
+        "layerType": "TOP_PASTE_MASK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 2
+      },
+      {
+        "layerId": 5,
+        "layerName": "Top Solder Mask Layer",
+        "layerType": "TOP_SOLDER_MASK",
+        "kind": "other",
+        "material": "",
+        "thickness": 0.5905512,
+        "permittivity": 3.8,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 3
+      },
+      {
+        "layerId": 1,
+        "layerName": "Top Layer",
+        "layerType": "TOP",
+        "kind": "copper",
+        "material": null,
+        "thickness": 1.3779528,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1000
+      },
+      {
+        "layerId": 361,
+        "layerName": "Dielectric1",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR4",
+        "thickness": 60.2362205,
+        "permittivity": 4.5,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1001
+      },
+      {
+        "layerId": 2,
+        "layerName": "Bottom Layer",
+        "layerType": "BOTTOM",
+        "kind": "copper",
+        "material": null,
+        "thickness": 1.3779528,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 9000
+      },
+      {
+        "layerId": 6,
+        "layerName": "Bottom Solder Mask Layer",
+        "layerType": "BOT_SOLDER_MASK",
+        "kind": "other",
+        "material": "",
+        "thickness": 0.5905512,
+        "permittivity": 3.8,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 10000
+      },
+      {
+        "layerId": 8,
+        "layerName": "Bottom Paste Mask Layer",
+        "layerType": "BOT_PASTE_MASK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 10001
+      },
+      {
+        "layerId": 4,
+        "layerName": "Bottom Silkscreen Layer",
+        "layerType": "BOT_SILK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 10002
+      }
+    ],
+    "totalThickness": 64.17322850000001,
+    "unit": "mil"
+  },
+  "pads": {
+    "C5": [
+      [
+        "1",
+        350.4,
+        771.7,
+        "ESP_EN"
+      ],
+      [
+        "2",
+        271.7,
+        771.7,
+        "GND"
+      ]
+    ],
+    "C6": [
+      [
+        "1",
+        238.2,
+        968.5,
+        "GND"
+      ],
+      [
+        "2",
+        316.9,
+        968.5,
+        "3V3_SYS"
+      ]
+    ],
+    "C7": [
+      [
+        "1",
+        383.9,
+        1002,
+        "3V3_SYS"
+      ],
+      [
+        "2",
+        383.9,
+        923.2,
+        "GND"
+      ]
+    ],
+    "C8": [
+      [
+        "1",
+        657.5,
+        1315,
+        "5V_SYS"
+      ],
+      [
+        "2",
+        578.7,
+        1315,
+        "GND"
+      ]
+    ],
+    "C9": [
+      [
+        "1",
+        826.8,
+        1169.3,
+        "3V3_SYS"
+      ],
+      [
+        "2",
+        944.9,
+        1169.3,
+        "GND"
+      ]
+    ],
+    "CN1": [
+      [
+        "1",
+        1112.2,
+        1255.9,
+        "OT1"
+      ],
+      [
+        "2",
+        1210.6,
+        1255.9,
+        "OT2"
+      ]
+    ],
+    "D1": [
+      [
+        "A",
+        1779.5,
+        1050.1,
+        "OT1"
+      ],
+      [
+        "K",
+        1779.5,
+        957.8,
+        "OT_P"
+      ]
+    ],
+    "D2": [
+      [
+        "A",
+        1872,
+        1050.1,
+        "OT2"
+      ],
+      [
+        "K",
+        1872,
+        957.8,
+        "OT_P"
+      ]
+    ],
+    "D3": [
+      [
+        "A",
+        1779.5,
+        892.6,
+        "OT_N"
+      ],
+      [
+        "K",
+        1779.5,
+        800.3,
+        "OT1"
+      ]
+    ],
+    "D4": [
+      [
+        "A",
+        1872,
+        892.6,
+        "OT_N"
+      ],
+      [
+        "K",
+        1872,
+        800.3,
+        "OT2"
+      ]
+    ],
+    "L2": [
+      [
+        "1",
+        846.5,
+        1295.3,
+        "TPS_SW"
+      ],
+      [
+        "2",
+        925.2,
+        1295.3,
+        "3V3_SYS"
+      ]
+    ],
+    "LED1": [
+      [
+        "A",
+        549.2,
+        118.1,
+        "3V3_SYS"
+      ],
+      [
+        "K",
+        474.4,
+        118.1,
+        "LED1_K"
+      ]
+    ],
+    "LED2": [
+      [
+        "A",
+        824.8,
+        118.1,
+        "LED2_DRV"
+      ],
+      [
+        "K",
+        750,
+        118.1,
+        "LED2_K"
+      ]
+    ],
+    "LED3": [
+      [
+        "A",
+        1100.4,
+        118.1,
+        "LED3_DRV"
+      ],
+      [
+        "K",
+        1025.6,
+        118.1,
+        "LED3_K"
+      ]
+    ],
+    "Q1": [
+      [
+        "1",
+        1596.5,
+        1137.8,
+        "OT_B"
+      ],
+      [
+        "2",
+        1596.5,
+        1228.3,
+        "OT_C"
+      ],
+      [
+        "3",
+        1596.5,
+        1318.9,
+        "OT_P"
+      ],
+      [
+        "4",
+        1356.3,
+        1228.3,
+        "OT_C"
+      ]
+    ],
+    "R1": [
+      [
+        "1",
+        1476.4,
+        1057.1,
+        "OT_P"
+      ],
+      [
+        "2",
+        1555.1,
+        1057.1,
+        "OT_B"
+      ]
+    ],
+    "R11": [
+      [
+        "1",
+        271.7,
+        850.4,
+        "ESP_EN"
+      ],
+      [
+        "2",
+        350.4,
+        850.4,
+        "3V3_SYS"
+      ]
+    ],
+    "R12": [
+      [
+        "1",
+        157.5,
+        600.4,
+        "USB_CC1"
+      ],
+      [
+        "2",
+        236.2,
+        600.4,
+        "GND"
+      ]
+    ],
+    "R13": [
+      [
+        "1",
+        305.1,
+        216.5,
+        "USB_CC2"
+      ],
+      [
+        "2",
+        305.1,
+        295.3,
+        "GND"
+      ]
+    ],
+    "R14": [
+      [
+        "1",
+        689,
+        118.1,
+        "GND"
+      ],
+      [
+        "2",
+        610.2,
+        118.1,
+        "LED1_K"
+      ]
+    ],
+    "R15": [
+      [
+        "1",
+        964.6,
+        118.1,
+        "GND"
+      ],
+      [
+        "2",
+        885.8,
+        118.1,
+        "LED2_K"
+      ]
+    ],
+    "R16": [
+      [
+        "1",
+        1240.2,
+        118.1,
+        "GND"
+      ],
+      [
+        "2",
+        1161.4,
+        118.1,
+        "LED3_K"
+      ]
+    ],
+    "R2": [
+      [
+        "1",
+        1752,
+        629.9,
+        "OT_RX_A"
+      ],
+      [
+        "2",
+        1752,
+        708.7,
+        "OT_C"
+      ]
+    ],
+    "R3": [
+      [
+        "1",
+        1870.1,
+        629.9,
+        "OT_N"
+      ],
+      [
+        "2",
+        1870.1,
+        708.7,
+        "OT_RX_A"
+      ]
+    ],
+    "R4": [
+      [
+        "1",
+        1301.2,
+        1056.1,
+        "TX_A"
+      ],
+      [
+        "2",
+        1222.4,
+        1056.1,
+        "OT_TX"
+      ]
+    ],
+    "R5": [
+      [
+        "1",
+        1299.2,
+        519.7,
+        "GND"
+      ],
+      [
+        "2",
+        1220.5,
+        519.7,
+        "OT_RX"
+      ]
+    ],
+    "SW1": [
+      [
+        "1",
+        137.8,
+        896.7,
+        "ESP_EN"
+      ],
+      [
+        "2",
+        137.8,
+        1071.9,
+        "GND"
+      ]
+    ],
+    "SW2": [
+      [
+        "1",
+        207.7,
+        775.6,
+        "ESP_IO0"
+      ],
+      [
+        "2",
+        32.5,
+        775.6,
+        "GND"
+      ]
+    ],
+    "U1": [
+      [
+        "1",
+        1252,
+        975.2,
+        "TX_A"
+      ],
+      [
+        "2",
+        1252,
+        875.2,
+        "GND"
+      ],
+      [
+        "3",
+        1637.8,
+        875.2,
+        "OT_E1"
+      ],
+      [
+        "4",
+        1637.8,
+        975.2,
+        "OT_B"
+      ]
+    ],
+    "U10": [
+      [
+        "1",
+        466.5,
+        1058.7,
+        "GND"
+      ],
+      [
+        "2",
+        466.5,
+        1008.7,
+        "3V3_SYS"
+      ],
+      [
+        "3",
+        466.5,
+        958.7,
+        "ESP_EN"
+      ],
+      [
+        "4",
+        466.5,
+        908.7,
+        ""
+      ],
+      [
+        "5",
+        466.5,
+        858.7,
+        ""
+      ],
+      [
+        "6",
+        466.5,
+        808.7,
+        ""
+      ],
+      [
+        "7",
+        466.5,
+        758.7,
+        ""
+      ],
+      [
+        "8",
+        466.5,
+        708.7,
+        ""
+      ],
+      [
+        "9",
+        466.5,
+        658.7,
+        ""
+      ],
+      [
+        "10",
+        466.5,
+        608.7,
+        ""
+      ],
+      [
+        "11",
+        466.5,
+        558.7,
+        ""
+      ],
+      [
+        "12",
+        466.5,
+        508.7,
+        ""
+      ],
+      [
+        "13",
+        466.5,
+        458.7,
+        "USB_D-"
+      ],
+      [
+        "14",
+        466.5,
+        408.7,
+        "USB_D+"
+      ],
+      [
+        "15",
+        536,
+        358.3,
+        ""
+      ],
+      [
+        "16",
+        586,
+        358.3,
+        ""
+      ],
+      [
+        "17",
+        636,
+        358.3,
+        ""
+      ],
+      [
+        "18",
+        686,
+        358.3,
+        "LED2_DRV"
+      ],
+      [
+        "19",
+        736,
+        358.3,
+        "LED3_DRV"
+      ],
+      [
+        "20",
+        786,
+        358.3,
+        ""
+      ],
+      [
+        "21",
+        836,
+        358.3,
+        ""
+      ],
+      [
+        "22",
+        886,
+        358.3,
+        ""
+      ],
+      [
+        "23",
+        936,
+        358.3,
+        ""
+      ],
+      [
+        "24",
+        986,
+        358.3,
+        ""
+      ],
+      [
+        "25",
+        1036,
+        358.3,
+        ""
+      ],
+      [
+        "26",
+        1086,
+        359.4,
+        ""
+      ],
+      [
+        "27",
+        1155.5,
+        408.7,
+        "ESP_IO0"
+      ],
+      [
+        "28",
+        1155.5,
+        458.7,
+        "OT_RX"
+      ],
+      [
+        "29",
+        1155.5,
+        508.7,
+        "OT_TX"
+      ],
+      [
+        "30",
+        1155.5,
+        558.7,
+        ""
+      ],
+      [
+        "31",
+        1155.5,
+        608.7,
+        ""
+      ],
+      [
+        "32",
+        1155.5,
+        658.7,
+        ""
+      ],
+      [
+        "33",
+        1155.5,
+        708.7,
+        ""
+      ],
+      [
+        "34",
+        1155.5,
+        758.7,
+        ""
+      ],
+      [
+        "35",
+        1155.5,
+        808.7,
+        ""
+      ],
+      [
+        "36",
+        1155.5,
+        858.7,
+        ""
+      ],
+      [
+        "37",
+        1155.5,
+        908.7,
+        ""
+      ],
+      [
+        "38",
+        1155.5,
+        958.7,
+        ""
+      ],
+      [
+        "39",
+        1155.5,
+        1008.7,
+        ""
+      ],
+      [
+        "40",
+        1155.5,
+        1058.7,
+        "GND"
+      ],
+      [
+        "41",
+        752,
+        754.7,
+        "GND"
+      ],
+      [
+        "41",
+        696.9,
+        754.7,
+        "GND"
+      ],
+      [
+        "41",
+        807.1,
+        754.7,
+        "GND"
+      ],
+      [
+        "41",
+        807.1,
+        809.8,
+        "GND"
+      ],
+      [
+        "41",
+        752,
+        809.8,
+        "GND"
+      ],
+      [
+        "41",
+        696.9,
+        809.8,
+        "GND"
+      ],
+      [
+        "41",
+        696.9,
+        699.6,
+        "GND"
+      ],
+      [
+        "41",
+        752,
+        699.6,
+        "GND"
+      ],
+      [
+        "41",
+        807.1,
+        699.6,
+        "GND"
+      ]
+    ],
+    "U11": [
+      [
+        "0",
+        122,
+        357.7,
+        "GND"
+      ],
+      [
+        "0",
+        279.5,
+        357.7,
+        "GND"
+      ],
+      [
+        "0",
+        122,
+        509.6,
+        "GND"
+      ],
+      [
+        "0",
+        279.5,
+        509.6,
+        "GND"
+      ],
+      [
+        "A1",
+        72.8,
+        461.2,
+        "GND"
+      ],
+      [
+        "A4",
+        110.2,
+        461.2,
+        "5V_SYS"
+      ],
+      [
+        "A5",
+        147.6,
+        461.2,
+        "USB_CC1"
+      ],
+      [
+        "A6",
+        183.1,
+        461.2,
+        "USB_D+"
+      ],
+      [
+        "A7",
+        218.5,
+        461.2,
+        "USB_D-"
+      ],
+      [
+        "A9",
+        291.3,
+        461.2,
+        "5V_SYS"
+      ],
+      [
+        "B1",
+        328.7,
+        406.1,
+        "GND"
+      ],
+      [
+        "B4",
+        291.3,
+        406.1,
+        "5V_SYS"
+      ],
+      [
+        "B5",
+        253.9,
+        406.1,
+        "USB_CC2"
+      ],
+      [
+        "B6",
+        218.5,
+        406.1,
+        "USB_D+"
+      ],
+      [
+        "B7",
+        183.1,
+        406.1,
+        "USB_D-"
+      ],
+      [
+        "B9",
+        110.2,
+        406.1,
+        "5V_SYS"
+      ],
+      [
+        "A12",
+        328.7,
+        461.2,
+        "GND"
+      ],
+      [
+        "B12",
+        72.8,
+        406.1,
+        "GND"
+      ]
+    ],
+    "U2": [
+      [
+        "1",
+        1637.8,
+        631.1,
+        "OT_RX_A"
+      ],
+      [
+        "2",
+        1637.8,
+        731.1,
+        "OT_N"
+      ],
+      [
+        "3",
+        1252,
+        731.1,
+        "OT_RX"
+      ],
+      [
+        "4",
+        1252,
+        631.1,
+        "3V3_SYS"
+      ]
+    ],
+    "U8": [
+      [
+        "1",
+        710.6,
+        1305.1,
+        "GND"
+      ],
+      [
+        "2",
+        710.6,
+        1285.4,
+        "5V_SYS"
+      ],
+      [
+        "3",
+        710.6,
+        1265.7,
+        "5V_SYS"
+      ],
+      [
+        "4",
+        710.6,
+        1246.1,
+        "GND"
+      ],
+      [
+        "5",
+        785.4,
+        1246.1,
+        "GND"
+      ],
+      [
+        "6",
+        785.4,
+        1265.7,
+        "3V3_SYS"
+      ],
+      [
+        "7",
+        785.4,
+        1285.4,
+        "TPS_SW"
+      ],
+      [
+        "8",
+        785.4,
+        1305.1,
+        "GND"
+      ],
+      [
+        "9",
+        748,
+        1275.6,
+        "GND"
+      ]
+    ],
+    "ZD1": [
+      [
+        "A",
+        1816.9,
+        433.1,
+        "OT_N"
+      ],
+      [
+        "K",
+        1687,
+        433.1,
+        "OT_C"
+      ]
+    ],
+    "ZD2": [
+      [
+        "A",
+        1580.7,
+        492.1,
+        "OT_N"
+      ],
+      [
+        "K",
+        1450.8,
+        492.1,
+        "OT_E1"
+      ]
+    ],
+    "ZD3": [
+      [
+        "A",
+        1816.9,
+        535.4,
+        "OT_N"
+      ],
+      [
+        "K",
+        1687,
+        535.4,
+        "OT_B"
+      ]
+    ]
+  },
+  "freePads": [
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e235",
+      "getState_Layer": 12,
+      "getState_PadNumber": "H1",
+      "getState_X": 157.5,
+      "getState_Y": 157.5,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "ELLIPSE",
+        86.6,
+        86.6
+      ],
+      "getState_Net": "",
+      "getState_Hole": [
+        "ROUND",
+        86.6141732
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": false,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": true
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e236",
+      "getState_Layer": 12,
+      "getState_PadNumber": "H2",
+      "getState_X": 1811,
+      "getState_Y": 157.5,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "ELLIPSE",
+        86.6,
+        86.6
+      ],
+      "getState_Net": "",
+      "getState_Hole": [
+        "ROUND",
+        86.6141732
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": false,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": true
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e237",
+      "getState_Layer": 12,
+      "getState_PadNumber": "H3",
+      "getState_X": 1811,
+      "getState_Y": 1220.5,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "ELLIPSE",
+        86.6,
+        86.6
+      ],
+      "getState_Net": "",
+      "getState_Hole": [
+        "ROUND",
+        86.6141732
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": false,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": true
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e238",
+      "getState_Layer": 12,
+      "getState_PadNumber": "H4",
+      "getState_X": 157.5,
+      "getState_Y": 1220.5,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "ELLIPSE",
+        86.6,
+        86.6
+      ],
+      "getState_Net": "",
+      "getState_Hole": [
+        "ROUND",
+        86.6141732
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": false,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": true
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e155e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 350.4,
+      "getState_Y": 771.7,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        55.5,
+        53.1,
+        0
+      ],
+      "getState_Net": "ESP_EN",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e155e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 271.7,
+      "getState_Y": 771.7,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        55.5,
+        53.1,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e163e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 238.2,
+      "getState_Y": 968.5,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        55.5,
+        53.1,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e163e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 316.9,
+      "getState_Y": 968.5,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        55.5,
+        53.1,
+        0
+      ],
+      "getState_Net": "3V3_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e171e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 383.9,
+      "getState_Y": 1002,
+      "getState_Rotation": -90,
+      "getState_Pad": [
+        "RECT",
+        55.5,
+        53.1,
+        0
+      ],
+      "getState_Net": "3V3_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e171e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 383.9,
+      "getState_Y": 923.2,
+      "getState_Rotation": -90,
+      "getState_Pad": [
+        "RECT",
+        55.5,
+        53.1,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e179e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 657.5,
+      "getState_Y": 1315,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        55.5,
+        53.1,
+        0
+      ],
+      "getState_Net": "5V_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e179e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 578.7,
+      "getState_Y": 1315,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        55.5,
+        53.1,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e187e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 826.8,
+      "getState_Y": 1169.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        47.2,
+        70.9,
+        0
+      ],
+      "getState_Net": "3V3_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e187e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 944.9,
+      "getState_Y": 1169.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        47.2,
+        70.9,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e195e23",
+      "getState_Layer": 12,
+      "getState_PadNumber": "1",
+      "getState_X": 1112.2,
+      "getState_Y": 1255.9,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        70.9,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT1",
+      "getState_Hole": [
+        "ROUND",
+        37.4015748
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e195e24",
+      "getState_Layer": 12,
+      "getState_PadNumber": "2",
+      "getState_X": 1210.6,
+      "getState_Y": 1255.9,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "ELLIPSE",
+        70.9,
+        70.9
+      ],
+      "getState_Net": "OT2",
+      "getState_Hole": [
+        "ROUND",
+        37.4015748
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e203e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 1779.5,
+      "getState_Y": 1050.1,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        29.5,
+        0
+      ],
+      "getState_Net": "OT1",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e203e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 1779.5,
+      "getState_Y": 957.8,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        29.5,
+        0
+      ],
+      "getState_Net": "OT_P",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e211e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 1872,
+      "getState_Y": 1050.1,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        29.5,
+        0
+      ],
+      "getState_Net": "OT2",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e211e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 1872,
+      "getState_Y": 957.8,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        29.5,
+        0
+      ],
+      "getState_Net": "OT_P",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e219e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 1779.5,
+      "getState_Y": 892.6,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        29.5,
+        0
+      ],
+      "getState_Net": "OT_N",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e219e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 1779.5,
+      "getState_Y": 800.3,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        29.5,
+        0
+      ],
+      "getState_Net": "OT1",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e227e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 1872,
+      "getState_Y": 892.6,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        29.5,
+        0
+      ],
+      "getState_Net": "OT_N",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e227e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 1872,
+      "getState_Y": 800.3,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        29.5,
+        0
+      ],
+      "getState_Net": "OT2",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e239e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 846.5,
+      "getState_Y": 1295.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        118.1,
+        0
+      ],
+      "getState_Net": "TPS_SW",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e239e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 925.2,
+      "getState_Y": 1295.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        118.1,
+        0
+      ],
+      "getState_Net": "3V3_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e247e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 549.2,
+      "getState_Y": 118.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        55.1,
+        0
+      ],
+      "getState_Net": "3V3_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e247e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 474.4,
+      "getState_Y": 118.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        55.1,
+        0
+      ],
+      "getState_Net": "LED1_K",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e255e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 824.8,
+      "getState_Y": 118.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        55.1,
+        0
+      ],
+      "getState_Net": "LED2_DRV",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e255e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 750,
+      "getState_Y": 118.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        55.1,
+        0
+      ],
+      "getState_Net": "LED2_K",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e263e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 1100.4,
+      "getState_Y": 118.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        55.1,
+        0
+      ],
+      "getState_Net": "LED3_DRV",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e263e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 1025.6,
+      "getState_Y": 118.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        55.1,
+        0
+      ],
+      "getState_Net": "LED3_K",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e271e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 1596.5,
+      "getState_Y": 1137.8,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        33.5,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT_B",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e271e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 1596.5,
+      "getState_Y": 1228.3,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        33.5,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT_C",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e271e25",
+      "getState_Layer": 1,
+      "getState_PadNumber": "3",
+      "getState_X": 1596.5,
+      "getState_Y": 1318.9,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        33.5,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT_P",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e271e26",
+      "getState_Layer": 1,
+      "getState_PadNumber": "4",
+      "getState_X": 1356.3,
+      "getState_Y": 1228.3,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        141.7,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT_C",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e281e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 1476.4,
+      "getState_Y": 1057.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "OT_P",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e281e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 1555.1,
+      "getState_Y": 1057.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "OT_B",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e289e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 271.7,
+      "getState_Y": 850.4,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "ESP_EN",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e289e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 350.4,
+      "getState_Y": 850.4,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "3V3_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e297e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 157.5,
+      "getState_Y": 600.4,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "USB_CC1",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e297e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 236.2,
+      "getState_Y": 600.4,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e305e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 305.1,
+      "getState_Y": 216.5,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "USB_CC2",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e305e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 305.1,
+      "getState_Y": 295.3,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e313e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 689,
+      "getState_Y": 118.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e313e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 610.2,
+      "getState_Y": 118.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "LED1_K",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e321e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 964.6,
+      "getState_Y": 118.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e321e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 885.8,
+      "getState_Y": 118.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "LED2_K",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e329e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 1240.2,
+      "getState_Y": 118.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e329e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 1161.4,
+      "getState_Y": 118.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "LED3_K",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e337e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 1752,
+      "getState_Y": 629.9,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "OT_RX_A",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e337e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 1752,
+      "getState_Y": 708.7,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "OT_C",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e345e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 1870.1,
+      "getState_Y": 629.9,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "OT_N",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e345e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 1870.1,
+      "getState_Y": 708.7,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "OT_RX_A",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e353e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 1301.2,
+      "getState_Y": 1056.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "TX_A",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e353e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 1222.4,
+      "getState_Y": 1056.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "OT_TX",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e361e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 1299.2,
+      "getState_Y": 519.7,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e361e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 1220.5,
+      "getState_Y": 519.7,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "getState_Net": "OT_RX",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e369e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 137.8,
+      "getState_Y": 896.7,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        41.3,
+        78.7,
+        0
+      ],
+      "getState_Net": "ESP_EN",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e369e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 137.8,
+      "getState_Y": 1071.9,
+      "getState_Rotation": 90,
+      "getState_Pad": [
+        "RECT",
+        41.3,
+        78.7,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e377e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 207.7,
+      "getState_Y": 775.6,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        41.3,
+        78.7,
+        0
+      ],
+      "getState_Net": "ESP_IO0",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e377e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 32.5,
+      "getState_Y": 775.6,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        41.3,
+        78.7,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e385e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 1252,
+      "getState_Y": 975.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        98.4,
+        70.9,
+        0
+      ],
+      "getState_Net": "TX_A",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e385e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 1252,
+      "getState_Y": 875.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        98.4,
+        70.9,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e385e25",
+      "getState_Layer": 1,
+      "getState_PadNumber": "3",
+      "getState_X": 1637.8,
+      "getState_Y": 875.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        98.4,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT_E1",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e385e26",
+      "getState_Layer": 1,
+      "getState_PadNumber": "4",
+      "getState_X": 1637.8,
+      "getState_Y": 975.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        98.4,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT_B",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 466.5,
+      "getState_Y": 1058.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 466.5,
+      "getState_Y": 1008.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "3V3_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e25",
+      "getState_Layer": 1,
+      "getState_PadNumber": "3",
+      "getState_X": 466.5,
+      "getState_Y": 958.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "ESP_EN",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e26",
+      "getState_Layer": 1,
+      "getState_PadNumber": "4",
+      "getState_X": 466.5,
+      "getState_Y": 908.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e27",
+      "getState_Layer": 1,
+      "getState_PadNumber": "5",
+      "getState_X": 466.5,
+      "getState_Y": 858.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e28",
+      "getState_Layer": 1,
+      "getState_PadNumber": "6",
+      "getState_X": 466.5,
+      "getState_Y": 808.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e29",
+      "getState_Layer": 1,
+      "getState_PadNumber": "7",
+      "getState_X": 466.5,
+      "getState_Y": 758.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e30",
+      "getState_Layer": 1,
+      "getState_PadNumber": "8",
+      "getState_X": 466.5,
+      "getState_Y": 708.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e31",
+      "getState_Layer": 1,
+      "getState_PadNumber": "9",
+      "getState_X": 466.5,
+      "getState_Y": 658.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e32",
+      "getState_Layer": 1,
+      "getState_PadNumber": "10",
+      "getState_X": 466.5,
+      "getState_Y": 608.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e33",
+      "getState_Layer": 1,
+      "getState_PadNumber": "11",
+      "getState_X": 466.5,
+      "getState_Y": 558.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e34",
+      "getState_Layer": 1,
+      "getState_PadNumber": "12",
+      "getState_X": 466.5,
+      "getState_Y": 508.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e35",
+      "getState_Layer": 1,
+      "getState_PadNumber": "13",
+      "getState_X": 466.5,
+      "getState_Y": 458.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "USB_D-",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e36",
+      "getState_Layer": 1,
+      "getState_PadNumber": "14",
+      "getState_X": 466.5,
+      "getState_Y": 408.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "USB_D+",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e37",
+      "getState_Layer": 1,
+      "getState_PadNumber": "15",
+      "getState_X": 536,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e38",
+      "getState_Layer": 1,
+      "getState_PadNumber": "16",
+      "getState_X": 586,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e39",
+      "getState_Layer": 1,
+      "getState_PadNumber": "17",
+      "getState_X": 636,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e40",
+      "getState_Layer": 1,
+      "getState_PadNumber": "18",
+      "getState_X": 686,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "LED2_DRV",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e41",
+      "getState_Layer": 1,
+      "getState_PadNumber": "19",
+      "getState_X": 736,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "LED3_DRV",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e42",
+      "getState_Layer": 1,
+      "getState_PadNumber": "20",
+      "getState_X": 786,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e43",
+      "getState_Layer": 1,
+      "getState_PadNumber": "21",
+      "getState_X": 836,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e44",
+      "getState_Layer": 1,
+      "getState_PadNumber": "22",
+      "getState_X": 886,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e45",
+      "getState_Layer": 1,
+      "getState_PadNumber": "23",
+      "getState_X": 936,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e46",
+      "getState_Layer": 1,
+      "getState_PadNumber": "24",
+      "getState_X": 986,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e47",
+      "getState_Layer": 1,
+      "getState_PadNumber": "25",
+      "getState_X": 1036,
+      "getState_Y": 358.3,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e48",
+      "getState_Layer": 1,
+      "getState_PadNumber": "26",
+      "getState_X": 1086,
+      "getState_Y": 359.4,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        59.1,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e49",
+      "getState_Layer": 1,
+      "getState_PadNumber": "27",
+      "getState_X": 1155.5,
+      "getState_Y": 408.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "ESP_IO0",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e50",
+      "getState_Layer": 1,
+      "getState_PadNumber": "28",
+      "getState_X": 1155.5,
+      "getState_Y": 458.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "OT_RX",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e51",
+      "getState_Layer": 1,
+      "getState_PadNumber": "29",
+      "getState_X": 1155.5,
+      "getState_Y": 508.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "OT_TX",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e52",
+      "getState_Layer": 1,
+      "getState_PadNumber": "30",
+      "getState_X": 1155.5,
+      "getState_Y": 558.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e53",
+      "getState_Layer": 1,
+      "getState_PadNumber": "31",
+      "getState_X": 1155.5,
+      "getState_Y": 608.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e54",
+      "getState_Layer": 1,
+      "getState_PadNumber": "32",
+      "getState_X": 1155.5,
+      "getState_Y": 658.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e55",
+      "getState_Layer": 1,
+      "getState_PadNumber": "33",
+      "getState_X": 1155.5,
+      "getState_Y": 708.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e56",
+      "getState_Layer": 1,
+      "getState_PadNumber": "34",
+      "getState_X": 1155.5,
+      "getState_Y": 758.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e57",
+      "getState_Layer": 1,
+      "getState_PadNumber": "35",
+      "getState_X": 1155.5,
+      "getState_Y": 808.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e58",
+      "getState_Layer": 1,
+      "getState_PadNumber": "36",
+      "getState_X": 1155.5,
+      "getState_Y": 858.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e59",
+      "getState_Layer": 1,
+      "getState_PadNumber": "37",
+      "getState_X": 1155.5,
+      "getState_Y": 908.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e60",
+      "getState_Layer": 1,
+      "getState_PadNumber": "38",
+      "getState_X": 1155.5,
+      "getState_Y": 958.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e61",
+      "getState_Layer": 1,
+      "getState_PadNumber": "39",
+      "getState_X": 1155.5,
+      "getState_Y": 1008.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e62",
+      "getState_Layer": 1,
+      "getState_PadNumber": "40",
+      "getState_X": 1155.5,
+      "getState_Y": 1058.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        59.1,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e63",
+      "getState_Layer": 1,
+      "getState_PadNumber": "41",
+      "getState_X": 752,
+      "getState_Y": 754.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e64",
+      "getState_Layer": 1,
+      "getState_PadNumber": "41",
+      "getState_X": 696.9,
+      "getState_Y": 754.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e65",
+      "getState_Layer": 1,
+      "getState_PadNumber": "41",
+      "getState_X": 807.1,
+      "getState_Y": 754.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e66",
+      "getState_Layer": 1,
+      "getState_PadNumber": "41",
+      "getState_X": 807.1,
+      "getState_Y": 809.8,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e67",
+      "getState_Layer": 1,
+      "getState_PadNumber": "41",
+      "getState_X": 752,
+      "getState_Y": 809.8,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e68",
+      "getState_Layer": 1,
+      "getState_PadNumber": "41",
+      "getState_X": 696.9,
+      "getState_Y": 809.8,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e69",
+      "getState_Layer": 1,
+      "getState_PadNumber": "41",
+      "getState_X": 696.9,
+      "getState_Y": 699.6,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e70",
+      "getState_Layer": 1,
+      "getState_PadNumber": "41",
+      "getState_X": 752,
+      "getState_Y": 699.6,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e395e71",
+      "getState_Layer": 1,
+      "getState_PadNumber": "41",
+      "getState_X": 807.1,
+      "getState_Y": 699.6,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        35.4,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e23",
+      "getState_Layer": 12,
+      "getState_PadNumber": "0",
+      "getState_X": 122,
+      "getState_Y": 357.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "OVAL",
+        78.7,
+        39.4
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": [
+        "SLOT",
+        27.5590551,
+        66.9291339
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e24",
+      "getState_Layer": 12,
+      "getState_PadNumber": "0",
+      "getState_X": 279.5,
+      "getState_Y": 357.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "OVAL",
+        78.7,
+        39.4
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": [
+        "SLOT",
+        27.5590551,
+        66.9291339
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e25",
+      "getState_Layer": 12,
+      "getState_PadNumber": "0",
+      "getState_X": 122,
+      "getState_Y": 509.6,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "OVAL",
+        78.7,
+        39.4
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": [
+        "SLOT",
+        27.5590551,
+        66.9291339
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e26",
+      "getState_Layer": 12,
+      "getState_PadNumber": "0",
+      "getState_X": 279.5,
+      "getState_Y": 509.6,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "OVAL",
+        78.7,
+        39.4
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": [
+        "SLOT",
+        27.5590551,
+        66.9291339
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e27",
+      "getState_Layer": 12,
+      "getState_PadNumber": "A1",
+      "getState_X": 72.8,
+      "getState_Y": 461.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e28",
+      "getState_Layer": 12,
+      "getState_PadNumber": "A4",
+      "getState_X": 110.2,
+      "getState_Y": 461.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "5V_SYS",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e29",
+      "getState_Layer": 12,
+      "getState_PadNumber": "A5",
+      "getState_X": 147.6,
+      "getState_Y": 461.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "USB_CC1",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e30",
+      "getState_Layer": 12,
+      "getState_PadNumber": "A6",
+      "getState_X": 183.1,
+      "getState_Y": 461.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "USB_D+",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e31",
+      "getState_Layer": 12,
+      "getState_PadNumber": "A7",
+      "getState_X": 218.5,
+      "getState_Y": 461.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "USB_D-",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e32",
+      "getState_Layer": 12,
+      "getState_PadNumber": "A9",
+      "getState_X": 291.3,
+      "getState_Y": 461.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "5V_SYS",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e33",
+      "getState_Layer": 12,
+      "getState_PadNumber": "B1",
+      "getState_X": 328.7,
+      "getState_Y": 406.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e34",
+      "getState_Layer": 12,
+      "getState_PadNumber": "B4",
+      "getState_X": 291.3,
+      "getState_Y": 406.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "5V_SYS",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e35",
+      "getState_Layer": 12,
+      "getState_PadNumber": "B5",
+      "getState_X": 253.9,
+      "getState_Y": 406.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "USB_CC2",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e36",
+      "getState_Layer": 12,
+      "getState_PadNumber": "B6",
+      "getState_X": 218.5,
+      "getState_Y": 406.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "USB_D+",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e37",
+      "getState_Layer": 12,
+      "getState_PadNumber": "B7",
+      "getState_X": 183.1,
+      "getState_Y": 406.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "USB_D-",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e38",
+      "getState_Layer": 12,
+      "getState_PadNumber": "B9",
+      "getState_X": 110.2,
+      "getState_Y": 406.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "5V_SYS",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e39",
+      "getState_Layer": 12,
+      "getState_PadNumber": "A12",
+      "getState_X": 328.7,
+      "getState_Y": 461.2,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e450e40",
+      "getState_Layer": 12,
+      "getState_PadNumber": "B12",
+      "getState_X": 72.8,
+      "getState_Y": 406.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        31.5,
+        31.5,
+        50
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": [
+        "ROUND",
+        17.7165354
+      ],
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e474e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 1637.8,
+      "getState_Y": 631.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        98.4,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT_RX_A",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e474e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 1637.8,
+      "getState_Y": 731.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        98.4,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT_N",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e474e25",
+      "getState_Layer": 1,
+      "getState_PadNumber": "3",
+      "getState_X": 1252,
+      "getState_Y": 731.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        98.4,
+        70.9,
+        0
+      ],
+      "getState_Net": "OT_RX",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e474e26",
+      "getState_Layer": 1,
+      "getState_PadNumber": "4",
+      "getState_X": 1252,
+      "getState_Y": 631.1,
+      "getState_Rotation": 180,
+      "getState_Pad": [
+        "RECT",
+        98.4,
+        70.9,
+        0
+      ],
+      "getState_Net": "3V3_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e484e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "1",
+      "getState_X": 710.6,
+      "getState_Y": 1305.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        19.7,
+        9.8,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e484e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "2",
+      "getState_X": 710.6,
+      "getState_Y": 1285.4,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        19.7,
+        9.8,
+        0
+      ],
+      "getState_Net": "5V_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e484e25",
+      "getState_Layer": 1,
+      "getState_PadNumber": "3",
+      "getState_X": 710.6,
+      "getState_Y": 1265.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        19.7,
+        9.8,
+        0
+      ],
+      "getState_Net": "5V_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e484e26",
+      "getState_Layer": 1,
+      "getState_PadNumber": "4",
+      "getState_X": 710.6,
+      "getState_Y": 1246.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        19.7,
+        9.8,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e484e27",
+      "getState_Layer": 1,
+      "getState_PadNumber": "5",
+      "getState_X": 785.4,
+      "getState_Y": 1246.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        19.7,
+        9.8,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e484e28",
+      "getState_Layer": 1,
+      "getState_PadNumber": "6",
+      "getState_X": 785.4,
+      "getState_Y": 1265.7,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        19.7,
+        9.8,
+        0
+      ],
+      "getState_Net": "3V3_SYS",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e484e29",
+      "getState_Layer": 1,
+      "getState_PadNumber": "7",
+      "getState_X": 785.4,
+      "getState_Y": 1285.4,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        19.7,
+        9.8,
+        0
+      ],
+      "getState_Net": "TPS_SW",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e484e30",
+      "getState_Layer": 1,
+      "getState_PadNumber": "8",
+      "getState_X": 785.4,
+      "getState_Y": 1305.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        19.7,
+        9.8,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e484e31",
+      "getState_Layer": 1,
+      "getState_PadNumber": "9",
+      "getState_X": 748,
+      "getState_Y": 1275.6,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        35.4,
+        63,
+        0
+      ],
+      "getState_Net": "GND",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e499e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 1816.9,
+      "getState_Y": 433.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        51.2,
+        0
+      ],
+      "getState_Net": "OT_N",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e499e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 1687,
+      "getState_Y": 433.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        51.2,
+        0
+      ],
+      "getState_Net": "OT_C",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e507e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 1580.7,
+      "getState_Y": 492.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        51.2,
+        0
+      ],
+      "getState_Net": "OT_N",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e507e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 1450.8,
+      "getState_Y": 492.1,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        51.2,
+        0
+      ],
+      "getState_Net": "OT_E1",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e515e23",
+      "getState_Layer": 1,
+      "getState_PadNumber": "A",
+      "getState_X": 1816.9,
+      "getState_Y": 535.4,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        51.2,
+        0
+      ],
+      "getState_Net": "OT_N",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    },
+    {
+      "getState_PrimitiveType": "Pad",
+      "getState_PrimitiveId": "e515e24",
+      "getState_Layer": 1,
+      "getState_PadNumber": "K",
+      "getState_X": 1687,
+      "getState_Y": 535.4,
+      "getState_Rotation": 0,
+      "getState_Pad": [
+        "RECT",
+        39.4,
+        51.2,
+        0
+      ],
+      "getState_Net": "OT_B",
+      "getState_Hole": null,
+      "getState_HoleOffsetX": 0,
+      "getState_HoleOffsetY": 0,
+      "getState_HoleRotation": 0,
+      "getState_Metallization": true,
+      "getState_PadType": 0,
+      "getState_SpecialPad": [],
+      "getState_SolderMaskAndPasteMaskExpansion": {
+        "topSolderMask": 0,
+        "bottomSolderMask": 0,
+        "topPasteMask": 0,
+        "bottomPasteMask": 0
+      },
+      "getState_HeatWelding": null,
+      "getState_PrimitiveLock": false
+    }
+  ],
+  "outlines": {
+    "lines": [],
+    "polylines": [
+      {
+        "getState_PrimitiveType": "Polyline",
+        "getState_PrimitiveId": "e540",
+        "getState_Net": null,
+        "getState_Layer": 11,
+        "getState_Polygon": {
+          "polygon": [
+            350.3937,
+            747.0472,
+            "L",
+            271.6535,
+            747.0472,
+            271.6535,
+            796.2598,
+            350.3937,
+            796.2598,
+            350.3937,
+            747.0472
+          ]
+        },
+        "getState_LineWidth": 1.9685039,
+        "getState_PrimitiveLock": true
+      }
+    ]
+  },
+  "earlyOutline": [
+    {
+      "id": "e540",
+      "source": [
+        350.3937,
+        747.0472,
+        "L",
+        271.6535,
+        747.0472,
+        271.6535,
+        796.2598,
+        350.3937,
+        796.2598,
+        350.3937,
+        747.0472
+      ]
+    }
+  ]
+}

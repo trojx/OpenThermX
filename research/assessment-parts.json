@@ -1,0 +1,425 @@
+{
+  "CN1": {
+    "目标位号": "CN1",
+    "型号": "ZX-XH2.54-2PZZ",
+    "C料号": "C7429632",
+    "来源位置": "N.CN1",
+    "目标端点": "1=OT1 2=OT2",
+    "装配方式": "THT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U11": {
+    "目标位号": "U11",
+    "型号": "TYPE-C 14PLC-H10.0",
+    "C料号": "C3151746",
+    "来源位置": "G.U11",
+    "目标端点": "A1=GND A4=USB_VBUS A5=USB_CC1 A6=USB_D+ A7=USB_D- A9=USB_VBUS A12=GND B1=GND B4=USB_VBUS B5=USB_CC2 B6=USB_D+ B7=USB_D- B9=USB_VBUS B12=GND 0=GND",
+    "装配方式": "THT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "D1": {
+    "目标位号": "D1",
+    "型号": "1N4148WS",
+    "C料号": "C2128",
+    "来源位置": "N.D1",
+    "目标端点": "K=OT_P A=OT1",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "D2": {
+    "目标位号": "D2",
+    "型号": "1N4148WS",
+    "C料号": "C2128",
+    "来源位置": "N.D2",
+    "目标端点": "K=OT_P A=OT2",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "D3": {
+    "目标位号": "D3",
+    "型号": "1N4148WS",
+    "C料号": "C2128",
+    "来源位置": "N.D3",
+    "目标端点": "K=OT1 A=OT_BR_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "D4": {
+    "目标位号": "D4",
+    "型号": "1N4148WS",
+    "C料号": "C2128",
+    "来源位置": "N.D4",
+    "目标端点": "K=OT2 A=OT_BR_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "Q1": {
+    "目标位号": "Q1",
+    "型号": "BCP53-16",
+    "C料号": "C41375110",
+    "来源位置": "N.Q1",
+    "目标端点": "1=OT_B 2=OT_C 3=OT_P 4=OT_C",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U1": {
+    "目标位号": "U1",
+    "型号": "LTV-817S-TA1-C",
+    "C料号": "C109227",
+    "来源位置": "N.U1",
+    "目标端点": "1=TX_A 2=GND 3=OT_E1 4=OT_B",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U2": {
+    "目标位号": "U2",
+    "型号": "TLP2361(TPL,E",
+    "C料号": "C107626",
+    "来源位置": "N.U2",
+    "目标端点": "1=OT_LED_A 3=OT_SINK 4=GND 5=OT_RX 6=3V3_SYS",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "ZD2": {
+    "目标位号": "ZD2",
+    "型号": "ZMM4V3",
+    "C料号": "C5345990",
+    "来源位置": "N.U4",
+    "目标端点": "K=OT_E1 A=OT_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "ZD3": {
+    "目标位号": "ZD3",
+    "型号": "ZMM15V",
+    "C料号": "C5346000",
+    "来源位置": "N.U5",
+    "目标端点": "K=OT_B A=OT_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R1": {
+    "目标位号": "R1",
+    "型号": "0805W8F3300T5E",
+    "C料号": "C17630",
+    "来源位置": "N.R1",
+    "目标端点": "1=OT_P 2=OT_B",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R2": {
+    "目标位号": "R2",
+    "型号": "0805W8F8200T5E",
+    "C料号": "C17837",
+    "来源位置": "N.R2",
+    "目标端点": "1=OT_C 2=OT_LED_A",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R3": {
+    "目标位号": "R3",
+    "型号": "RT0805BRD071R2L",
+    "C料号": "C20165807",
+    "来源位置": "N.R3",
+    "目标端点": "1=OT_N 2=OT_BR_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R4": {
+    "目标位号": "R4",
+    "型号": "0805W8F1500T5E",
+    "C料号": "C17471",
+    "来源位置": "N.R4",
+    "目标端点": "1=TX_A 2=OT_TX",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U8": {
+    "目标位号": "U8",
+    "型号": "TPS62162DSGR",
+    "C料号": "C40256",
+    "来源位置": "备份预留后级",
+    "目标端点": "1=GND 2=5V_SYS 3=5V_SYS 4=GND 5=GND 6=3V3_SYS 7=TPS_SW 8=GND 9=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "L2": {
+    "目标位号": "L2",
+    "型号": "VLS3012CX-2R2M-1 2.2µH",
+    "C料号": "C2683174",
+    "来源位置": "备份预留后级",
+    "目标端点": "1=TPS_SW 2=3V3_SYS",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C8": {
+    "目标位号": "C8",
+    "型号": "CL21A106KAYNNNE 10µF 25V X5R ±10%",
+    "C料号": "C15850",
+    "来源位置": "备份预留后级",
+    "目标端点": "1=5V_SYS 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C9": {
+    "目标位号": "C9",
+    "型号": "CL31A226KAHNNNE 22µF 25V X5R ±10%",
+    "C料号": "C12891",
+    "来源位置": "备份预留后级",
+    "目标端点": "1=3V3_SYS 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U10": {
+    "目标位号": "U10",
+    "型号": "ESP32-S3-WROOM-1U-N4",
+    "C料号": "C2980296",
+    "来源位置": "G.U10",
+    "目标端点": "2=3V3_SYS 3=ESP_EN 13=USB_D- 14=USB_D+ 18=LED2_DRV 19=LED3_DRV 27=ESP_IO0 28=OT_RX 29=OT_TX 1=GND 40=GND 41=GND 4=USB_PWR_FAULT",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "SW1": {
+    "目标位号": "SW1",
+    "型号": "TS-1088R-02026",
+    "C料号": "C455280",
+    "来源位置": "G.SW1",
+    "目标端点": "1=ESP_EN 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "SW2": {
+    "目标位号": "SW2",
+    "型号": "TS-1088R-02026",
+    "C料号": "C455280",
+    "来源位置": "G.SW2",
+    "目标端点": "1=ESP_IO0 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R11": {
+    "目标位号": "R11",
+    "型号": "0805W8F1002T5E",
+    "C料号": "C17414",
+    "来源位置": "G.R11",
+    "目标端点": "1=ESP_EN 2=3V3_SYS",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R12": {
+    "目标位号": "R12",
+    "型号": "0805W8F5101T5E 5.1kΩ",
+    "C料号": "C27834",
+    "来源位置": "G.R12",
+    "目标端点": "1=USB_CC1 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R13": {
+    "目标位号": "R13",
+    "型号": "0805W8F5101T5E 5.1kΩ",
+    "C料号": "C27834",
+    "来源位置": "G.R13",
+    "目标端点": "1=USB_CC2 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C5": {
+    "目标位号": "C5",
+    "型号": "GRM21BR71H104KA01L",
+    "C料号": "C77082",
+    "来源位置": "G.C4",
+    "目标端点": "1=3V3_SYS 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C6": {
+    "目标位号": "C6",
+    "型号": "GRM21BR61C106KE15L 10µF 16V",
+    "C料号": "C77075",
+    "来源位置": "G.C5",
+    "目标端点": "1=GND 2=3V3_SYS",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C7": {
+    "目标位号": "C7",
+    "型号": "GRM21BR71H104KA01L 100nF",
+    "C料号": "C77082",
+    "来源位置": "G.C6",
+    "目标端点": "1=3V3_SYS 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "LED1": {
+    "目标位号": "LED1",
+    "型号": "SZYY0805YG",
+    "C料号": "C434435",
+    "来源位置": "G.L1",
+    "目标端点": "A=3V3_SYS K=LED1_K",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "LED2": {
+    "目标位号": "LED2",
+    "型号": "SZYY0805YG",
+    "C料号": "C434435",
+    "来源位置": "G.L2",
+    "目标端点": "A=LED2_DRV K=LED2_K",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "LED3": {
+    "目标位号": "LED3",
+    "型号": "SZYY0805YG",
+    "C料号": "C434435",
+    "来源位置": "G.L3",
+    "目标端点": "A=LED3_DRV K=LED3_K",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R14": {
+    "目标位号": "R14",
+    "型号": "0805W8F1000T5E 100Ω",
+    "C料号": "C17408",
+    "来源位置": "G.R1",
+    "目标端点": "1=GND 2=LED1_K",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R15": {
+    "目标位号": "R15",
+    "型号": "0805W8F1000T5E 100Ω",
+    "C料号": "C17408",
+    "来源位置": "G.R9",
+    "目标端点": "1=GND 2=LED2_K",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R16": {
+    "目标位号": "R16",
+    "型号": "0805W8F1000T5E 100Ω",
+    "C料号": "C17408",
+    "来源位置": "G.R8",
+    "目标端点": "1=GND 2=LED3_K",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U9": {
+    "目标位号": "U9",
+    "型号": "TPS2553DBVR",
+    "C料号": "C55266",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=USB_VBUS 2=GND 3=USB_VBUS 4=USB_PWR_FAULT 5=USB_ILIM 6=5V_SYS",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C10": {
+    "目标位号": "C10",
+    "型号": "CL21B105KBFNNNE",
+    "C料号": "C28323",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=USB_VBUS 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R19": {
+    "目标位号": "R19",
+    "型号": "0805W8F3242T5E",
+    "C料号": "C36938",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=USB_ILIM 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U12": {
+    "目标位号": "U12",
+    "型号": "TLV803EA29DBZR",
+    "C料号": "C1852114",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=GND 2=ESP_EN 3=3V3_SYS",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U13": {
+    "目标位号": "U13",
+    "型号": "INA190A1IDCKR",
+    "C料号": "C2866747",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=OT_N 2=OT_N 3=OT_C 4=OT_N 5=OT_BR_N 6=OT_SENSE",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U14": {
+    "目标位号": "U14",
+    "型号": "TLV6700DDCR",
+    "C料号": "C2868382",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "2=OT_N 3=OT_N 4=OT_SENSE 5=OT_C 6=OT_SINK",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "U15": {
+    "目标位号": "U15",
+    "型号": "TLVH431AIDBZR",
+    "C料号": "C398354",
+    "来源位置": "替代N.U3/ZD1，精密分流稳压",
+    "目标端点": "1=OT_REF 2=OT_C 3=OT_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C11": {
+    "目标位号": "C11",
+    "型号": "GRM21BR71H104KA01L",
+    "C料号": "C77082",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=OT_C 2=OT_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C12": {
+    "目标位号": "C12",
+    "型号": "GRM21BR71H104KA01L",
+    "C料号": "C77082",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=OT_C 2=OT_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C13": {
+    "目标位号": "C13",
+    "型号": "GRM21BR71H104KA01L",
+    "C料号": "C77082",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=3V3_SYS 2=GND",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R17": {
+    "目标位号": "R17",
+    "型号": "0805W8F2322T5E",
+    "C料号": "C17562",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=OT_C 2=OT_REF",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "R18": {
+    "目标位号": "R18",
+    "型号": "0805W8F1002T5E",
+    "C料号": "C17414",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=OT_REF 2=OT_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  },
+  "C14": {
+    "目标位号": "C14",
+    "型号": "CL31A226KAHNNNE",
+    "C料号": "C12891",
+    "来源位置": "V5必要电气修订",
+    "目标端点": "1=OT_C 2=OT_N",
+    "装配方式": "SMT",
+    "封装基准": "V5本地封装；原厂尺寸见assessment-footprints.json"
+  }
+}

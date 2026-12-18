@@ -1,0 +1,8 @@
+{
+  "title": "OTGateway-V5",
+  "cbb_project": false,
+  "editorVersion": "4.1.128",
+  "introduction": "OpenTherm Gateway V5，50 × 35 mm 两层板，单USB 5V输入，ESP32-S3-WROOM-1U-N4，外接天线。",
+  "description": "<h2>OpenTherm Gateway V5</h2><p>单USB-C 5V入口，TPS62162转3V3。36颗：34颗正面SMT、2颗正面THT或混合，PCB仍为两层。</p><p>指定5V至少1A供电链，普通USB2端口不承诺满负载。GPIO35高为OT高电流，GPIO36高为低电压。未进行样板通电、制造、上传或下单。</p>",
+  "custom_tags": "[]"
+}

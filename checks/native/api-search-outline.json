@@ -1,0 +1,19 @@
+{
+  "query": "outline",
+  "total": 2,
+  "matches": [
+    {
+      "name": "ESYS_ImportProjectBoardOutlineSource",
+      "comment": "导入工程板边框来源",
+      "visibility": "public"
+    },
+    {
+      "name": "PCB_Document",
+      "comment": "PCB & 封装 / 文档操作类",
+      "visibility": "public",
+      "matchedMethods": [
+        "zoomToBoardOutline"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-17T17:00:55+0800",
+    "included_severities": [
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/739c553c-e63e-59c5-b447-492703f42792",
+            "violations": [
+                {
+                    "comment": "U8 PG(8) is unused and grounded as permitted by TI SLVSAM2E section 8.3.3; GND PWR_FLAG is a KiCad modeling conflict.",
+                    "description": "Conflict problem between pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol U8 Pin 8 [PG, Open collector, Line]",
+                            "pos": {
+                                "x": 5.08,
+                                "y": 0.4953
+                            },
+                            "uuid": "67a1892d-e427-5ce5-8631-5e67e202e363"
+                        },
+                        {
+                            "description": "Symbol #FLG00 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 0.1905,
+                                "y": 4.0513
+                            },
+                            "uuid": "d3ab0523-70e2-52d6-8735-66742f92dab9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        }
+    ],
+    "source": "OTGateway.kicad_sch"
+}

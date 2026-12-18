@@ -1,0 +1,46 @@
+{
+  "title": "读取当前 PCB 的物理叠层与铜厚",
+  "remarks": "返回层序、铜厚、介质厚度、材料与介电常数等物理参数\n\nADD since EDA v4.1.93",
+  "visibility": "beta",
+  "params": [],
+  "returns": {
+    "type": "IPCB_Stackup",
+    "description": "物理叠层数据",
+    "inlineType": {
+      "type": "object",
+      "properties": {
+        "layers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/IPCB_StackupLayer",
+            "x-tsType": "IPCB_StackupLayer"
+          },
+          "x-tsType": "IPCB_StackupLayer[]",
+          "x-itemType": "property",
+          "$comment": "叠层列表，按 `zIndex` 从顶层到底层排列"
+        },
+        "totalThickness": {
+          "type": "number",
+          "x-tsType": "number",
+          "x-itemType": "property",
+          "$comment": "板厚合计"
+        },
+        "unit": {
+          "type": "string",
+          "x-tsType": "string",
+          "x-itemType": "property",
+          "$comment": "长度单位"
+        }
+      },
+      "required": [
+        "layers",
+        "totalThickness",
+        "unit"
+      ],
+      "additionalProperties": false,
+      "x-visibility": "public",
+      "$comment": "物理叠层数据"
+    }
+  },
+  "isAsync": true
+}

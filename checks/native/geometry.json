@@ -1,0 +1,29 @@
+{
+  "component_pads": 148,
+  "max_pad_position_error_mm": 0.0016690116835934837,
+  "quantization_tolerance_mm": 0.002,
+  "NPTH": 4,
+  "NPTH_diameter_mm": 2.2,
+  "native_coordinate_resolution_mil": 0.1,
+  "outline_mm_from_client_persisted_PCB": [
+    49.999999999799996,
+    34.99999999986
+  ],
+  "client_persisted_PCB_matches_KiCad": {
+    "COMPONENT": 36,
+    "PAD_NET": 148,
+    "PAD": 4,
+    "LINE": 249,
+    "VIA": 57,
+    "REGION": 8,
+    "FILL": 10,
+    "STRING": 47
+  },
+  "client_persisted_PCB_sha256": "f784c3e7778949333b238bbee1bfdfb4864ccc3aad31e7cd454dc196a4fd5167",
+  "polyline_API_outline_matches_persisted_PCB": false,
+  "polyline_API_outline_mm": [
+    2.00000108,
+    1.2500000400000015
+  ],
+  "outline_verification_method": "client-imported PCB1.epcb2 BOARD_OUTLINE record; SDK getState_Polygon is unreliable in 4.1.128"
+}

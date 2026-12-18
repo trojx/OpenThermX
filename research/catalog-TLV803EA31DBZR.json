@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "code": 200,
+  "message": null,
+  "errorCode": null,
+  "data": {
+    "pageNum": null,
+    "pageSize": null,
+    "totalRows": null,
+    "totalPages": null,
+    "data": null,
+    "productTypeAggs": [],
+    "componentTypeAggs": [],
+    "componentSpecificationAggs": [],
+    "componentBrandAggs": [],
+    "packageTypeAggs": [],
+    "orderLibraryTypeAggs": [],
+    "preferredComponentFlagList": [],
+    "suggestDataDto": null
+  }
+}

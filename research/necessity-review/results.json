@@ -1,0 +1,160 @@
+{
+  "scope": "assessment only; no CAD, BOM or existing design report writes",
+  "reference_diff": {
+    "V4": 47,
+    "V5": 47,
+    "added": [
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "R17",
+      "R18",
+      "R19",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U9"
+    ],
+    "removed": [
+      "C1",
+      "C2",
+      "C4",
+      "CN2",
+      "CN3",
+      "D5",
+      "L1",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "U7",
+      "ZD1"
+    ],
+    "added_reference_unique_codes": 11,
+    "new_codes_among_added_references": [
+      "C17562",
+      "C1852114",
+      "C2866747",
+      "C2868382",
+      "C36938",
+      "C398354",
+      "C55266"
+    ],
+    "saved_API_expand_refs": [
+      "R17",
+      "R19",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U9"
+    ],
+    "user_reported_expand_refs": [
+      "C11",
+      "C12",
+      "C13"
+    ],
+    "remaining_refs_current_library_type_not_verified": [
+      "C10",
+      "C14",
+      "R18"
+    ]
+  },
+  "R19": {
+    "existing_32400_1pct_limit_A": [
+      0.7291434929235622,
+      0.8821463303523565
+    ],
+    "reuse_30000_1pct_plus_TCR_limit_A": [
+      0.7852853463082268,
+      0.9519447539640028
+    ],
+    "screen_input_current_A": 0.5618233592451314,
+    "existing_basic_identity": "0805W8F3002T5E/C17621 (V4 R8)",
+    "full_USB2_100_500mA_compatibility_claim": false
+  },
+  "R17_30k_R18_10k_candidate": {
+    "nominal_V": 4.96,
+    "conservative_DC_envelope_V": [
+      4.676445759724906,
+      5.232730535496957
+    ],
+    "R2_companion_change": "820 ohm/C17837 -> 1.5 kohm/C4310 (old V4 R5)",
+    "LED_current_DC_screen_mA": [
+      1.792535016255691,
+      2.6928536413096396
+    ],
+    "VF_1V70_is_cold_temperature_engineering_allowance": true,
+    "stability_or_full_temperature_guarantee": false
+  },
+  "receiver_with_wider_supply_screen": {
+    "supply_upper_screen_V": 5.5,
+    "rising_mA": [
+      13.05636300449231,
+      13.614492086058622
+    ],
+    "falling_mA": [
+      12.758879927494743,
+      13.480024843358045
+    ],
+    "within_protocol_window_in_this_model": true,
+    "hardware_or_joint_manufacturer_guarantee": false
+  },
+  "reset_RC": [
+    {
+      "final_V": 3.1845,
+      "slope_V_us": 0.0125,
+      "delay_after_2V8_us": 2039.7835968259124,
+      "scope": "linear cold-start ramp, EN initially zero; not hot-replug proof"
+    },
+    {
+      "final_V": 3.1845,
+      "slope_V_us": 0.025,
+      "delay_after_2V8_us": 2087.8204408422907,
+      "scope": "linear cold-start ramp, EN initially zero; not hot-replug proof"
+    },
+    {
+      "final_V": 3.432,
+      "slope_V_us": 0.0125,
+      "delay_after_2V8_us": 2049.742408912126,
+      "scope": "linear cold-start ramp, EN initially zero; not hot-replug proof"
+    },
+    {
+      "final_V": 3.432,
+      "slope_V_us": 0.025,
+      "delay_after_2V8_us": 2092.7851440976583,
+      "scope": "linear cold-start ramp, EN initially zero; not hot-replug proof"
+    }
+  ],
+  "PG_caveat": {
+    "minimum_release_V_screen": 2.9297400000000002,
+    "guarantees_module_3V0_operating_minimum": false
+  },
+  "C14": {
+    "old_22uF_estimated_charge_ms": 54.61841149424772,
+    "charge_model": "constant conservative Q1 current; nominal cap, no LED; not waveform simulation",
+    "22uF_uniquely_required": false,
+    "remove_without_loop_review_authorized": false
+  },
+  "comparison_counts": {
+    "existing_unapproved_draft": 47,
+    "passive_model_value_changes_only": 47,
+    "cancel_U12_restore_existing_C5_RC": 46,
+    "also_remove_C14_if_stability_proven": 45,
+    "also_restore_ZD1_and_remove_R17_R18_C14_if_rail_bounds_proven": 43,
+    "approved_new_target_count": null
+  },
+  "original_V5_unchanged": {
+    "count": 128,
+    "unchanged": true,
+    "mismatches": []
+  },
+  "protected_older_files": {
+    "count": 541,
+    "unchanged": true,
+    "mismatches": []
+  }
+}

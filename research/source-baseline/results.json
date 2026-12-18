@@ -1,0 +1,273 @@
+{
+  "scope": "source-based assessment candidate only; CAD and existing BOM unchanged",
+  "policy": {
+    "source_in_use_status": "user-confirmed",
+    "added_independent_ICs": 0,
+    "extra_protection_monitor_amplifier_comparator_reference_ICs": false,
+    "do_not_fill_to_47": true,
+    "source_runtime_baseline_is_not_full_temperature_protocol_certification": true
+  },
+  "counts": {
+    "old_draft": 47,
+    "removed_added_references": [
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "R17",
+      "R18",
+      "R19",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U9"
+    ],
+    "restored_original_references": [
+      "R5",
+      "ZD1"
+    ],
+    "candidate": 36,
+    "SMT": 34,
+    "THT_or_mixed": 2
+  },
+  "netlist": {
+    "OT_source_equivalence_checked_refs": [
+      "U1",
+      "U2",
+      "Q1",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "ZD1",
+      "ZD2",
+      "ZD3"
+    ],
+    "original_G_OT_equivalence_checked_ref_map": {
+      "U1": "U4",
+      "U2": "U5",
+      "Q1": "Q1",
+      "R1": "R3",
+      "R2": "R4",
+      "R3": "R5",
+      "R4": "R6",
+      "R5": "R7",
+      "ZD1": "ZD1",
+      "ZD2": "ZD3",
+      "ZD3": "ZD2"
+    },
+    "direct_USB_supply": "USB-C VBUS -> 5V_SYS -> existing U8 -> 3V3_SYS",
+    "GPIO35_high_means": "higher OT current, original polarity restored",
+    "GPIO4_fault_removed": true
+  },
+  "procurement": {
+    "free_list_rows": 1586,
+    "free_list_sha256": "0aab2decbc23bcb5b450695ded78cac936ec23b74d4f838a12ed083f9bf70ac0",
+    "free_positions": 31,
+    "not_in_free_list": [
+      {
+        "ref": "CN1",
+        "model": "ZX-XH2.54-2PZZ",
+        "code": "C7429632"
+      },
+      {
+        "ref": "U11",
+        "model": "TYPE-C 14PLC-H10.0",
+        "code": "C3151746"
+      },
+      {
+        "ref": "U8",
+        "model": "TPS62162DSGR",
+        "code": "C40256"
+      },
+      {
+        "ref": "L2",
+        "model": "VLS3012CX-2R2M-1 2.2µH",
+        "code": "C2683174"
+      },
+      {
+        "ref": "U10",
+        "model": "ESP32-S3-WROOM-1U-N4",
+        "code": "C2980296"
+      }
+    ]
+  },
+  "limits": {
+    "USB2_generic_port_full_load_guarantee": false,
+    "specified_source": "board-end 4.75..5.25V, >=1A",
+    "11_5_to_14_5mA_full_corner_pass_claim": false,
+    "AMS1117_loss_at_5V_0_65A_W": 1.1050000000000002,
+    "AMS1117_loss_at_5_25V_0_65A_W": 1.2675
+  },
+  "same_position_changes_from_V4": [
+    {
+      "ref": "ZD1",
+      "before_V4": {
+        "model": "ZMM4V7",
+        "code": "C5345991"
+      },
+      "after": {
+        "model": "BZT52C4V7",
+        "code": "C19077400"
+      },
+      "reason": "原4.7V稳压功能，一对一免换料平替"
+    },
+    {
+      "ref": "ZD2",
+      "before_V4": {
+        "model": "ZMM4V3",
+        "code": "C5345990"
+      },
+      "after": {
+        "model": "BZT52C4V3",
+        "code": "C19077399"
+      },
+      "reason": "原4.3V发送支路，一对一免换料平替"
+    },
+    {
+      "ref": "ZD3",
+      "before_V4": {
+        "model": "ZMM15V",
+        "code": "C5346000"
+      },
+      "after": {
+        "model": "BZT52B15",
+        "code": "C22395570"
+      },
+      "reason": "原15V发送支路，一对一免换料平替"
+    },
+    {
+      "ref": "C6",
+      "before_V4": {
+        "model": "GRM21BR61C106KE15L 10µF 16V",
+        "code": "C77075"
+      },
+      "after": {
+        "model": "CL21A106KAYNNNE",
+        "code": "C15850"
+      },
+      "reason": "模组本地10uF，同值基础库平替"
+    },
+    {
+      "ref": "C7",
+      "before_V4": {
+        "model": "GRM21BR71H104KA01L 100nF",
+        "code": "C77082"
+      },
+      "after": {
+        "model": "CC0805KRX7R9BB104",
+        "code": "C49678"
+      },
+      "reason": "原模组100nF，同规格基础库平替"
+    },
+    {
+      "ref": "SW1",
+      "before_V4": {
+        "model": "TS-1088R-02026",
+        "code": "C455280"
+      },
+      "after": {
+        "model": "TS-1088-AR02016",
+        "code": "C720477"
+      },
+      "reason": "基础库同功能按键；260gf改160gf，需采用对应封装"
+    },
+    {
+      "ref": "SW2",
+      "before_V4": {
+        "model": "TS-1088R-02026",
+        "code": "C455280"
+      },
+      "after": {
+        "model": "TS-1088-AR02016",
+        "code": "C720477"
+      },
+      "reason": "基础库同功能按键；260gf改160gf，需采用对应封装"
+    },
+    {
+      "ref": "LED1",
+      "before_V4": {
+        "model": "SZYY0805YG",
+        "code": "C434435"
+      },
+      "after": {
+        "model": "KT-0805Y",
+        "code": "C2296"
+      },
+      "reason": "三灯保持，黄绿改黄色基础库"
+    },
+    {
+      "ref": "R14",
+      "before_V4": {
+        "model": "0805W8F1000T5E 100Ω",
+        "code": "C17408"
+      },
+      "after": {
+        "model": "0805W8F3300T5E",
+        "code": "C17630"
+      },
+      "reason": "与黄色灯配套，沿用既有基础库330Ω"
+    },
+    {
+      "ref": "LED2",
+      "before_V4": {
+        "model": "SZYY0805YG",
+        "code": "C434435"
+      },
+      "after": {
+        "model": "KT-0805Y",
+        "code": "C2296"
+      },
+      "reason": "三灯保持，黄绿改黄色基础库"
+    },
+    {
+      "ref": "R15",
+      "before_V4": {
+        "model": "0805W8F1000T5E 100Ω",
+        "code": "C17408"
+      },
+      "after": {
+        "model": "0805W8F3300T5E",
+        "code": "C17630"
+      },
+      "reason": "与黄色灯配套，沿用既有基础库330Ω"
+    },
+    {
+      "ref": "LED3",
+      "before_V4": {
+        "model": "SZYY0805YG",
+        "code": "C434435"
+      },
+      "after": {
+        "model": "KT-0805Y",
+        "code": "C2296"
+      },
+      "reason": "三灯保持，黄绿改黄色基础库"
+    },
+    {
+      "ref": "R16",
+      "before_V4": {
+        "model": "0805W8F1000T5E 100Ω",
+        "code": "C17408"
+      },
+      "after": {
+        "model": "0805W8F3300T5E",
+        "code": "C17630"
+      },
+      "reason": "与黄色灯配套，沿用既有基础库330Ω"
+    }
+  ],
+  "unchanged_previous_V5_files": {
+    "files": 144,
+    "unchanged": true,
+    "mismatches": []
+  },
+  "protected_older_files": {
+    "files": 541,
+    "unchanged": true,
+    "mismatches": []
+  }
+}

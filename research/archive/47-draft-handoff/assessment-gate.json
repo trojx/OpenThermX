@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-17",
+  "assessment_complete_before_CAD": true,
+  "power": "single_USB_TPS2553_TPS62162",
+  "SMT_side": "top_only",
+  "copper_layers": 2,
+  "parts": 47,
+  "SMT": 45,
+  "THT_or_mixed": 2,
+  "next_phase": "V5 editable schematic,PCB,routing and native project",
+  "artifacts": {
+    "power-assessment.md": "634463827dba2cb7899d6a0fda3c32329348ef91f2aa6e54475b70d84ee12b27",
+    "single-side-assessment.md": "0aefc64a10be6240adc7556ff509659f537903b477978bed8ea8a5e2be45db38",
+    "assessment-results.json": "8e76a46c6439f828012416d66df28cc1c87e4419461c1793c72be59df96033b9",
+    "single-side-assessment.json": "457ed16ef9bffd7c8f5cffbdc68eac4653cf33fe03963cf39475866cedefcff1",
+    "assessment-parts.json": "34e26e24bab090cd66654fd041a073923f346d2f3d38ff4c5dbf44423835f908",
+    "assessment-footprints.json": "43fb22292ba00cbdb7c408af7a02251d98129618229da1c2355124a175ded7ca"
+  }
+}

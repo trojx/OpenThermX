@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "BOM_unique": 36,
+  "assembly": {
+    "THT": 2,
+    "SMT": 34
+  },
+  "KiCad_schematic_BOM_PCB_identity": true,
+  "native_serialized_schematic": {
+    "parts": 36,
+    "nets": 26,
+    "assigned": 108,
+    "nc": 29
+  },
+  "native_serialized_PCB": {
+    "COMPONENT": 36,
+    "PAD_NET": 148,
+    "PAD": 4,
+    "LINE": 249,
+    "VIA": 57,
+    "REGION": 8,
+    "FILL": 10,
+    "STRING": 47
+  },
+  "native_archive_sha256": "8c44164c1a278da165ff8d2a061c6aba5ce0e7cc845332adc1d86be9a1fa6ddc",
+  "native_recorded_check_matches_package": true,
+  "native_assembly": {
+    "status": "PASS",
+    "archive_sha256": "8c44164c1a278da165ff8d2a061c6aba5ce0e7cc845332adc1d86be9a1fa6ddc",
+    "exports": {
+      "sch-default": {
+        "rows": 23,
+        "quantity": 36,
+        "all_references_once": true,
+        "standard_package_names": true,
+        "no_split_supplier_codes": true,
+        "sha256": "0334ca683a99298940fb315c66211318d44495c070f395c810be4a0dba108c95"
+      },
+      "sch-with-device": {
+        "rows": 23,
+        "quantity": 36,
+        "all_references_once": true,
+        "standard_package_names": true,
+        "no_split_supplier_codes": true,
+        "sha256": "4287e0b96f62134de49842d327910881d66d095f78591b03f25c7ad85a47d7f0"
+      },
+      "pcb-default": {
+        "rows": 23,
+        "quantity": 36,
+        "all_references_once": true,
+        "standard_package_names": true,
+        "no_split_supplier_codes": true,
+        "sha256": "0334ca683a99298940fb315c66211318d44495c070f395c810be4a0dba108c95"
+      },
+      "pcb-with-device": {
+        "rows": 23,
+        "quantity": 36,
+        "all_references_once": true,
+        "standard_package_names": true,
+        "no_split_supplier_codes": true,
+        "sha256": "4287e0b96f62134de49842d327910881d66d095f78591b03f25c7ad85a47d7f0"
+      }
+    },
+    "change_boundary": {
+      "unchanged_inputs": [
+        "OTGateway.kicad_pcb",
+        "OTGateway.kicad_sch",
+        "OTGateway.kicad_pro",
+        "V5.kicad_sym",
+        "bom-plan.csv",
+        "design/parts.json",
+        "design/placement.json",
+        "tools/footprints.json"
+      ],
+      "native_document_ids_unchanged": true,
+      "native_non_metadata_records_unchanged": true,
+      "changed_records": {
+        "FOOTPRINT/ATTR": 36,
+        "FOOTPRINT/META": 36,
+        "DEVICE/META": 36,
+        "SCH_PAGE/ATTR": 4,
+        "PCB/COMPONENT": 36
+      }
+    },
+    "online_factory_check_performed": false
+  },
+  "native_electrical_pin_parity": true,
+  "native_copper_layer_ids": [
+    1,
+    2
+  ],
+  "native_actual_pad_and_NPTH_readback": {
+    "component_pads": 148,
+    "max_pad_position_error_mm": 0.0016690116835934837,
+    "quantization_tolerance_mm": 0.002,
+    "NPTH": 4,
+    "NPTH_diameter_mm": 2.2,
+    "native_coordinate_resolution_mil": 0.1,
+    "outline_mm_from_client_persisted_PCB": [
+      49.999999999799996,
+      34.99999999986
+    ],
+    "client_persisted_PCB_matches_KiCad": {
+      "COMPONENT": 36,
+      "PAD_NET": 148,
+      "PAD": 4,
+      "LINE": 249,
+      "VIA": 57,
+      "REGION": 8,
+      "FILL": 10,
+      "STRING": 47
+    },
+    "client_persisted_PCB_sha256": "f784c3e7778949333b238bbee1bfdfb4864ccc3aad31e7cd454dc196a4fd5167",
+    "polyline_API_outline_matches_persisted_PCB": false,
+    "polyline_API_outline_mm": [
+      2.00000108,
+      1.2500000400000015
+    ],
+    "outline_verification_method": "client-imported PCB1.epcb2 BOARD_OUTLINE record; SDK getState_Polygon is unreliable in 4.1.128"
+  },
+  "KiCad_rule_exclusions": [],
+  "KiCad_ERC_exclusions": [
+    [
+      "pin_to_pin|5080000|495300|67a1892d-e427-5ce5-8631-5e67e202e363|d3ab0523-70e2-52d6-8735-66742f92dab9|/739c553c-e63e-59c5-b447-492703f42792/|/739c553c-e63e-59c5-b447-492703f42792/|/739c553c-e63e-59c5-b447-492703f42792/",
+      "U8 PG(8) is unused and grounded as permitted by TI SLVSAM2E section 8.3.3; GND PWR_FLAG is a KiCad modeling conflict."
+    ]
+  ],
+  "protected": {
+    "files": 541,
+    "changed": [],
+    "missing": [],
+    "status": "PASS"
+  },
+  "electrical_release": false,
+  "CAD_implementation_complete": true,
+  "manufacturing_exports": false,
+  "hardware_measurements_performed": false
+}

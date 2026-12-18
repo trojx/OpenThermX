@@ -1,0 +1,75 @@
+{
+  "client": "JLCEDA Pro 4.1.128.eafc08c8",
+  "mode": "OFFLINE",
+  "network": "bwrap --unshare-all; no network namespace access",
+  "archive_sha256": "8c44164c1a278da165ff8d2a061c6aba5ce0e7cc845332adc1d86be9a1fa6ddc",
+  "format_ok": true,
+  "native_erc": [],
+  "native_drc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1797499111300
+  },
+  "ratlines": {
+    "items": [],
+    "hasMore": false,
+    "total": 0
+  },
+  "identical_pin_nets": true,
+  "expected_pin_map_matches": true,
+  "components": 36,
+  "SMT_top": 34,
+  "THT_or_mixed_top": 2,
+  "BOM_procurement_identity_matches": true,
+  "BOM_standard_packages_match": true,
+  "BOM_native_exports": {
+    "sch-default": {
+      "rows": 23,
+      "quantity": 36,
+      "all_references_once": true,
+      "standard_package_names": true,
+      "no_split_supplier_codes": true,
+      "sha256": "0334ca683a99298940fb315c66211318d44495c070f395c810be4a0dba108c95"
+    },
+    "sch-with-device": {
+      "rows": 23,
+      "quantity": 36,
+      "all_references_once": true,
+      "standard_package_names": true,
+      "no_split_supplier_codes": true,
+      "sha256": "4287e0b96f62134de49842d327910881d66d095f78591b03f25c7ad85a47d7f0"
+    },
+    "pcb-default": {
+      "rows": 23,
+      "quantity": 36,
+      "all_references_once": true,
+      "standard_package_names": true,
+      "no_split_supplier_codes": true,
+      "sha256": "0334ca683a99298940fb315c66211318d44495c070f395c810be4a0dba108c95"
+    },
+    "pcb-with-device": {
+      "rows": 23,
+      "quantity": 36,
+      "all_references_once": true,
+      "standard_package_names": true,
+      "no_split_supplier_codes": true,
+      "sha256": "4287e0b96f62134de49842d327910881d66d095f78591b03f25c7ad85a47d7f0"
+    }
+  },
+  "copper_layer_ids": [
+    1,
+    2
+  ],
+  "logical_pins": 137,
+  "connected_pins": 108,
+  "session_closed": {
+    "sessionId": "85d24718-ce41-41a2-94e2-7ade648d5a24",
+    "status": "closed",
+    "headless": true
+  },
+  "manufacturing_exports": false,
+  "client_imported_project_preserved": "checks/native/imported-project",
+  "client_persisted_PCB_sha256": "f784c3e7778949333b238bbee1bfdfb4864ccc3aad31e7cd454dc196a4fd5167"
+}

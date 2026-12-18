@@ -1,0 +1,15 @@
+2026/12/17-17:17:17.363 12a Reusing MANIFEST /work/.config/LCEDA-Pro/cache.x64.3/Local Storage/leveldb/MANIFEST-000001
+2026/12/17-17:17:17.392 12a Recovering log #16
+2026/12/17-17:17:17.393 12a Reusing old log /work/.config/LCEDA-Pro/cache.x64.3/Local Storage/leveldb/000016.log 
+2026/12/17-17:17:46.847 129 Level-0 table #19: started
+2026/12/17-17:17:46.955 129 Level-0 table #19: 12312 bytes OK
+2026/12/17-17:17:47.014 129 Delete type=0 #16
+2026/12/17-17:17:47.015 129 Compacting 4@0 + 1@1 files
+2026/12/17-17:17:47.097 129 Generated table #20@0: 4 keys, 215041 bytes
+2026/12/17-17:17:47.097 129 Compacted 4@0 + 1@1 files => 215041 bytes
+2026/12/17-17:17:47.121 129 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/17-17:17:47.121 129 Delete type=2 #7
+2026/12/17-17:17:47.121 129 Delete type=2 #9
+2026/12/17-17:17:47.121 129 Delete type=2 #13
+2026/12/17-17:17:47.121 129 Delete type=2 #15
+2026/12/17-17:17:47.121 129 Delete type=2 #19

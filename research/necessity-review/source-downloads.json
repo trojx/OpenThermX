@@ -1,0 +1,21 @@
+{
+  "esp32-s3-hardware": {
+    "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/esp-hardware-design-guidelines-en-master-esp32s3.pdf",
+    "sha256": "92c7fe15956f7c5e3062ce0a21f31e334c6b3d9bc937557a038326a168529737",
+    "bytes": 4196400
+  },
+  "zmm-vishay": {
+    "url": "https://www.vishay.com/docs/85776/zmm5221b.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "zmm-diotec": {
+    "url": "https://diotec.com/request/datasheet/zmm1.pdf",
+    "sha256": "53dbce1df75cb3ff0be8dc3cf6c03569dd41424b2c79500b74e7a5e0be81f448",
+    "bytes": 328593
+  },
+  "tlv431a": {
+    "url": "https://www.ti.com/lit/ds/symlink/tlv431a.pdf",
+    "sha256": "9b36983cf517635e099268539579a99b6bd69384e2e0b020b4690029b50eb2f6",
+    "bytes": 3466116
+  }
+}

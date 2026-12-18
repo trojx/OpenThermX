@@ -1,0 +1,28 @@
+{
+    "type": "HALF_OFFLINE",
+    "devTools": "",
+    "logLevel": "warn",
+    "logEnable": true,
+    "crashUploadToServer": false,
+    "gpu": "",
+    "canvas2d": true,
+    "unsafeWebgpu": false,
+    "sqlTimeout": 2000,
+    "connectTimeout": 5000,
+    "proxy": {
+        "enable": false,
+        "protocol": "http",
+        "host": "0.0.0.0",
+        "port": 0,
+        "username": "",
+        "password": ""
+    },
+    "onlineService": "https://pro.lceda.cn",
+    "updateService": "https://image.lceda.cn/files/lceda-pro",
+    "systemLibName": "lceda-std",
+    "firstRun": false,
+    "APP_PROJECT_DIR": [
+        "/work/LCEDA-Pro/projects",
+        "/work/LCEDA-Pro/example-projects"
+    ]
+}

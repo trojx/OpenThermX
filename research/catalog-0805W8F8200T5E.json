@@ -1,0 +1,119 @@
+{
+  "success": true,
+  "code": 200,
+  "message": null,
+  "errorCode": null,
+  "data": {
+    "pageNum": null,
+    "pageSize": null,
+    "totalRows": 1,
+    "totalPages": null,
+    "data": [
+      {
+        "componentId": 18525,
+        "componentCode": "C17837",
+        "componentName": "厚膜电阻 820Ω ±1% 125mW",
+        "componentType": "贴片电阻",
+        "orderLibraryType": "expand",
+        "componentModel": "0805W8F8200T5E",
+        "componentSpecification": "0805",
+        "componentBrand": "UNI-ROYAL(厚声)",
+        "encapsulationNumber": 5000,
+        "mergedComponentCode": null,
+        "hotLevel": "hot",
+        "presaleOrderFlag": true,
+        "mailComponentFlag": true,
+        "paramTextAll": "电阻类型:厚膜电阻,阻值:820Ω,精度:±1%,功率:0.125W,工作电压:150V,温度系数:±100ppm/℃,工作温度:-55℃~+155℃",
+        "assemblyMode": "smtWeld",
+        "assemblyModeBatch": "smtWeld",
+        "componentNameHigh": null,
+        "componentCodeHigh": null,
+        "componentBrandHigh": null,
+        "componentSpecificationHigh": null,
+        "componentModelHigh": "<span class='lucene_highlight_class'>0805W8F8200T5E</span>",
+        "componentTypeHigh": null,
+        "maxDiscountAmount": 4.55,
+        "maxOfferPercent": 7.98,
+        "consultPrice": 0.0114,
+        "wholePrice": 0.01049,
+        "priceList": [
+          {
+            "componentId": 18525,
+            "componentCode": "C17837",
+            "startNumber": 1,
+            "endNumber": 999,
+            "productPrice": 0.0176,
+            "wholePrice": 0.01049,
+            "encapsulationNumber": null
+          },
+          {
+            "componentId": 18525,
+            "componentCode": "C17837",
+            "startNumber": 1000,
+            "endNumber": 4999,
+            "productPrice": 0.0135,
+            "wholePrice": 0.01049,
+            "encapsulationNumber": null
+          },
+          {
+            "componentId": 18525,
+            "componentCode": "C17837",
+            "startNumber": 5000,
+            "endNumber": 9999,
+            "productPrice": 0.0114,
+            "wholePrice": 0.01049,
+            "encapsulationNumber": null
+          },
+          {
+            "componentId": 18525,
+            "componentCode": "C17837",
+            "startNumber": 10000,
+            "endNumber": 49999,
+            "productPrice": 0.0104,
+            "wholePrice": 0.01049,
+            "encapsulationNumber": null
+          },
+          {
+            "componentId": 18525,
+            "componentCode": "C17837",
+            "startNumber": 50000,
+            "endNumber": -1,
+            "productPrice": 0.0091,
+            "wholePrice": 0.01049,
+            "encapsulationNumber": null
+          }
+        ],
+        "componentProductType": 0,
+        "stockNum": 154060,
+        "canPreSaleStockNum": 114627,
+        "paramAllTextFront": "电阻类型: 厚膜电阻 阻值: 820Ω 精度: ±1% 精度: ±1% 功率: 0.125W 工作电压: 150V 温度系数: ±100ppm/℃ 温度系数: ±100ppm/℃ 工作温度: -55℃~+155℃ 工作温度: -55℃~+155℃  小尺寸、重量轻。降低组装成本,与贴片机匹配。适用于波峰焊和回流焊",
+        "showPlateChangeMaterialCouponFlag": false,
+        "plateCouponMoney": null,
+        "materialGrade": "one",
+        "collectionsFlag": false,
+        "status": "yes",
+        "existReplaceFlag": false,
+        "preferredComponentFlag": true,
+        "eccnCode": "",
+        "startsPriceAt": 0.0091,
+        "prePutFlag": false,
+        "esScore": 250.0,
+        "topComponentFlag": false,
+        "servicePubData": null,
+        "assemblyComponentFlag": false,
+        "priceInquiryFlag": false
+      }
+    ],
+    "productTypeAggs": [],
+    "componentTypeAggs": [],
+    "componentSpecificationAggs": [],
+    "componentBrandAggs": [],
+    "packageTypeAggs": [],
+    "orderLibraryTypeAggs": [],
+    "preferredComponentFlagList": [],
+    "suggestDataDto": {
+      "oldQuery": null,
+      "suggestQuery": null
+    }
+  }
+}

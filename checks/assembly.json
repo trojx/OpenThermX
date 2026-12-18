@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "archive_sha256": "8c44164c1a278da165ff8d2a061c6aba5ce0e7cc845332adc1d86be9a1fa6ddc",
+  "exports": {
+    "sch-default": {
+      "rows": 23,
+      "quantity": 36,
+      "all_references_once": true,
+      "standard_package_names": true,
+      "no_split_supplier_codes": true,
+      "sha256": "0334ca683a99298940fb315c66211318d44495c070f395c810be4a0dba108c95"
+    },
+    "sch-with-device": {
+      "rows": 23,
+      "quantity": 36,
+      "all_references_once": true,
+      "standard_package_names": true,
+      "no_split_supplier_codes": true,
+      "sha256": "4287e0b96f62134de49842d327910881d66d095f78591b03f25c7ad85a47d7f0"
+    },
+    "pcb-default": {
+      "rows": 23,
+      "quantity": 36,
+      "all_references_once": true,
+      "standard_package_names": true,
+      "no_split_supplier_codes": true,
+      "sha256": "0334ca683a99298940fb315c66211318d44495c070f395c810be4a0dba108c95"
+    },
+    "pcb-with-device": {
+      "rows": 23,
+      "quantity": 36,
+      "all_references_once": true,
+      "standard_package_names": true,
+      "no_split_supplier_codes": true,
+      "sha256": "4287e0b96f62134de49842d327910881d66d095f78591b03f25c7ad85a47d7f0"
+    }
+  },
+  "change_boundary": {
+    "unchanged_inputs": [
+      "OTGateway.kicad_pcb",
+      "OTGateway.kicad_sch",
+      "OTGateway.kicad_pro",
+      "V5.kicad_sym",
+      "bom-plan.csv",
+      "design/parts.json",
+      "design/placement.json",
+      "tools/footprints.json"
+    ],
+    "native_document_ids_unchanged": true,
+    "native_non_metadata_records_unchanged": true,
+    "changed_records": {
+      "FOOTPRINT/ATTR": 36,
+      "FOOTPRINT/META": 36,
+      "DEVICE/META": 36,
+      "SCH_PAGE/ATTR": 4,
+      "PCB/COMPONENT": 36
+    }
+  },
+  "online_factory_check_performed": false
+}

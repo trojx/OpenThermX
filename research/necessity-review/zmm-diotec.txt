@@ -1,0 +1,339 @@
+ZMM1 ... ZMM75
+
+                   ZMM1 ... ZMM75                                             Ptot = 500 mW
+                   SMD Planar Zener Diodes                             VZ  = 1 V ... 75 V
+                   SMD Planar Zener-Dioden                                    Tjmax = 175°C
+
+ Version 2026-04-07
+
+        SOD-80C              Typical Applications                          Typische Anwendungen
+         Glass MiniMELF             Voltage stabilization and regulators          Spannungsstabilisierung und -regler
+                                      (For overvoltage protection                           (Für Überspannungsschutz
+                               – uni- and bi-directional – see                  – uni-und bidirektional – siehe
+                              TVS diodes TGL34 series)                            TVS-Diodenreihe TGL34)
+                                 Commercial / industrial grade                             Standardausführung
+            1                           Suffix -Q: AEC-Q101 compliant 1)                   Suffix -Q: AEC-Q101 konform 1)
+                                          Suffix -AQ: AEC-Q101 qualified 1)               Suffix -AQ: AEC-Q101 qualifiziert 1)
+
+                               Features                                          Besonderheiten
+                                  Sharp Zener voltage breakdown                Scharfer Zenerspannungsabbruch
+                             Low leakage current                                         Niedriger Sperrstrom
+                                   Compliant to RoHS (w/o exemp.),             Konform zu RoHS (ohne Ausn.),
+    SPICE Model & STEP File 1)       REACH, Conflict Minerals 1)                     REACH, Konfliktmineralien 1)
+
+
+                              Mechanical Data 1)                           Mechanische Daten 1)
+           Marking              Taped and reeled               2500 / 7“                 Gegurtet auf Rolle
+    Blue cathode band only, no VZ
+  Nur blauer Kathodenring, kein VZ      Weight approx.                    0.04 g                       Gewicht ca.
+                                     Solder & assembly conditions     260°C/10s       Löt- und Einbaubedingungen      HS Code 85411000
+                                                       MSL = 1
+
+
+               Standard Zener voltage tolerance is graded to the international E 24 (~ ±5%) standard.
+                          Other voltage tolerances and higher Zener voltages on request.
+
+           Die Toleranz der Zener-Spannung ist in der Standard-Ausführung gestuft nach der internationalen
+                Reihe E 24 (~ ±5%). Andere Toleranzen oder höhere Arbeitsspannungen auf Anfrage.
+
+
+Maximum ratings 2)                                                              Grenzwerte 2)
+
+ Power dissipation – Verlustleistung                                                                                            Ptot      500 mW 3)
+
+ Operating junction temperature – Sperrschichttemperatur                                                   Tj     -50...+175°C
+ Storage temperature – Lagerungstemperatur                                                      TS     -50...+175°C
+
+45
+
+
+ Characteristics                                                                  Kennwerte
+
+ Typ. thermal resistance junction to ambient                                                                                                                        RthA      300 K/W 2) Typ. Wärmewiderstand Sperrschicht – Umgebung
+
+ Typ. thermal resistance junction to terminal                                                                                                                         RthT       240 K/W Typ. Wärmewiderstand Sperrschicht – Anschluss
+
+
+
+
+
+1   Please note the detailed information on our website or at the beginning of the data book
+    Bitte beachten Sie die detaillierten Hinweise auf unserer Internetseite bzw. am Anfang des Datenbuches
+2   TA = 25°C unless otherwise specified – TA = 25°C wenn nicht anders angegeben
+3  Mounted on PCB with 25 mm2 copper pads per terminal – Montage auf Leiterplatte mit 25 mm² Lötpad je Anschluss
+4  Tested with pulses – Gemessen mit Impulsen
+5  The ZMM1 is a diode operated in forward. Hence, the index of all parameters should be “F” instead of “Z”.
+   The cathode, indicated by a band, has to be connected to the negative pole.
+    Die ZMM1 ist eine in Durchlass betriebene Si-Diode. Daher ist bei allen Kenn- und Grenzwerten der Index
+    “F” anstatt “Z” zu setzten. Die mit einem Balken gekennzeichnete Kathode ist mit dem Minuspol zu verbinden.
+
+© Diotec Semiconductor AG                          http://www.diotec.com/                                   1
+                                                              ZMM1 ... ZMM75
+
+
+ Characteristics                                                                  Kennwerte
+ (Tj = 25°C unless otherwise specified)                                                                 (Tj = 25°C wenn nicht anders spezifiziert)
+
+ Type             Zener voltage 4)          Dynamic resistance        Temp. Coeffic.      Reverse volt.   Adm. Z-current 3)
+ Typ             Zener-Spannung 4)               Diff. Widerstand              of Z-voltage       Sperrspanng.      Zul. Z-Strom 3)
+                               IZ = 5 mA                        rzj [Ω] at f = 1 kHz       …der Z-Spannung       IR = 100 nA        TA = 25°C
+
+                      Vzmin [V]        Vzmax [V]        IZ = 5 mA        IZ = 1 mA         αVZ [10-4 /°C]          VR [V]               IZmax [mA]
+
+ ZMM1 5)         0.71         0.82       < 8       < 50             -26...-23            –              400
+
+ ZMM2.4          2.28         2.56      < 85      < 600               -9...-6          1 (50 µA)          195
+
+ ZMM2.7           2.5           2.9       < 85      < 600               -9...-6          1 (10 µA)          172
+
+ ZMM3.0           2.8           3.2       < 85      < 600               -8...-5           1 (4 µA)           156
+
+ ZMM3.3           3.1           3.5       < 85      < 550               -8...-5           1 (2 µA)           143
+
+ ZMM3.6           3.4           3.8       < 85      < 550               -8...-5           1 (2 µA)           132
+
+ ZMM3.9           3.6           4.2       < 85      < 550               -8...-5           1 (2 µA)           119
+
+ ZMM4.3           4.0           4.6       < 75      < 500               -6...-3           1 (1 µA)           109
+
+ ZMM4.7           4.4           5.0       < 60      < 500             -5...+2          1 (0.5 µA)          100
+
+ ZMM5.1           4.8           5.4       < 35      < 500             -2...+2             1              93
+
+ ZMM5.6           5.2           6.0       < 25      < 450             -5...+5             1              83
+
+ ZMM6.2           5.8           6.6       < 10      < 200           +3...+6             2              76
+
+ ZMM6.8           6.4           7.2       < 8       < 150           +3...+7             3              69
+
+ ZMM7.5           7.0           7.9       < 7       < 50            +3...+7             5              63
+
+ ZMM8.2           7.7           8.7       < 7       < 50            +3...+8             6              57
+
+ ZMM9.1           8.5           9.6       < 10       < 50            +3...+9             7              52
+
+ ZMM10           9.4          10.6      < 15       < 70           +3...+10            7              47
+
+ ZMM11          10.4         11.6      < 20       < 70           +3...+11            8              43
+
+ ZMM12          11.4         12.7      < 20       < 90           +3...+11            9              39
+
+ ZMM13          12.4         14.1      < 26      < 110          +3...+11            10              35
+
+ ZMM15          13.8         15.6      < 30      < 110          +3...+11            11              32
+
+ ZMM16          15.3         17.1      < 40      < 170          +3...+11            12              29
+
+ ZMM18          16.8         19.1      < 50      < 170          +3...+11            13              26
+
+ ZMM20          18.8         21.2      < 55      < 220          +3...+11            15              24
+
+ ZMM22          20.8         23.3      < 55      < 220          +4...+12            16              21
+
+ ZMM24          22.8         25.6      < 70      < 220          +4...+12            18              20
+
+ ZMM27          25.1         28.9      < 80      < 250          +4...+12            20              17
+
+ ZMM30          28          32       < 80      < 250          +4...+12            22              16
+
+ ZMM33          31          35       < 80      < 250          +4...+12            24              14
+
+ ZMM36          34          38       < 90      < 250          +4...+12            27              13
+
+                               IZ =  2.5 mA           IZ = 2.5 mA      IZ = 0.5 mA
+
+ ZMM39          37          41       < 90      < 300          +4...+12            30              12
+
+ ZMM43          40          46       < 100      < 500          +4...+12            33              11
+
+ ZMM47          44          50       < 110      < 600          +4...+12            36              10
+
+ ZMM51          48          54       < 125      < 700          +4...+12            39              9
+
+ ZMM56          52          60       < 135      < 700          +4...+12            43              8
+
+ ZMM62          58          66       < 150      < 1000          +4...+12            47              8
+
+ ZMM68          64          72       < 200      < 1000          +4...+12            51              7
+
+ ZMM75          70          79       < 250      < 1000          +4...+12            56              6
+3,4,5
+
+
+
+
+
+3,4,5 Notes see previous page – Fußnoten siehe vorhergehende Seite
+
+2                                                  http://www.diotec.com/             © Diotec Semiconductor AG
+ZMM1 ... ZMM75
+
+
+
+
+
+                                                                                                                                                                                                                 3Dimensions - Maße [mm]               120                                                10
+                                           [%]
+                                                                                                       [mA]
+                                               100
+                                                                                                       10 2
+
+                                               80
+                                                                                                             Tj = 100°C
+
+                                                                                                        10                        Tj = 25°C                                               60
+
+
+                                               40
+                                                                                                           1
+
+                                               20
+                                                                                                                                                                IF
+                                                                                          Ptot
+                                                0                                               10 -1
+                                                 0    TA  50      100      150    [°C]           0      VF    0.4   0.6   0.8   1.0   [V]  1.4
+                                                        Power dissipation versus ambient temperature 1 )                Forward characteristics (typical values)
+                                                                      Verlustleistung in Abh. von d. Umgebungstemp.1 )                 Durchlasskennlinien (typische Werte)
+
+
+
+
+
+                                                                                                                                                 T j = 25°C
+                                                                                                                         V R = 1V                           f = 1.0 MHz
+                                                                                                           [pF]
+                                                                                                               V R = 2V
+
+
+                                                                                                                               V R = 1V
+
+
+
+
+                                                                                                                        V R = 2V
+
+
+
+
+                                                                                                                                        Cj
+
+
+                                                                                                                                VZ                             [V]
+                                                                                                                             Junction capacitance vs. zener voltage (typical)
+                                                                                                                                Sperrschichtkapazität in Abh. v.d. Zenerspg. (typ.)
+
+
+
+  150
+            T j = 25°C             2.7   3.3 3.9   4.7
+ [mA]                                             5.6     6.8        8.2
+                                                       6.2        7.5          9.1                                          10     18   24   30   36    43     51  56   62   68    75
+
+  100
+                                                                                  IZmax
+
+
+
+   50
+                                                                                                                                                                                                                                                                 IZmax
+                                                                                                      Tj = 25°C
+    IZ
+
+                   I Z = 5 mA
+   0
+     0     VZ    2    3    4    5    6    7    8    [V]   10
+           Typical breakdown characteristic – tested with pulses                                                   Typical breakdown characteristic – tested with pulses
+          Typische Abbruchspannung – gemessen mit Impulsen                                             Typische Abbruchspannung – gemessen mit Impulsen
+
+
+
+
+
+1
+                                Disclaimer: See data book page 2 or website
+                        Haftungssauschluss: Siehe Datenbuch Seite 2 oder Internet
+
+
+
+
+
+1  Mounted on PCB with 25 mm2 copper pads per terminal – Montage auf Leiterplatte mit 25 mm² Lötpad je Anschluss
+
+© Diotec Semiconductor AG                          http://www.diotec.com/                                   3
+ All rights reserved                                  Alle Rechte vorbehalten
+ The information presented in our data sheets and other docu-      Die Angaben  in unseren Datenblättern und sonstigen Doku-
+ ments is to the best of our knowledge true and accurate. It de-     menten sind nach bestem Wissen und Gewissen gemacht. Sie
+ scribes the type of component or application and shall not be      dienen jedoch allein der Beschreibung und sind nicht als zuge-
+ considered as assured characteristics. No warranty or guaran-      sagte Eigenschaften im Rechts-Sinne zu verstehen. Es wird kei-
+ tee, expressed or implied is made regarding the capacity, deliv-     ne Gewähr bezüglich Liefermöglichkeit, Ausführung oder Ein-
+ ery, performance or suitability of any product or circuit etc, nei-      satzmöglichkeit der Bauelemente übernommen, noch dass die
+ ther does it convey any license under the patent rights of oth-     angegebenen Bauelemente, Baugruppen, Schaltungen etc. frei
+ ers.                                                        von Schutzrechten sind.
+ Diotec reserves the right to make changes without further no-      Wir behalten uns Änderungen der aufgeführten Daten ohne
+ tice. However, regular updating of  all product information  is      vorherige Ankündigung vor. Alle Änderungen werden jedoch re-
+ provided on our website  1). All Diotec products are sold and      gelmäßig auf unserer Internet-Seite veröffentlicht  1). Verkauf
+ shipped subject to our “Standard Terms and Conditions of Busi-     und Lieferung von Diotec-Produkten  erfolgt gemäß unseren
+ ness” 2). The reproduction of all documents is prohibited with-      “Allgemeinen Geschäftsbedingungen” 2). Die Vervielfältigung al-
+ out the expressed written permission of Diotec Semiconductor        ler Dokumente ist nur mit schriftlicher Genehmigung des Vor-
+ AG's Managing Board.                                            standes der Diotec Semiconductor AG gestattet.
+
+
+ Disclaimer                                    Haftungsausschluss
+ 1. All products described or contained are designed and in-      1. Alle beschriebenen oder enthaltenen Produkte sind für den
+ tended for use in standard applications, so called commercial/     Gebrauch in Standardanwendungen mit einem gewöhnlichen
+ industrial grade, requiring an ordinary level of reliability.              Zuverlässigkeitsniveau entworfen und bestimmt, bekannt  als
+                                                                        kommerziell/industrielle Anwendungen.
+
+ 2. Some products are available with the special grades “AEC-      2. Einige Produkte sind mit den speziellen Qualifikationen „AEC-
+ Q101 compliant” respectively “AEC-Q101 qualified”. These are     Q101 konform“ oder „AEC-Q101  qualifiziert“  erhältlich. Dies
+ automotive standards 3).                                              sind Automotive-Standards 3).
+
+ 3. Customers using these parts in applications requiring a spe-      3. Falls diese Produkte in Anwendungen verwendet werden sol-
+ cial or specific grade of quality or reliability, such as (but not       len, die einen besonderen Grad der Qualität oder Zuverlässig-
+ limited to) life supporting devices or systems, where failure or       keit erfordern, z. B. (aber nicht begrenzt auf) lebenserhaltende
+ malfunction of the product may directly affect human  life or      Geräte oder Systeme, bei denen durch Ausfall oder eine Stö-
+ health, are obliged to validate whether the use in such cases is      rung des Produktes menschliches Leben oder Gesundheit direkt
+ appropriate.                                                            beeinflusst werden kann, ist der Anwender verpflichtet sicher-
+ Diotec does not assume any liability arising out of such applica-       zustellen, dass der beabsichtigte Gebrauch des vorgesehenen
+ tions or uses of its products. Usage in all such cases is on the      Produktes unbedenklich ist.
+ own and sole risk of the customer.                                  Diotec übernimmt keine Haftung die sich aus solchen Anwen-
+                                                         dungen oder der Verwendung der Produkte ergibt. Der Ge-
+                                                               brauch für alle solche Anwendungen erfolgt auf eigenes und
+                                                                        ausschließliches Risiko des Anwenders.
+
+ 4. Although Diotec continuously enhances the quality and relia-      4. Obwohl Diotec die Qualität und die Zuverlässigkeit seiner
+ bility of  its products, customers must incorporate  sufficient      Produkte beständig erhöht, müssen Kunden ausreichende Si-
+ safety measures in their designs, such as redundancy, fire con-      cherheitsvorkehrungen in ihren Designs vornehmen – wie Red-
+ tainment, and anti-failure, so that personal injury, fire or envi-      undanz, Feuereindämmung und Ausfallschutz – damit Perso-
+ ronmental damage can be prevented. Diotec excludes explicitly      nenschäden, Feuer oder Umweltschädigung verhindert werden
+ every implied warranty or liability regarding the fitness of the      können. Diotec schließt ausdrücklich jede implizierte Garantie
+ products to any other than standard applications.                   oder Verbindlichkeit aus, welche die Eignung der Produkte zu
+                                                                irgendwelchen anderen als Standardanwendungen betrifft.
+
+ 5. All information described or contained herein are subject to      5. Alle Informationen, die hier beschrieben oder enthalten sind,
+ change without notice. Please contact Diotec to obtain the lat-     können jederzeit ohne jede Benachrichtigung geändert werden.
+ est information before incorporating Diotec products into any      Vor Einsatz eines Diotec Produktes in irgendeiner Anwendung
+ design.                                                               sind bei Diotec die neuesten Informationen einzuholen.
+
+ 6. All information described and contained herein are intended      6. Alle Informationen, die hier beschrieben oder enthalten sind,
+ only to enable the buyer to order Diotec's products. The infor-       sollen dem Kunden nur ermöglichen, Diotec Produkte zu bestel-
+ mation must not be used for any other purpose.                         len. Die Informationen dürfen zu keinem anderen Zweck ver-
+                                                          wendet werden.
+
+ 7. In the event that any product described or contained herein      7. Sollte ein hier beschriebenes oder enthaltenes Produkt unter
+ falls under the category of strategic products controlled by the      Beschränkungen fallen, die durch das deutsche Bundesamt für
+ German Federal Office of Economics and Export Control, this      Wirtschaft und Ausfuhrkontrolle geregelt werden, darf dieses
+ product must not be exported without obtaining an export  li-      Produkt in Übereinstimmung mit den gültigen Gesetzen nicht
+ cense from the German  Federal Ministry for Economic Affairs     ohne Exportgenehmigung vom deutschen Bundesministerium
+ and Climate Action in accordance with the valid laws.                   für Wirtschaft und Klimaschutz exportiert werden.
+
+
+
+1   Refer to http://diotec.com/ “Products/Product Changes” respectively “News/Datasheets”
+    Siehe http://diotec.com/ „Produkte/Produktänderungen“ bzw. „News/Datenblätter“
+2   Refer data book or http://diotec.com/ “Company” – Siehe Datenbuch oder http://diotec.com/ „Unternehmen“
+3   Refer to http://diotec.com/ “Products/Information/Qualification/Commercial Grade and AEC-Q101”
+    Siehe http://diotec.com/ „Produkte/Informationen/Qualifizierung/Standard und AEC-Q101“
+
+
+© Diotec Semiconductor AG                               diotec.com                                                   Disclaimer

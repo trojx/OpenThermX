@@ -1,0 +1,27 @@
+{
+  "title": "获取网表",
+  "visibility": "public",
+  "params": [
+    {
+      "name": "type",
+      "type": "ESYS_NetlistType",
+      "description": "网表格式",
+      "required": false,
+      "enumValues": {
+        "ALLEGRO": "Allegro",
+        "PADS": "PADS",
+        "PROTEL2": "Protel2",
+        "JLCEDA_PRO": "JLCEDA",
+        "EASYEDA_PRO": "EasyEDA",
+        "DISA": "DISA",
+        "DISA_SIMULATION": "DSNET"
+      },
+      "writeAs": "ESYS_NetlistType.ALLEGRO"
+    }
+  ],
+  "returns": {
+    "type": "string",
+    "description": "网表数据"
+  },
+  "isAsync": true
+}

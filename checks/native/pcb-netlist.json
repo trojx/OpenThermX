@@ -1,0 +1,2331 @@
+{
+  "version": "2.0.0",
+  "projectId": "43ad9af8b40433eea3e54e2cb7321ed8df027f5fef0edb911492a88739998835",
+  "components": {
+    "v5C5": {
+      "props": {
+        "Footprint": "0167320403b657d7ad83ef5e8c4de78f",
+        "Designator": "C5",
+        "Supplier": "LCSC",
+        "Supplier Part": "C28323",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL21B105KBFNNNE",
+        "Supplier Footprint": "0805",
+        "Value": "1uF / 50V",
+        "Comment": "1uF ±10% 50V",
+        "Add into BOM": "yes",
+        "Name": "1uF / 50V",
+        "Source": "G.C4",
+        "Description": "CL21B105KBFNNNE / SMT",
+        "Unique ID": "v5C5",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e26",
+        "DeviceName": "CL21B105KBFNNNE",
+        "FootprintName": "0805",
+        "Device": "3952088e6dde5c7da7cd7c90f5c3876b",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "ESP_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5C6": {
+      "props": {
+        "Footprint": "a614361f79e45ce7a2c03b6028c9f455",
+        "Designator": "C6",
+        "Supplier": "LCSC",
+        "Supplier Part": "C15850",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL21A106KAYNNNE",
+        "Supplier Footprint": "0805",
+        "Value": "10uF / 25V",
+        "Comment": "10uF ±10% 25V",
+        "Add into BOM": "yes",
+        "Name": "10uF / 25V",
+        "Source": "G.C5",
+        "Description": "CL21A106KAYNNNE / SMT",
+        "Unique ID": "v5C6",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e29",
+        "DeviceName": "CL21A106KAYNNNE",
+        "FootprintName": "0805",
+        "Device": "3c2a71faeb2958cd8577ac0b0e30dff8",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5C7": {
+      "props": {
+        "Footprint": "207395b5f7c354d590567b19c203de14",
+        "Designator": "C7",
+        "Supplier": "LCSC",
+        "Supplier Part": "C49678",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0805KRX7R9BB104",
+        "Supplier Footprint": "0805",
+        "Value": "100nF / 50V",
+        "Comment": "100nF ±10% 50V",
+        "Add into BOM": "yes",
+        "Name": "100nF / 50V",
+        "Source": "G.C6",
+        "Description": "CC0805KRX7R9BB104 / SMT",
+        "Unique ID": "v5C7",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e30",
+        "DeviceName": "CC0805KRX7R9BB104",
+        "FootprintName": "0805",
+        "Device": "8a2668c8c8305a7c9bb3ae9842deb58e",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5C8": {
+      "props": {
+        "Footprint": "f0f2c7fe7d6c57e3b740b2506aafc04e",
+        "Designator": "C8",
+        "Supplier": "LCSC",
+        "Supplier Part": "C15850",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL21A106KAYNNNE",
+        "Supplier Footprint": "0805",
+        "Value": "10uF / 25V",
+        "Comment": "10uF ±10% 25V",
+        "Add into BOM": "yes",
+        "Name": "10uF / 25V",
+        "Source": "备份预留后级",
+        "Description": "CL21A106KAYNNNE / SMT",
+        "Unique ID": "v5C8",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e20",
+        "DeviceName": "CL21A106KAYNNNE",
+        "FootprintName": "0805",
+        "Device": "fda1feccc720568280933c0c788a3953",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "5V_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5C9": {
+      "props": {
+        "Footprint": "b0f6bb614dfe5cec82b8d4f03f43a9da",
+        "Designator": "C9",
+        "Supplier": "LCSC",
+        "Supplier Part": "C12891",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL31A226KAHNNNE",
+        "Supplier Footprint": "1206",
+        "Value": "22uF / 25V",
+        "Comment": "22uF ±10% 25V",
+        "Add into BOM": "yes",
+        "Name": "22uF / 25V",
+        "Source": "备份预留后级",
+        "Description": "CL31A226KAHNNNE / SMT",
+        "Unique ID": "v5C9",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e21",
+        "DeviceName": "CL31A226KAHNNNE",
+        "FootprintName": "1206",
+        "Device": "0e360d13881559f688e678aae2335329",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5CN1": {
+      "props": {
+        "Footprint": "877cb0507ab7529897e14c3e41386729",
+        "Designator": "CN1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C7429632",
+        "Manufacturer": "Megastar(兆星)",
+        "Manufacturer Part": "ZX-XH2.54-2PZZ",
+        "Supplier Footprint": "插件,P=2.5mm",
+        "Value": "ZX-XH2.54-2PZZ",
+        "Comment": "ZX-XH2.54-2PZZ",
+        "Add into BOM": "yes",
+        "Name": "ZX-XH2.54-2PZZ",
+        "Source": "N.CN1",
+        "Description": "ZX-XH2.54-2PZZ / THT",
+        "Unique ID": "v5CN1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e1",
+        "DeviceName": "ZX-XH2.54-2PZZ",
+        "FootprintName": "插件,P=2.5mm",
+        "Device": "605e8bd05ebf5b968eea24ca12c7d858",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "OT1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OT2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5D1": {
+      "props": {
+        "Footprint": "9d0a3d8c7f1b50f690acee78712fda70",
+        "Designator": "D1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C2128",
+        "Manufacturer": "CJ(江苏长电/长晶)",
+        "Manufacturer Part": "1N4148WS",
+        "Supplier Footprint": "SOD-323",
+        "Value": "1N4148WS",
+        "Comment": "1N4148WS",
+        "Add into BOM": "yes",
+        "Name": "1N4148WS",
+        "Source": "N.D1",
+        "Description": "1N4148WS / SMT",
+        "Unique ID": "v5D1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e2",
+        "DeviceName": "1N4148WS",
+        "FootprintName": "SOD-323",
+        "Device": "8ca4da3b36185eabb514055bdf285dd0",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "OT1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "OT_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5D2": {
+      "props": {
+        "Footprint": "0939221dd462523883bb099e7720f8fb",
+        "Designator": "D2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C2128",
+        "Manufacturer": "CJ(江苏长电/长晶)",
+        "Manufacturer Part": "1N4148WS",
+        "Supplier Footprint": "SOD-323",
+        "Value": "1N4148WS",
+        "Comment": "1N4148WS",
+        "Add into BOM": "yes",
+        "Name": "1N4148WS",
+        "Source": "N.D2",
+        "Description": "1N4148WS / SMT",
+        "Unique ID": "v5D2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e3",
+        "DeviceName": "1N4148WS",
+        "FootprintName": "SOD-323",
+        "Device": "ee18016b0c2454a68137d8b07012be52",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "OT2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "OT_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5D3": {
+      "props": {
+        "Footprint": "2cd93d3781235fb080746b43c6a819d6",
+        "Designator": "D3",
+        "Supplier": "LCSC",
+        "Supplier Part": "C2128",
+        "Manufacturer": "CJ(江苏长电/长晶)",
+        "Manufacturer Part": "1N4148WS",
+        "Supplier Footprint": "SOD-323",
+        "Value": "1N4148WS",
+        "Comment": "1N4148WS",
+        "Add into BOM": "yes",
+        "Name": "1N4148WS",
+        "Source": "N.D3",
+        "Description": "1N4148WS / SMT",
+        "Unique ID": "v5D3",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e4",
+        "DeviceName": "1N4148WS",
+        "FootprintName": "SOD-323",
+        "Device": "03d7d75daeae5190b478b6af60850284",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "OT_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "OT1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5D4": {
+      "props": {
+        "Footprint": "7d076f2b84bf53d1ab8213a02db6ae08",
+        "Designator": "D4",
+        "Supplier": "LCSC",
+        "Supplier Part": "C2128",
+        "Manufacturer": "CJ(江苏长电/长晶)",
+        "Manufacturer Part": "1N4148WS",
+        "Supplier Footprint": "SOD-323",
+        "Value": "1N4148WS",
+        "Comment": "1N4148WS",
+        "Add into BOM": "yes",
+        "Name": "1N4148WS",
+        "Source": "N.D4",
+        "Description": "1N4148WS / SMT",
+        "Unique ID": "v5D4",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e5",
+        "DeviceName": "1N4148WS",
+        "FootprintName": "SOD-323",
+        "Device": "1df7c91d0f685a6c8b9922cad77904ca",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "OT_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "OT2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5L2": {
+      "props": {
+        "Footprint": "89b924dd40a6523a935f913cf306c1a9",
+        "Designator": "L2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C2683174",
+        "Manufacturer": "TDK",
+        "Manufacturer Part": "VLS3012CX-2R2M-1",
+        "Supplier Footprint": "SMD,3x3mm",
+        "Value": "VLS3012CX-2R2M-1 2.2uH",
+        "Comment": "VLS3012CX-2R2M-1",
+        "Add into BOM": "yes",
+        "Name": "VLS3012CX-2R2M-1 2.2uH",
+        "Source": "备份预留后级",
+        "Description": "VLS3012CX-2R2M-1 2.2µH / SMT",
+        "Unique ID": "v5L2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e19",
+        "DeviceName": "VLS3012CX-2R2M-1",
+        "FootprintName": "SMD,3x3mm",
+        "Device": "948f554a29da515a8e1910d93c7617f6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "TPS_SW",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5LED1": {
+      "props": {
+        "Footprint": "5437d0a5b6ad5ecf9460fc1efd2cdb73",
+        "Designator": "LED1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C2296",
+        "Manufacturer": "KENTO",
+        "Manufacturer Part": "KT-0805Y",
+        "Supplier Footprint": "0805",
+        "Value": "KT-0805Y",
+        "Comment": "0805 黄灯 高亮",
+        "Add into BOM": "yes",
+        "Name": "KT-0805Y",
+        "Source": "G.L1",
+        "Description": "KT-0805Y / SMT",
+        "Unique ID": "v5LED1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e31",
+        "DeviceName": "KT-0805Y",
+        "FootprintName": "0805",
+        "Device": "b689b12e8d7351cda95172a09ed1fcd4",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "3V3_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "LED1_K",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5LED2": {
+      "props": {
+        "Footprint": "b8035212a9de571d88d4ef7139465846",
+        "Designator": "LED2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C2296",
+        "Manufacturer": "KENTO",
+        "Manufacturer Part": "KT-0805Y",
+        "Supplier Footprint": "0805",
+        "Value": "KT-0805Y",
+        "Comment": "0805 黄灯 高亮",
+        "Add into BOM": "yes",
+        "Name": "KT-0805Y",
+        "Source": "G.L2",
+        "Description": "KT-0805Y / SMT",
+        "Unique ID": "v5LED2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e32",
+        "DeviceName": "KT-0805Y",
+        "FootprintName": "0805",
+        "Device": "a3637ff4679e5a01907f06a05b652604",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "LED2_DRV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "LED2_K",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5LED3": {
+      "props": {
+        "Footprint": "a01636bff98d5f9e895de323fc283f71",
+        "Designator": "LED3",
+        "Supplier": "LCSC",
+        "Supplier Part": "C2296",
+        "Manufacturer": "KENTO",
+        "Manufacturer Part": "KT-0805Y",
+        "Supplier Footprint": "0805",
+        "Value": "KT-0805Y",
+        "Comment": "0805 黄灯 高亮",
+        "Add into BOM": "yes",
+        "Name": "KT-0805Y",
+        "Source": "G.L3",
+        "Description": "KT-0805Y / SMT",
+        "Unique ID": "v5LED3",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e33",
+        "DeviceName": "KT-0805Y",
+        "FootprintName": "0805",
+        "Device": "02e0fd921033571f9d8cf7060fa076e5",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "LED3_DRV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "LED3_K",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5Q1": {
+      "props": {
+        "Footprint": "4975f98465ac514fb13a0e3512f45568",
+        "Designator": "Q1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C41375110",
+        "Manufacturer": "R+O(宏嘉诚)",
+        "Manufacturer Part": "BCP53-16",
+        "Supplier Footprint": "SOT-223",
+        "Value": "BCP53-16",
+        "Comment": "BCP53-16",
+        "Add into BOM": "yes",
+        "Name": "BCP53-16",
+        "Source": "N.Q1",
+        "Description": "BCP53-16 / SMT",
+        "Unique ID": "v5Q1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e6",
+        "DeviceName": "BCP53-16",
+        "FootprintName": "SOT-223",
+        "Device": "79b08be93cb45eea9af82524db52b012",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "OT_B",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OT_C",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "OT_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "OT_C",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R1": {
+      "props": {
+        "Footprint": "aad5816d351c505dba350e4e897df0a0",
+        "Designator": "R1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C17630",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F3300T5E",
+        "Supplier Footprint": "0805",
+        "Value": "330Ω",
+        "Comment": "厚膜电阻 330Ω ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "330Ω",
+        "Source": "N.R1",
+        "Description": "0805W8F3300T5E / SMT",
+        "Unique ID": "v5R1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e10",
+        "DeviceName": "0805W8F3300T5E",
+        "FootprintName": "0805",
+        "Device": "f146b9fa3c245c6ab79622149864a640",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "OT_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OT_B",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R11": {
+      "props": {
+        "Footprint": "c2d7b2c779e55153b49c66f66a518760",
+        "Designator": "R11",
+        "Supplier": "LCSC",
+        "Supplier Part": "C17414",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F1002T5E",
+        "Supplier Footprint": "0805",
+        "Value": "10kΩ",
+        "Comment": "厚膜电阻 10kΩ ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "10kΩ",
+        "Source": "G.R11",
+        "Description": "0805W8F1002T5E / SMT",
+        "Unique ID": "v5R11",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e25",
+        "DeviceName": "0805W8F1002T5E",
+        "FootprintName": "0805",
+        "Device": "2c032a3d162351e2a4d6b0b34fc2cb6d",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "ESP_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R12": {
+      "props": {
+        "Footprint": "d804e6ca96d65c94bf201efcb4be15c8",
+        "Designator": "R12",
+        "Supplier": "LCSC",
+        "Supplier Part": "C27834",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F5101T5E",
+        "Supplier Footprint": "0805",
+        "Value": "5.1kΩ",
+        "Comment": "厚膜电阻 5.1kΩ ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "5.1kΩ",
+        "Source": "G.R12",
+        "Description": "0805W8F5101T5E 5.1kΩ / SMT",
+        "Unique ID": "v5R12",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e22",
+        "DeviceName": "0805W8F5101T5E",
+        "FootprintName": "0805",
+        "Device": "80197ce216695ae28eecdd78d32471a7",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "USB_CC1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R13": {
+      "props": {
+        "Footprint": "8d5fa8bccb895659bcf933189672b00a",
+        "Designator": "R13",
+        "Supplier": "LCSC",
+        "Supplier Part": "C27834",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F5101T5E",
+        "Supplier Footprint": "0805",
+        "Value": "5.1kΩ",
+        "Comment": "厚膜电阻 5.1kΩ ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "5.1kΩ",
+        "Source": "G.R13",
+        "Description": "0805W8F5101T5E 5.1kΩ / SMT",
+        "Unique ID": "v5R13",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e23",
+        "DeviceName": "0805W8F5101T5E",
+        "FootprintName": "0805",
+        "Device": "e8323ca5d0b35f72996f7a99ed9ff406",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "USB_CC2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R14": {
+      "props": {
+        "Footprint": "7f5b859da2de53c3bb34db32a72b50ca",
+        "Designator": "R14",
+        "Supplier": "LCSC",
+        "Supplier Part": "C17630",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F3300T5E",
+        "Supplier Footprint": "0805",
+        "Value": "330Ω",
+        "Comment": "厚膜电阻 330Ω ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "330Ω",
+        "Source": "G.R1",
+        "Description": "0805W8F3300T5E / SMT",
+        "Unique ID": "v5R14",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e34",
+        "DeviceName": "0805W8F3300T5E",
+        "FootprintName": "0805",
+        "Device": "7b350c7feee8577682229ae82305fe6d",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "LED1_K",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R15": {
+      "props": {
+        "Footprint": "a2ed45253e1d5cce8c4c2bb47546f5df",
+        "Designator": "R15",
+        "Supplier": "LCSC",
+        "Supplier Part": "C17630",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F3300T5E",
+        "Supplier Footprint": "0805",
+        "Value": "330Ω",
+        "Comment": "厚膜电阻 330Ω ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "330Ω",
+        "Source": "G.R9",
+        "Description": "0805W8F3300T5E / SMT",
+        "Unique ID": "v5R15",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e35",
+        "DeviceName": "0805W8F3300T5E",
+        "FootprintName": "0805",
+        "Device": "4f90ffe8ccfa5b29b626b8c7fa7ce7d6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "LED2_K",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R16": {
+      "props": {
+        "Footprint": "0d10aeabcda85336b08659f064d4c20d",
+        "Designator": "R16",
+        "Supplier": "LCSC",
+        "Supplier Part": "C17630",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F3300T5E",
+        "Supplier Footprint": "0805",
+        "Value": "330Ω",
+        "Comment": "厚膜电阻 330Ω ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "330Ω",
+        "Source": "G.R8",
+        "Description": "0805W8F3300T5E / SMT",
+        "Unique ID": "v5R16",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e36",
+        "DeviceName": "0805W8F3300T5E",
+        "FootprintName": "0805",
+        "Device": "f37e203904c45c9d8e6dbca0177f66c7",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "LED3_K",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R2": {
+      "props": {
+        "Footprint": "d464f90f1eca516d9e58f566173d0225",
+        "Designator": "R2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C17557",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F2200T5E",
+        "Supplier Footprint": "0805",
+        "Value": "220Ω",
+        "Comment": "厚膜电阻 220Ω ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "220Ω",
+        "Source": "N.R2",
+        "Description": "0805W8F2200T5E / SMT",
+        "Unique ID": "v5R2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e13",
+        "DeviceName": "0805W8F2200T5E",
+        "FootprintName": "0805",
+        "Device": "0645a8cc49155a8d9c73c5d5187fbdcb",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "OT_RX_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OT_C",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R3": {
+      "props": {
+        "Footprint": "dd03043723a85b1aa08abc66318b2edb",
+        "Designator": "R3",
+        "Supplier": "LCSC",
+        "Supplier Part": "C17408",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F1000T5E",
+        "Supplier Footprint": "0805",
+        "Value": "100Ω",
+        "Comment": "厚膜电阻 100Ω ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "100Ω",
+        "Source": "N.R3",
+        "Description": "0805W8F1000T5E / SMT",
+        "Unique ID": "v5R3",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e14",
+        "DeviceName": "0805W8F1000T5E",
+        "FootprintName": "0805",
+        "Device": "f7e68ecf521a574fafefa8db083ed8de",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "OT_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OT_RX_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R4": {
+      "props": {
+        "Footprint": "cfbcc48003e55f1584ff3f1268ed2898",
+        "Designator": "R4",
+        "Supplier": "LCSC",
+        "Supplier Part": "C17630",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F3300T5E",
+        "Supplier Footprint": "0805",
+        "Value": "330Ω",
+        "Comment": "厚膜电阻 330Ω ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "330Ω",
+        "Source": "N.R4",
+        "Description": "0805W8F3300T5E / SMT",
+        "Unique ID": "v5R4",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e11",
+        "DeviceName": "0805W8F3300T5E",
+        "FootprintName": "0805",
+        "Device": "66bd81f7bf7a5801ae5e5f99533d862b",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "TX_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OT_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5R5": {
+      "props": {
+        "Footprint": "cc8924c1d24555d2a1ba9a067beae9c9",
+        "Designator": "R5",
+        "Supplier": "LCSC",
+        "Supplier Part": "C4310",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F1501T5E",
+        "Supplier Footprint": "0805",
+        "Value": "1.5kΩ",
+        "Comment": "厚膜电阻 1.5kΩ ±1% 125mW",
+        "Add into BOM": "yes",
+        "Name": "1.5kΩ",
+        "Source": "N.R5",
+        "Description": "0805W8F1501T5E / SMT",
+        "Unique ID": "v5R5",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e16",
+        "DeviceName": "0805W8F1501T5E",
+        "FootprintName": "0805",
+        "Device": "0f03953a7eb15393822daa4ff8cbe9e0",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OT_RX",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5SW1": {
+      "props": {
+        "Footprint": "d1e104e31f1f5dc5a7673782ab873387",
+        "Designator": "SW1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C720477",
+        "Manufacturer": "XUNPU(讯普)",
+        "Manufacturer Part": "TS-1088-AR02016",
+        "Supplier Footprint": "SMD,4x3mm",
+        "Value": "TS-1088-AR02016",
+        "Comment": "3.9*3*2mm 立贴 轻触开关",
+        "Add into BOM": "yes",
+        "Name": "TS-1088-AR02016",
+        "Source": "G.SW1",
+        "Description": "TS-1088-AR02016 / SMT",
+        "Unique ID": "v5SW1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e27",
+        "DeviceName": "TS-1088-AR02016",
+        "FootprintName": "SMD,4x3mm",
+        "Device": "e68afa2ce24753cab3810796d195bfd0",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "ESP_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5SW2": {
+      "props": {
+        "Footprint": "d852d587967b5d428fb1e540d301cac6",
+        "Designator": "SW2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C720477",
+        "Manufacturer": "XUNPU(讯普)",
+        "Manufacturer Part": "TS-1088-AR02016",
+        "Supplier Footprint": "SMD,4x3mm",
+        "Value": "TS-1088-AR02016",
+        "Comment": "3.9*3*2mm 立贴 轻触开关",
+        "Add into BOM": "yes",
+        "Name": "TS-1088-AR02016",
+        "Source": "G.SW2",
+        "Description": "TS-1088-AR02016 / SMT",
+        "Unique ID": "v5SW2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e28",
+        "DeviceName": "TS-1088-AR02016",
+        "FootprintName": "SMD,4x3mm",
+        "Device": "28e487bb1fed588abea5c98e693b46ff",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "ESP_IO0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5U1": {
+      "props": {
+        "Footprint": "eb88a777ba4d50d7be79f36370e13051",
+        "Designator": "U1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C109227",
+        "Manufacturer": "LITEON(光宝)",
+        "Manufacturer Part": "LTV-817S-TA1-C",
+        "Supplier Footprint": "SMD-4P",
+        "Value": "LTV-817S-TA1-C",
+        "Comment": "DC输入 隔离电压(rms):5000V",
+        "Add into BOM": "yes",
+        "Name": "LTV-817S-TA1-C",
+        "Source": "N.U1",
+        "Description": "LTV-817S-TA1-C / SMT",
+        "Unique ID": "v5U1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e7",
+        "DeviceName": "LTV-817S-TA1-C",
+        "FootprintName": "SMD-4P",
+        "Device": "4b04e2ac36ea5ccaae58759e1a908c16",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "TX_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "OT_E1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "OT_B",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5U10": {
+      "props": {
+        "Footprint": "8e9b9a6590ff5273bee0f76dd53c798b",
+        "Designator": "U10",
+        "Supplier": "LCSC",
+        "Supplier Part": "C2980296",
+        "Manufacturer": "ESPRESSIF(乐鑫)",
+        "Manufacturer Part": "ESP32-S3-WROOM-1U-N4",
+        "Supplier Footprint": "SMD,19.2x18mm",
+        "Value": "ESP32-S3-WROOM-1U-N4",
+        "Comment": "ESP32-S3-WROOM-1U-N4",
+        "Add into BOM": "yes",
+        "Name": "ESP32-S3-WROOM-1U-N4",
+        "Source": "G.U10",
+        "Description": "ESP32-S3-WROOM-1U-N4 / SMT",
+        "Unique ID": "v5U10",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e24",
+        "DeviceName": "ESP32-S3-WROOM-1U-N4",
+        "FootprintName": "SMD,19.2x18mm",
+        "Device": "54823446453052e19c651926ce64736f",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "ESP_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "11": {
+          "name": "",
+          "number": "11",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "12": {
+          "name": "",
+          "number": "12",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "13": {
+          "name": "",
+          "number": "13",
+          "net": "USB_D-",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "14": {
+          "name": "",
+          "number": "14",
+          "net": "USB_D+",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "15": {
+          "name": "",
+          "number": "15",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "16": {
+          "name": "",
+          "number": "16",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "17": {
+          "name": "",
+          "number": "17",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "18": {
+          "name": "",
+          "number": "18",
+          "net": "LED2_DRV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "19": {
+          "name": "",
+          "number": "19",
+          "net": "LED3_DRV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "20": {
+          "name": "",
+          "number": "20",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "21": {
+          "name": "",
+          "number": "21",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "22": {
+          "name": "",
+          "number": "22",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "23": {
+          "name": "",
+          "number": "23",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "24": {
+          "name": "",
+          "number": "24",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "25": {
+          "name": "",
+          "number": "25",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "26": {
+          "name": "",
+          "number": "26",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "27": {
+          "name": "",
+          "number": "27",
+          "net": "ESP_IO0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "28": {
+          "name": "",
+          "number": "28",
+          "net": "OT_RX",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "29": {
+          "name": "",
+          "number": "29",
+          "net": "OT_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "30": {
+          "name": "",
+          "number": "30",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "31": {
+          "name": "",
+          "number": "31",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "32": {
+          "name": "",
+          "number": "32",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "33": {
+          "name": "",
+          "number": "33",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "34": {
+          "name": "",
+          "number": "34",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "35": {
+          "name": "",
+          "number": "35",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "36": {
+          "name": "",
+          "number": "36",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "37": {
+          "name": "",
+          "number": "37",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "38": {
+          "name": "",
+          "number": "38",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "39": {
+          "name": "",
+          "number": "39",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "40": {
+          "name": "",
+          "number": "40",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "41": {
+          "name": "",
+          "number": "41",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5U11": {
+      "props": {
+        "Footprint": "841c0fef7a6c5de28efe102ab41f9b9c",
+        "Designator": "U11",
+        "Supplier": "LCSC",
+        "Supplier Part": "C3151746",
+        "Manufacturer": "SHOU HAN(首韩)",
+        "Manufacturer Part": "TYPE-C 14PLC-H10.0",
+        "Supplier Footprint": "插件",
+        "Value": "TYPE-C 14PLC-H10.0",
+        "Comment": "TYPE-C 14PLC-H10.0",
+        "Add into BOM": "yes",
+        "Name": "TYPE-C 14PLC-H10.0",
+        "Source": "G.U11",
+        "Description": "TYPE-C 14PLC-H10.0 / THT",
+        "Unique ID": "v5U11",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e17",
+        "DeviceName": "TYPE-C 14PLC-H10.0",
+        "FootprintName": "插件",
+        "Device": "3e9aefb96114548a95b6f41c32edc894",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "0": {
+          "name": "",
+          "number": "0",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A1": {
+          "name": "",
+          "number": "A1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A4": {
+          "name": "",
+          "number": "A4",
+          "net": "5V_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A5": {
+          "name": "",
+          "number": "A5",
+          "net": "USB_CC1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A6": {
+          "name": "",
+          "number": "A6",
+          "net": "USB_D+",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A7": {
+          "name": "",
+          "number": "A7",
+          "net": "USB_D-",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A9": {
+          "name": "",
+          "number": "A9",
+          "net": "5V_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B1": {
+          "name": "",
+          "number": "B1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B4": {
+          "name": "",
+          "number": "B4",
+          "net": "5V_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B5": {
+          "name": "",
+          "number": "B5",
+          "net": "USB_CC2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B6": {
+          "name": "",
+          "number": "B6",
+          "net": "USB_D+",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B7": {
+          "name": "",
+          "number": "B7",
+          "net": "USB_D-",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B9": {
+          "name": "",
+          "number": "B9",
+          "net": "5V_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A12": {
+          "name": "",
+          "number": "A12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B12": {
+          "name": "",
+          "number": "B12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5U2": {
+      "props": {
+        "Footprint": "9ffaa76694115f9b8334b9ed062aed30",
+        "Designator": "U2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C109227",
+        "Manufacturer": "LITEON(光宝)",
+        "Manufacturer Part": "LTV-817S-TA1-C",
+        "Supplier Footprint": "SMD-4P",
+        "Value": "LTV-817S-TA1-C",
+        "Comment": "DC输入 隔离电压(rms):5000V",
+        "Add into BOM": "yes",
+        "Name": "LTV-817S-TA1-C",
+        "Source": "N.U2",
+        "Description": "LTV-817S-TA1-C / SMT",
+        "Unique ID": "v5U2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e15",
+        "DeviceName": "LTV-817S-TA1-C",
+        "FootprintName": "SMD-4P",
+        "Device": "b3969716e2d6581bb8f852f4f4961676",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "OT_RX_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "OT_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "OT_RX",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "3V3_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5U8": {
+      "props": {
+        "Footprint": "b2e380a0c99d5c849a4133ea82646053",
+        "Designator": "U8",
+        "Supplier": "LCSC",
+        "Supplier Part": "C40256",
+        "Manufacturer": "TI(德州仪器)",
+        "Manufacturer Part": "TPS62162DSGR",
+        "Supplier Footprint": "WSON-8-EP(2x2)",
+        "Value": "TPS62162DSGR",
+        "Comment": "TPS62162DSGR",
+        "Add into BOM": "yes",
+        "Name": "TPS62162DSGR",
+        "Source": "备份预留后级",
+        "Description": "TPS62162DSGR / SMT",
+        "Unique ID": "v5U8",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e18",
+        "DeviceName": "TPS62162DSGR",
+        "FootprintName": "WSON-8-EP(2x2)",
+        "Device": "ee21b82fd9e351dc8ad59dcdabe4f9e6",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "5V_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "5V_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "3V3_SYS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "TPS_SW",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5ZD1": {
+      "props": {
+        "Footprint": "003d901f35835f3cbc2655e015dca9df",
+        "Designator": "ZD1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C19077400",
+        "Manufacturer": "R+O(宏嘉诚)",
+        "Manufacturer Part": "BZT52C4V7",
+        "Supplier Footprint": "SOD-123",
+        "Value": "4.7V / BZT52C4V7",
+        "Comment": "BZT52C4V7",
+        "Add into BOM": "yes",
+        "Name": "4.7V / BZT52C4V7",
+        "Source": "N.U3",
+        "Description": "BZT52C4V7 / SMT",
+        "Unique ID": "v5ZD1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e12",
+        "DeviceName": "BZT52C4V7",
+        "FootprintName": "SOD-123",
+        "Device": "5c74c9cc464f5832b4c5a02d223c9ae5",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "OT_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "OT_C",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5ZD2": {
+      "props": {
+        "Footprint": "237dec13e6dc55058ca843df4feaf3d4",
+        "Designator": "ZD2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C19077399",
+        "Manufacturer": "R+O(宏嘉诚)",
+        "Manufacturer Part": "BZT52C4V3",
+        "Supplier Footprint": "SOD-123",
+        "Value": "4.3V / BZT52C4V3",
+        "Comment": "BZT52C4V3",
+        "Add into BOM": "yes",
+        "Name": "4.3V / BZT52C4V3",
+        "Source": "N.U4",
+        "Description": "BZT52C4V3 / SMT",
+        "Unique ID": "v5ZD2",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e8",
+        "DeviceName": "BZT52C4V3",
+        "FootprintName": "SOD-123",
+        "Device": "6c8bcfca531d5bf08c9f1448b8b326c1",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "OT_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "OT_E1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "v5ZD3": {
+      "props": {
+        "Footprint": "909a9f7453e6535ba68d330717a86ee2",
+        "Designator": "ZD3",
+        "Supplier": "LCSC",
+        "Supplier Part": "C22395570",
+        "Manufacturer": "R+O(宏嘉诚)",
+        "Manufacturer Part": "BZT52B15",
+        "Supplier Footprint": "SOD-123",
+        "Value": "15V ±2% / BZT52B15",
+        "Comment": "BZT52B15",
+        "Add into BOM": "yes",
+        "Name": "15V ±2% / BZT52B15",
+        "Source": "N.U5",
+        "Description": "BZT52B15 / SMT",
+        "Unique ID": "v5ZD3",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1e9",
+        "DeviceName": "BZT52B15",
+        "FootprintName": "SOD-123",
+        "Device": "afbd60cfe38a5f429d15033d5342cdd4",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [
+        "Footprint",
+        "Designator"
+      ],
+      "pinInfoMap": {
+        "A": {
+          "name": "",
+          "number": "A",
+          "net": "OT_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "K": {
+          "name": "",
+          "number": "K",
+          "net": "OT_B",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    }
+  },
+  "designRule": {
+    "trackPhysics": {
+      "copperThickness1oz": {
+        "name": "copperThickness1oz",
+        "isDefault": true,
+        "unit": "mm",
+        "strokeValue": {
+          "1": {
+            "default": 0.254,
+            "min": 0.11999999875999999,
+            "max": 2.54
+          }
+        }
+      }
+    },
+    "netRule": {
+      "3V3_SYS": {
+        "net": "3V3_SYS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "5V_SYS": {
+        "net": "5V_SYS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "ESP_EN": {
+        "net": "ESP_EN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "ESP_IO0": {
+        "net": "ESP_IO0",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "GND": {
+        "net": "GND",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "LED1_K": {
+        "net": "LED1_K",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "LED2_DRV": {
+        "net": "LED2_DRV",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "LED2_K": {
+        "net": "LED2_K",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "LED3_DRV": {
+        "net": "LED3_DRV",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "LED3_K": {
+        "net": "LED3_K",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT1": {
+        "net": "OT1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT2": {
+        "net": "OT2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT_B": {
+        "net": "OT_B",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT_C": {
+        "net": "OT_C",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT_E1": {
+        "net": "OT_E1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT_N": {
+        "net": "OT_N",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT_P": {
+        "net": "OT_P",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT_RX": {
+        "net": "OT_RX",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT_RX_A": {
+        "net": "OT_RX_A",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "OT_TX": {
+        "net": "OT_TX",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TPS_SW": {
+        "net": "TPS_SW",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TX_A": {
+        "net": "TX_A",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_CC1": {
+        "net": "USB_CC1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_CC2": {
+        "net": "USB_CC2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_D+": {
+        "net": "USB_D+",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_D-": {
+        "net": "USB_D-",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      }
+    }
+  },
+  "netClass": {},
+  "equalLengthNetGroup": {},
+  "differentialPair": {},
+  "differentialPairGroups": {}
+}

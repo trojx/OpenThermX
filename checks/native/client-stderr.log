@@ -1,0 +1,116 @@
+[6:1217/171709.818628:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[6:1217/171710.834137:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[6:1217/171710.834306:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[6:1217/171710.841660:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[6:1217/171710.841752:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[6:1217/171710.841782:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[6:1217/171710.841810:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[6:1217/171710.841872:ERROR:dbus/object_proxy.cc:590] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[43:1217/171710.973432:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[43:1217/171710.973674:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[43:1217/171710.973751:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGL failed with error EGL_NOT_INITIALIZED, trying next display type
+[43:1217/171710.973911:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[43:1217/171710.973976:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[43:1217/171710.974028:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGLES failed with error EGL_NOT_INITIALIZED
+[43:1217/171710.974078:ERROR:ui/gl/gl_display.cc:815] Initialization of all EGL display types failed.
+[43:1217/171710.974138:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+[43:1217/171711.011177:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[43:1217/171711.011423:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[43:1217/171711.011546:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGL failed with error EGL_NOT_INITIALIZED, trying next display type
+[43:1217/171711.011880:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[43:1217/171711.012034:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[43:1217/171711.012158:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGLES failed with error EGL_NOT_INITIALIZED
+[43:1217/171711.012264:ERROR:ui/gl/gl_display.cc:815] Initialization of all EGL display types failed.
+[43:1217/171711.012375:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+[43:1217/171711.014917:ERROR:components/viz/service/main/viz_main_impl.cc:183] Exiting GPU process due to errors during initialization
+[79:1217/171711.588497:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[79:1217/171712.477955:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[79:1217/171712.478174:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[79:1217/171712.481882:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[79:1217/171712.482215:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[79:1217/171712.482301:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[79:1217/171712.482357:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[79:1217/171712.482441:ERROR:dbus/object_proxy.cc:590] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[115:1217/171712.581015:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[115:1217/171712.581201:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[115:1217/171712.581247:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGL failed with error EGL_NOT_INITIALIZED, trying next display type
+[115:1217/171712.581397:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[115:1217/171712.581449:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[115:1217/171712.581493:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGLES failed with error EGL_NOT_INITIALIZED
+[115:1217/171712.581531:ERROR:ui/gl/gl_display.cc:815] Initialization of all EGL display types failed.
+[115:1217/171712.581586:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+[115:1217/171712.623105:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[115:1217/171712.623307:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[115:1217/171712.623370:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGL failed with error EGL_NOT_INITIALIZED, trying next display type
+[115:1217/171712.623529:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[115:1217/171712.623595:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[115:1217/171712.623652:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGLES failed with error EGL_NOT_INITIALIZED
+[115:1217/171712.623724:ERROR:ui/gl/gl_display.cc:815] Initialization of all EGL display types failed.
+[115:1217/171712.623789:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+[115:1217/171712.627244:ERROR:components/viz/service/main/viz_main_impl.cc:183] Exiting GPU process due to errors during initialization
+[151:1217/171713.187080:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[151:1217/171714.005461:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[151:1217/171714.005834:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[151:1217/171714.011446:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[151:1217/171714.011753:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[151:1217/171714.011829:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[151:1217/171714.012135:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[151:1217/171714.012225:ERROR:dbus/object_proxy.cc:590] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[186:1217/171714.127636:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[186:1217/171714.127853:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[186:1217/171714.127901:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGL failed with error EGL_NOT_INITIALIZED, trying next display type
+[186:1217/171714.128154:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[186:1217/171714.128232:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[186:1217/171714.128276:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGLES failed with error EGL_NOT_INITIALIZED
+[186:1217/171714.128317:ERROR:ui/gl/gl_display.cc:815] Initialization of all EGL display types failed.
+[186:1217/171714.128392:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+[186:1217/171714.165579:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[186:1217/171714.165718:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[186:1217/171714.165764:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGL failed with error EGL_NOT_INITIALIZED, trying next display type
+[186:1217/171714.165960:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[186:1217/171714.166016:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[186:1217/171714.166057:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGLES failed with error EGL_NOT_INITIALIZED
+[186:1217/171714.166096:ERROR:ui/gl/gl_display.cc:815] Initialization of all EGL display types failed.
+[186:1217/171714.166145:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+[186:1217/171714.171076:ERROR:components/viz/service/main/viz_main_impl.cc:183] Exiting GPU process due to errors during initialization
+[222:1217/171714.763751:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[222:1217/171715.615546:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[222:1217/171715.615976:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Failed to connect to socket /var/run/dbus/system_bus_socket: No such file or directory
+[222:1217/171715.617288:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[222:1217/171715.618030:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[222:1217/171715.618081:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[222:1217/171715.618105:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[222:1217/171715.618134:ERROR:dbus/object_proxy.cc:590] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[257:1217/171715.736615:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[257:1217/171715.736886:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[257:1217/171715.736980:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGL failed with error EGL_NOT_INITIALIZED, trying next display type
+[257:1217/171715.737198:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[257:1217/171715.737293:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[257:1217/171715.737370:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGLES failed with error EGL_NOT_INITIALIZED
+[257:1217/171715.737443:ERROR:ui/gl/gl_display.cc:815] Initialization of all EGL display types failed.
+[257:1217/171715.737516:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+[257:1217/171715.793101:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[257:1217/171715.793429:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[257:1217/171715.793576:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGL failed with error EGL_NOT_INITIALIZED, trying next display type
+[257:1217/171715.793968:ERROR:ui/gl/angle_platform_impl.cc:49] Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+ERR: Display.cpp:1079 (initialize): ANGLE Display::initialize error 12289: GLX is not present.
+[257:1217/171715.794117:ERROR:ui/gl/gl_display.cc:508] EGL Driver message (Critical) eglInitialize: GLX is not present.
+[257:1217/171715.794239:ERROR:ui/gl/gl_display.cc:780] eglInitialize OpenGLES failed with error EGL_NOT_INITIALIZED
+[257:1217/171715.794380:ERROR:ui/gl/gl_display.cc:815] Initialization of all EGL display types failed.
+[257:1217/171715.794535:ERROR:ui/ozone/common/gl_ozone_egl.cc:26] GLDisplayEGL::Initialize failed.
+[257:1217/171715.800157:ERROR:components/viz/service/main/viz_main_impl.cc:183] Exiting GPU process due to errors during initialization

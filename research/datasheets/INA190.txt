@@ -1,0 +1,4255 @@
+    ADC
+ENABLE(1)
+VS
+OUT
+REF
+GND
+IN+
+IN±
+LOAD
+Microcontroller
+ 
+Supply Voltage
+1.7 V to 5.5 V
+Bus Voltage
+±0.2 V to +40 V
+0.5 nA
+(typ)
+0.5 nA
+(typ)
+ 
+0.1 …F
+RSENSE
+INA190
+(1) The ENABLE pin is available only
+in the DDF and RSW packages.
+Product
+Folder
+Order
+Now
+Technical
+Documents
+Tools &
+Software
+Support &
+Community
+An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications,
+intellectual property matters and other important disclaimers. PRODUCTION DATA.
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+INA190 Bidirectional, Low-Power, Zero-Drift, Wide Dynamic Range,
+Precision Current-Sense Amplifier With Enable
+1
+1
+Features
+1•
+Low input bias currents: 500 pA (typ)
+(enables microamp current measurement)
+•
+Low power:
+–
+Low supply voltage, VS: 1.7 V to 5.5 V
+–
+Low shutdown current: 100 nA (max)
+–
+Low quiescent current: 50 μA at 25°C (typ)
+•
+Accuracy:
+–
+Common-mode rejection ratio: 132 dB (min)
+–
+Gain error: ±0.2% (A1 device)
+–
+Gain drift: 7 ppm/°C (max)
+–
+Offset voltage, VOS: ±15 μV (max)
+–
+Offset drift: 80 nV/°C (max)
+•
+Wide common-mode voltage: –0.2 V to +40 V
+•
+Bidirectional current sensing capability
+•
+Gain options:
+–
+INA190A1: 25 V/V
+–
+INA190A2: 50 V/V
+–
+INA190A3: 100 V/V
+–
+INA190A4: 200 V/V
+–
+INA190A5: 500 V/V
+2
+Applications
+•
+Standard notebook PC
+•
+Smartphone
+•
+Consumer battery charger
+•
+Baseband unit (BBU)
+•
+Merchant network and server PSU
+•
+Battery test
+3
+Description
+The INA190 is a low-power, voltage-output, current-
+shunt monitor (also called a current-sense amplifier).
+This
+device
+is
+commonly
+used
+for
+overcurrent
+protection, precision current measurement for system
+optimization, or in closed-loop feedback circuits. The
+INA190 can sense drops across shunts at common-
+mode voltages from –0.2 V to +40 V, independent of
+the supply voltage.
+The low input bias current of the device permits the
+use of larger current-sense resistors, thus providing
+accurate current measurements in the microamp
+range.
+The
+low
+offset
+voltage
+of
+the
+zero-drift
+architecture extends the dynamic range of the current
+measurement. This feature allows for smaller sense
+resistors with lower power loss, while still providing
+accurate current measurements.
+The INA190 operates from a single 1.7-V to 5.5-V
+power supply, and draws a maximum of 65 µA of
+supply current when enabled; only 0.1 µA when
+disabled. Five fixed gain options are available: 25
+V/V, 50 V/V, 100 V/V, 200 V/V, or 500 V/V. The
+device is specified over the operating temperature
+range of –40°C to +125°C, and offered in UQFN,
+SC70, and SOT-23 packages.
+Device Information(1)
+PART NUMBER
+PACKAGE
+BODY SIZE (NOM)
+INA190
+SC70 (6)
+2.00 mm x 1.25 mm
+SOT-23 (8)
+1.60 mm × 2.90 mm
+UQFN (10)
+1.80 mm × 1.40 mm
+(1) For all available packages, see the package option addendum
+at the end of the datasheet.
+Typical Application
+
+2
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Table of Contents
+1
+Features.................................................................. 1
+2
+Applications ........................................................... 1
+3
+Description ............................................................. 1
+4
+Revision History..................................................... 2
+5
+Pin Configuration and Functions......................... 3
+6
+Specifications......................................................... 4
+6.1
+Absolute Maximum Ratings ...................................... 4
+6.2
+ESD Ratings.............................................................. 4
+6.3
+Recommended Operating Conditions....................... 4
+6.4
+Thermal Information.................................................. 4
+6.5
+Electrical Characteristics........................................... 5
+6.6
+Typical Characteristics.............................................. 7
+7
+Detailed Description ............................................ 13
+7.1
+Overview ................................................................. 13
+7.2
+Functional Block Diagram ....................................... 13
+7.3
+Feature Description................................................. 14
+7.4
+Device Functional Modes........................................ 16
+8
+Application and Implementation ........................ 20
+8.1
+Application Information............................................ 20
+8.2
+Typical Applications ................................................ 25
+9
+Power Supply Recommendations...................... 26
+10
+Layout................................................................... 27
+10.1
+Layout Guidelines ................................................. 27
+10.2
+Layout Examples................................................... 27
+11
+Device and Documentation Support ................. 30
+11.1
+Documentation Support ........................................ 30
+11.2
+Receiving Notification of Documentation Updates 30
+11.3
+Support Resources ............................................... 30
+11.4
+Trademarks........................................................... 30
+11.5
+Electrostatic Discharge Caution............................ 30
+11.6
+Glossary................................................................ 30
+12
+Mechanical, Packaging, and Orderable
+Information ........................................................... 30
+4
+Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+Changes from Revision C (April 2019) to Revision D
+Page
+•
+Added DDF (SOT-23-8) package and associated content to data sheet .............................................................................. 1
+•
+Changed gain drift and offset drift accuracy bullets to match values in the Electrical Characteristics table.......................... 1
+Changes from Revision B (September 2018) to Revision C
+Page
+•
+Added DCK (SC70) package to data sheet............................................................................................................................ 1
+•
+Changed front page for clarity ................................................................................................................................................ 1
+•
+Changed all instances of VVS to VS for consistency ............................................................................................................... 1
+•
+Changed section title from Output Signal Conditioning to Signal Conditioning and reworded section for clarity ............... 22
+•
+Changed Figure 41, Differential Input Impedance vs Temperature, to reflect improved device performance..................... 22
+•
+Changed location of Common-Mode Voltage Transients section from Power Supply Recommendations to
+Application and Implementation ........................................................................................................................................... 24
+Changes from Revision A (June 2018) to Revision B
+Page
+•
+Changed device status from Advance Information to Production Data.................................................................................. 1
+
+1
+NC
+2
+NC
+3
+IN+
+4
+IN±
+5
+NC
+6
+VS
+7
+ENABLE
+8
+REF
+9
+GND
+10
+OUT
+Not to scale
+1
+VS
+8
+ IN±
+2
+ENABLE
+7
+ IN+
+3
+REF
+6
+ NC
+4
+GND
+5
+ OUT
+Not to scale
+1
+REF
+6
+ OUT
+2
+GND
+5
+ IN±
+3
+VS
+4
+ IN+
+Not to scale
+3
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+5
+Pin Configuration and Functions
+DCK Package
+6-Pin SC70
+Top View
+DDF Package
+8-Pin Thin SOT-23
+Top View
+RSW Package
+10-Pin Thin UQFN
+Top View
+Pin Functions
+PIN
+TYPE
+DESCRIPTION
+NAME
+DCK
+DDF
+RSW
+ENABLE
+—
+2
+7
+Digital
+input
+Enable pin. When this pin is driven to VS, the device is on and functions as a
+current sense amplifier. When this pin is driven to GND, the device is off, the
+supply current is reduced, and the output is placed in a high-impedance state.
+This pin must be driven externally, or connected to VS if not used. DDF and RSW
+packages only.
+GND
+2
+4
+9
+Analog
+Ground
+IN–
+5
+8
+4
+Analog
+input
+Current-sense amplifier negative input. For high-side applications, connect to load
+side of sense resistor. For low-side applications, connect to ground side of sense
+resistor.
+IN+
+4
+7
+3
+Analog
+input
+Current-sense amplifier positive input. For high-side applications, connect to bus
+voltage side of sense resistor. For low-side applications, connect to load side of
+sense resistor.
+NC
+—
+6
+1, 2, 5
+—
+Not internally connected. Either float these pins or connect to any voltage
+between GND and VS.
+OUT
+6
+5
+10
+Analog
+output
+OUT pin. This pin provides an analog voltage output that is the gained up voltage
+difference from the IN+ to the IN– pins, and is offset by the voltage applied to the
+REF pin.
+REF
+1
+3
+8
+Analog
+input
+Reference input. Enables bidirectional current sensing with an externally applied
+voltage.
+VS
+3
+1
+6
+Analog
+Power supply, 1.7 V to 5.5 V
+
+4
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+(1)
+Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. These are stress ratings
+only, which do not imply functional operation of the device at these or any other conditions beyond those indicated under Recommended
+Operating Conditions. Exposure to absolute-maximum-rated conditions for extended periods may affect device reliability.
+(2)
+VIN+ and VIN– are the voltages at the IN+ and IN– pins, respectively.
+(3)
+Input voltage at any pin may exceed the voltage shown if the current at that pin is limited to 5 mA.
+6
+Specifications
+6.1
+Absolute Maximum Ratings
+over operating free-air temperature range (unless otherwise noted)(1)
+MIN
+MAX
+UNIT
+VS
+Supply voltage
+6
+V
+VIN+, VIN–
+Analog inputs
+Differential (VIN+) – (VIN–)(2)
+–42
+42
+V
+VIN+, VIN–, with respect to GND(3)
+GND – 0.3
+42
+VENABLE
+ENABLE
+GND – 0.3
+6
+V
+REF, OUT(3)
+GND – 0.3
+(VS) + 0.3
+V
+Input current into any pin(3)
+5
+mA
+TA
+Operating temperature
+–55
+150
+°C
+TJ
+Junction temperature
+150
+°C
+Tstg
+Storage temperature
+–65
+150
+°C
+(1)
+JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.
+(2)
+JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process.
+6.2
+ESD Ratings
+VALUE
+UNIT
+V(ESD)
+Electrostatic discharge
+Human-body model (HBM), per ANSI/ESDA/JEDEC JS-001(1)
+±3000
+V
+Charged-device model (CDM), per JEDEC specification JESD22-C101(2)
+±1000
+6.3
+Recommended Operating Conditions
+over operating free-air temperature range (unless otherwise noted)
+MIN
+NOM
+MAX
+UNIT
+VCM
+Common-mode input range
+GND – 0.2
+40
+V
+VIN+, VIN–
+Input pin voltage range
+GND – 0.2
+40
+V
+VS
+Operating supply voltage
+1.7
+5.5
+V
+VREF
+Reference pin voltage range
+GND
+VS
+V
+TA
+Operating free-air temperature
+–40
+125
+°C
+(1)
+For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics application
+report.
+6.4
+Thermal Information
+THERMAL METRIC(1)
+INA190
+UNIT
+DCK (SC70)
+DDF (SOT23)
+RSW (UQFN)
+6 PINS
+8 PINS
+10 PINS
+RθJA
+Junction-to-ambient thermal resistance
+137.2
+170.7
+163.8
+°C/W
+RθJC(top)
+Junction-to-case (top) thermal resistance
+38.4
+132.7
+78.7
+°C/W
+RθJB
+Junction-to-board thermal resistance
+57.1
+65.3
+93.3
+°C/W
+ΨJT
+Junction-to-top characterization parameter
+5.1
+45.7
+4.1
+°C/W
+ΨJB
+Junction-to-board characterization parameter
+56.6
+65.2
+92.8
+°C/W
+RθJC(bot)
+Junction-to-case (bottom) thermal resistance
+N/A
+N/A
+N/A
+°C/W
+
+5
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+(1)
+RTI = referred-to-input.
+6.5
+Electrical Characteristics
+at TA = 25°C, VSENSE = VIN+ – VIN–, VS = 1.8 V to 5.0 V, VIN+ = 12 V, VREF = VS / 2, and VENABLE = VS (unless otherwise noted)
+PARAMETER
+CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+INPUT
+CMRR
+Common-mode
+rejection ratio
+VSENSE = 0 mV, VIN+ = –0.1 V to 40 V, TA = –40°C to +125°C
+132
+150
+dB
+VOS
+Offset voltage, RTI(1)
+VS = 1.8 V, VSENSE = 0 mV
+–3
+±15
+µV
+dVOS/dT
+Offset drift, RTI
+VSENSE = 0 mV, TA = –40°C to +125°C
+10
+80
+nV/°C
+PSRR
+Power-supply
+rejection ratio, RTI
+VSENSE = 0 mV, VS = 1.7 V to 5.5 V
+–1
+±5
+µV/V
+IIB
+Input bias current
+VSENSE = 0 mV
+0.5
+3
+nA
+IIO
+Input offset current
+VSENSE = 0 mV
+±0.07
+nA
+OUTPUT
+G
+Gain
+A1 devices
+25
+V/V
+A2 devices
+50
+A3 devices
+100
+A4 devices
+200
+A5 devices
+500
+EG
+Gain error
+VOUT = 0.1 V to VS – 0.1 V
+A1 devices
+–0.04%
+±0.2%
+A2, A3, A4
+devices
+–0.06%
+±0.3%
+A5 devices
+–0.08%
+±0.4%
+Gain error drift
+TA = –40°C to +125°C
+2
+7
+ppm/°C
+Nonlinearity error
+VOUT = 0.1 V to VS – 0.1 V
+±0.01%
+RVRR
+Reference voltage
+rejection ratio
+VREF = 100 mV to VS – 100 mV,
+TA = –40°C to +125°C
+A1 devices
+±2
+±10
+µV/V
+A2 devices
+±1
+±6
+A3 devices
+±0.5
+±4
+A4, A5
+devices
+±0.25
+±3
+Maximum capacitive
+load
+No sustained oscillation
+1
+nF
+VOLTAGE OUTPUT
+VSP
+Swing to VS power-
+supply rail
+VS = 1.8 V, RL = 10 kΩto GND, TA = –40°C to +125°C
+(VS) – 20
+(VS) – 40
+mV
+VSN
+Swing to GND
+VS = 1.8 V, RL = 10 kΩto GND, TA = –40°C to +125°C,
+VSENSE = –10 mV, VREF = 0 V
+(VGND) + 0.05
+(VGND) + 1
+mV
+VZL
+Zero current output
+voltage
+VS = 1.8 V, RL = 10 kΩto GND,
+TA = –40°C to +125°C, VSENSE = 0 mV,
+VREF = 0 V
+A1, A2, A3
+devices
+(VGND) + 1
+(VGND) + 3
+mV
+A4 devices
+(VGND) + 2
+(VGND) + 4
+mV
+A5 devices
+(VGND) + 3
+(VGND) + 9
+mV
+FREQUENCY RESPONSE
+BW
+Bandwidth
+A1 devices, CLOAD = 10 pF
+45
+kHz
+A2 devices, CLOAD = 10 pF
+37
+A3 devices, CLOAD = 10 pF
+35
+A4 devices, CLOAD = 10 pF
+33
+A5 devices, CLOAD = 10 pF
+27
+SR
+Slew rate
+VS = 5.0 V, VOUT = 0.5 V to 4.5 V
+0.3
+V/µs
+tS
+Settling time
+From current step to within 1% of final value
+30
+µs
+
+6
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Electrical Characteristics (continued)
+at TA = 25°C, VSENSE = VIN+ – VIN–, VS = 1.8 V to 5.0 V, VIN+ = 12 V, VREF = VS / 2, and VENABLE = VS (unless otherwise noted)
+PARAMETER
+CONDITIONS
+MIN
+TYP
+MAX
+UNIT
+NOISE, RTI(1)
+Voltage noise density
+75
+nV/√Hz
+ENABLE
+IEN
+Leakage input current
+0 V ≤VENABLE ≤VS
+1
+100
+nA
+VIH
+High-level input
+voltage
+0.7 × VS
+6
+V
+VIL
+Low-level input
+voltage
+0
+0.3 × VS
+V
+VHYS
+Hysteresis
+300
+mV
+IODIS
+Output leakage
+disabled
+VS = 5.0 V, VOUT = 0 V to 5.0 V, VENABLE = 0 V
+1
+5
+µA
+POWER SUPPLY
+IQ
+Quiescent current
+VS = 1.8 V, VSENSE = 0 mV
+48
+65
+µA
+VS = 1.8 V, VSENSE = 0 mV, TA = –40°C to +125°C
+90
+µA
+IQDIS
+Quiescent current
+disabled
+VENABLE = 0 V, VSENSE = 0 mV
+10
+100
+nA
+
+Population
+-0.3
+-0.27
+-0.24
+-0.21
+-0.18
+-0.15
+-0.12
+-0.09
+-0.06
+-0.03
+0
+0.03
+0.06
+0.09
+0.12
+0.15
+0.18
+0.21
+0.24
+0.27
+0.3
+Gain Error (%)
+D014
+Population
+-0.2
+-0.18
+-0.16
+-0.14
+-0.12
+-0.1
+-0.08
+-0.06
+-0.04
+-0.02
+0
+0.02
+0.04
+0.06
+0.08
+0.1
+0.12
+0.14
+0.16
+0.18
+0.2
+Gain Error (%)
+D013
+Population
+-0.1
+-0.09
+-0.08
+-0.07
+-0.06
+-0.05
+-0.04
+-0.03
+-0.02
+-0.01
+0
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+0.1
+Common-Mode Rejection Ratio (PV/V)
+D007
+Temperature (qC)
+Common-Mode Rejection Ratio (PV/V)
+-50
+-25
+0
+25
+50
+75
+100
+125
+150
+-0.1
+-0.08
+-0.06
+-0.04
+-0.02
+0
+0.02
+0.04
+0.06
+0.08
+0.1
+D012
+Temperature (qC)
+Offset Voltage (PV)
+-50
+-25
+0
+25
+50
+75
+100
+125
+150
+-15
+-10
+-5
+0
+5
+10
+15
+D006
+Input Offset Voltage (PV)
+Population
+-15
+-12
+-9
+-6
+-3
+0
+3
+6
+9
+12
+15
+D001
+7
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+6.6
+Typical Characteristics
+at TA = 25°C, VS = 1.8 V, VIN+ = 12 V, VREF = VS / 2, VENABLE = VS, and for all gain options (unless otherwise noted)
+Figure 1. Input Offset Voltage Production Distribution
+Figure 2. Offset Voltage vs Temperature
+Figure 3. Common-Mode Rejection Production Distribution
+Figure 4. Common-Mode Rejection Ratio vs Temperature
+A1 devices
+Figure 5. Gain Error Production Distribution
+A2, A3, and A4 devices
+Figure 6. Gain Error Production Distribution
+
+Frequency (Hz)
+Common-Mode Rejection Ratio (dB)
+40
+60
+80
+100
+120
+140
+160
+10
+100
+1k
+10k
+100k
+1M
+D021
+Output Current (mA)
+Y
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+Vs
+Vs-0.4
+Vs-0.8
+GND
+GND+0.4
+GND+0.8
+Output Swing (V)
+D010
+-40°C
+25°C
+125°C
+Frequency (Hz)
+Power-Supply Rejection Ratio (dB)
+0
+20
+40
+60
+80
+100
+120
+140
+10
+100
+1k
+10k
+100k
+1M
+D020
+Frequency (Hz)
+Gain (dB)
+-20
+-10
+0
+10
+20
+30
+40
+50
+60
+10
+100
+1k
+10k
+100k
+1M
+D019
+A1
+A2
+A3
+A4
+A5
+Population
+-0.4
+-0.36
+-0.32
+-0.28
+-0.24
+-0.2
+-0.16
+-0.12
+-0.08
+-0.04
+0
+0.04
+0.08
+0.12
+0.16
+0.2
+0.24
+0.28
+0.32
+0.36
+0.4
+Gain Error (%)
+D017
+Temperature (qC)
+Gain Error (%)
+-50
+-25
+0
+25
+50
+75
+100
+125
+150
+-0.2
+-0.16
+-0.12
+-0.08
+-0.04
+0
+0.04
+0.08
+0.12
+0.16
+0.2
+D018
+8
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Typical Characteristics (continued)
+at TA = 25°C, VS = 1.8 V, VIN+ = 12 V, VREF = VS / 2, VENABLE = VS, and for all gain options (unless otherwise noted)
+A5 devices
+Figure 7. Gain Error Production Distribution
+Figure 8. Gain Error vs Temperature
+VS = 5 V
+Figure 9. Gain vs Frequency
+VS = 5 V
+Figure 10. Power-Supply Rejection Ratio vs Frequency
+A3 devices
+Figure 11. Common-Mode Rejection Ratio vs Frequency
+VS = 1.8 V
+Figure 12. Output Voltage Swing vs Output Current
+
+Temperature (qC)
+Quiescent Current (PA)
+-50
+-25
+0
+25
+50
+75
+100
+125
+150
+35
+40
+45
+50
+55
+60
+65
+70
+75
+80
+D027
+VS = 1.8 V
+VS = 3.3 V
+VS = 5 V
+Temperature (qC)
+Quiescent Current (nA)
+-50
+-25
+0
+25
+50
+75
+100
+125
+150
+-30
+0
+30
+60
+90
+120
+150
+180
+210
+240
+D002
+VS = 1.8 V
+VS = 3.3 V
+VS = 5.0 V
+Common-Mode Voltage (V)
+Input Bias Current (nA)
+0
+5
+10
+15
+20
+25
+30
+35
+40
+-0.25
+-0.2
+-0.15
+-0.1
+-0.05
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+D025
+Temperature (qC)
+Input Bias Current (nA)
+-50
+-25
+0
+25
+50
+75
+100
+125
+150
+-1
+0
+1
+2
+3
+4
+5
+6
+7
+D026
+Common-Mode Voltage (V)
+Input Bias Current (nA)
+0
+5
+10
+15
+20
+25
+30
+35
+40
+-0.25
+-0.2
+-0.15
+-0.1
+-0.05
+0
+0.05
+0.1
+0.15
+0.2
+0.25
+D024
+Output Current (mA)
+Y
+0
+5
+10
+15
+20
+25
+30
+35
+Vs
+Vs-1
+Vs-2
+GND
+GND+1
+GND+2
+Output Swing (V)
+D009
+-40°C
+25°C
+125°C
+9
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Typical Characteristics (continued)
+at TA = 25°C, VS = 1.8 V, VIN+ = 12 V, VREF = VS / 2, VENABLE = VS, and for all gain options (unless otherwise noted)
+VS = 5.0 V
+Figure 13. Output Voltage Swing vs Output Current
+VS = 5.0 V
+Figure 14. Input Bias Current vs Common-Mode Voltage
+VENABLE = 0 V
+Figure 15. Input Bias Current vs Common-Mode Voltage
+(Shutdown)
+Figure 16. Input Bias Current vs Temperature
+Figure 17. Quiescent Current vs Temperature (Enabled)
+VENABLE = 0 V
+Figure 18. Quiescent Current vs Temperature (Disabled)
+
+Time (250 Ps/div)
+Common-Mode Voltage (10 V/div)
+VOUT (100mV/div)
+D033
+VCM
+VOUT
+Time (250 Ps/div)
+Voltage (2 V/div)
+0 V
+D034
+Inverting Input
+Output
+Time (1 s/div)
+Referred-to-Input 
+ Voltage Noise (0.5 PV/div)
+D031
+Time (20 Ps/div)
+Input Voltage
+  5 mV/div
+Output Voltage 
+    500 mV/div
+D032
+Common-Mode Voltage (V)
+Quiescent Current (PA)
+-5
+0
+5
+10
+15
+20
+25
+30
+35
+40
+40
+45
+50
+55
+60
+65
+70
+D029
+VS = 1.8 V
+VS = 5 V
+Frequency (Hz)
+Input-Referred Voltage Noise (nV/—Hz)
+10
+20
+30
+40
+50
+60
+70
+80
+100
+10
+100
+1k
+10k
+100k
+D030
+10
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Typical Characteristics (continued)
+at TA = 25°C, VS = 1.8 V, VIN+ = 12 V, VREF = VS / 2, VENABLE = VS, and for all gain options (unless otherwise noted)
+VS = 5.0 V
+Figure 19. Quiescent Current vs Common Mode Voltage
+A3 devices
+Figure 20. Input-Referred Voltage Noise vs Frequency
+A3 devices
+Figure 21. 0.1-Hz to 10-Hz Voltage Noise (Referred-To-Input)
+VS = 5.0 V, A3 devices
+Figure 22. Step Response (10-mVPP Input Step)
+A3 devices
+Figure 23. Common-Mode Voltage Transient Response
+A3 devices
+Figure 24. Inverting Differential Input Overload
+
+Differential Input Voltage (mV)
+Input Bias Current (nA)
+-110 -90
+-70
+-50
+-30
+-10
+10
+30
+50
+70
+90
+110
+-100
+-80
+-60
+-40
+-20
+0
+20
+40
+60
+80
+100
+D039
+IBP
+IBN
+Differential Input Voltage (mV)
+Input Bias Current (nA)
+-60
+-40
+-20
+0
+20
+40
+60
+-25
+-15
+-5
+5
+15
+25
+D047
+IBP
+IBN
+Time (100 Ps/div)
+Voltage (1 V/div)
+0 V
+D037
+Supply Voltage
+Output Voltage
+Time (250 Ps/div)
+Voltage (1 V/div)
+0 V
+D038
+Enable
+Output
+Time (10 Ps/div)
+Voltage (1V/div)
+0 V
+D036
+Supply Voltage
+Output Voltage
+Time (250 Ps/div)
+Voltage (2 V/div)
+0 V
+D035
+Non-inverting Input
+Output
+11
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Typical Characteristics (continued)
+at TA = 25°C, VS = 1.8 V, VIN+ = 12 V, VREF = VS / 2, VENABLE = VS, and for all gain options (unless otherwise noted)
+VS = 5.0 V, A3 devices
+Figure 25. Noninverting Differential Input Overload
+VS = 5.0 V, A3 devices
+Figure 26. Start-Up Response
+VS = 5.0 V, A3 devices
+Figure 27. Brownout Recovery
+VS = 5.0 V, A3 devices
+Figure 28. Enable and Disable Response
+VS = 5.0 V, VREF = 2.5 V, A1 devices
+Figure 29. IB+ and IB– vs Differential Input Voltage
+VS = 5.0 V, VREF = 2.5 V, A2, A3, A4, A5 devices
+Figure 30. IB+ and IB– vs Differential Input Voltage
+
+Frequency (Hz)
+Output Impedance (:)
+0.1
+1
+10
+100
+1000
+5000
+10
+100
+1k
+10k
+100k
+1M
+10M
+A3
+A2
+A1
+A4
+A5
+D050
+Gain Variants
+A1
+A2
+A3
+A4
+A5
+Output Voltage (V)
+Output Leakage Current (PA)
+0
+0.5
+1
+1.5
+2
+2.5
+3
+3.5
+4
+4.5
+5
+-1
+-0.75
+-0.5
+-0.25
+0
+0.25
+0.5
+0.75
+1
+1.25
+D040
+-40qC
+25qC
+125qC
+Output Voltage (V)
+Output Leakage Current (PA)
+0
+0.5
+1
+1.5
+2
+2.5
+3
+3.5
+4
+4.5
+5
+-2.5
+-2
+-1.5
+-1
+-0.5
+0
+0.5
+1
+1.5
+2
+2.5
+3
+D048
+25qC
+-40qC
+125qC
+12
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Typical Characteristics (continued)
+at TA = 25°C, VS = 1.8 V, VIN+ = 12 V, VREF = VS / 2, VENABLE = VS, and for all gain options (unless otherwise noted)
+VS = 5.0 V, VENABLE = 0 V, VREF = 2.5 V
+Figure 31. Output Leakage vs Output Voltage
+(A1, A2, and A3 Devices)
+VS = 5.0 V, VENABLE = 0 V, VREF = 2.5 V
+Figure 32. Output Leakage vs Output Voltage
+(A4 and A5 Devices)
+VS = 5.0 V, VCM = 0 V
+Figure 33. Output Impedance vs Frequency
+
+IN±
+IN+
+GND
+VS
+OUT
++
+±
+REF
+ENABLE(1)
++
+±
+±
++
+INA190
+13
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+7
+Detailed Description
+7.1
+Overview
+The INA190 is a low bias current, low offset, 40-V common-mode, current-sensing amplifier. The DDF SOT-23
+and RSW UQFN packages also feature an enable pin. The INA190 is a specially designed, current-sensing
+amplifier that accurately measures voltages developed across current-sensing resistors on common-mode
+voltages that far exceed the supply voltage. Current is measured on input voltage rails as high as 40 V at VIN+
+and VIN–, with a supply voltage, VS, as low as 1.7 V. When disabled, the output goes to a high-impedance state,
+and the supply current draw is reduced to less than 0.1 µA. The INA190 is intended for use in both low-side and
+high-side current-sensing configurations where high accuracy and low current consumption are required.
+7.2
+Functional Block Diagram
+(1)
+The ENABLE pin is available only in the DDF and RSW packages.
+
+
+
+OUT
+LOAD
+SENSE
+REF
+V
+I
+R
+GAIN
+V
+ 
+u
+u
+
+14
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+7.3
+Feature Description
+7.3.1
+Precision Current Measurement
+The INA190 allows for accurate current measurements over a wide dynamic range. The high accuracy of the
+device is attributable to the low gain error and offset specifications. The offset voltage of the INA190 is less than
+15 µV. In this case, the low offset improves the accuracy at light loads when VIN+ approaches VIN–. Another
+advantage of low offset is the ability to use a lower-value shunt resistor that reduces the power loss in the
+current-sense circuit, and improves the power efficiency of the end application.
+The maximum gain error of the INA190 is specified between 0.2% and 0.4% of the actual value, depending on
+the gain option. As the sensed voltage becomes much larger than the offset voltage, the gain error becomes the
+dominant source of error in the current-sense measurement. When the device monitors currents near the full-
+scale output range, the total measurement error approaches the value of the gain error.
+7.3.2
+Low Input Bias Current
+The INA190 is different from many current-sense amplifiers because this device offers very low input bias
+current. The low input bias current of the INA190 has three primary benefits.
+The first benefit is the reduction of the current consumed by the device in both the enabled and disabled states.
+Classical current-sense amplifier topologies typically consume tens of microamps of current at the inputs. For
+these amplifiers, the input current is the result of the resistor network that sets the gain and additional current to
+bias the input amplifier. To reduce the bias current to near zero, the INA190 uses a capacitively coupled amplifier
+on the input stage, followed by a difference amplifier on the output stage.
+The second benefit of low bias current is the ability to use input filters to reject high-frequency noise before the
+signal is amplified. In a traditional current-sense amplifier, the addition of input filters comes at the cost of
+reduced accuracy. However, as a result of the low bias currents, input filters have little effect on the
+measurement accuracy of the INA190.
+The third benefit of low bias current is the ability to use a larger current-sense resistor. This ability allows the
+device to accurately monitor currents as low as 1 µA.
+7.3.3
+Low Quiescent Current With Output Enable
+The device features low quiescent current (IQ), while still providing sufficient small-signal bandwidth to be usable
+in most applications. The quiescent current of the INA190 is only 48 µA (typ), while providing a small-signal
+bandwidth of 35 kHz in a gain of 100. The low IQ and good bandwidth allow the device to be used in many
+portable electronic systems without excessive drain on the battery. Because many applications only need to
+periodically monitor current, the INA190 features an enable pin that turns off the device until needed. When in
+the disabled state, the INA190 typically draws 10 nA of total supply current.
+7.3.4
+Bidirectional Current Monitoring
+INA190 devices can sense current flow through a sense resistor in both directions. The bidirectional current-
+sensing capability is achieved by applying a voltage at the REF pin to offset the output voltage. A positive
+differential voltage sensed at the inputs results in an output voltage that is greater than the applied reference
+voltage. Likewise, a negative differential voltage at the inputs results in output voltage that is less than the
+applied reference voltage. The output voltage of the current-sense amplifier is shown in Equation 1.
+where
+•
+ILOAD is the load current to be monitored.
+•
+RSENSE is the current-sense resistor.
+•
+GAIN is the gain option of the selected device.
+•
+VREF is the voltage applied to the REF pin.
+(1)
+
+Bus Supply 
+up to +40 V
+High-Side Sensing
+Low-Side Sensing
+LOAD
+Common-mode voltage (VCM) 
+is bus-voltage dependent.
+Common-mode voltage (VCM) 
+is always near ground and is 
+isolated from bus-voltage spikes.
+IN+
+RSENS E
+RSENS E
+IN±
+IN+
+IN±
+15
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Feature Description (continued)
+7.3.5
+High-Side and Low-Side Current Sensing
+The INA190 supports input common-mode voltages from –0.2 V to +40 V. Because of the internal topology, the
+common-mode range is not restricted by the power-supply voltage (VS). The ability to operate with common-
+mode voltages greater or less than VS allows the INA190 to be used in high-side and low-side current-sensing
+applications, as shown in Figure 34.
+Figure 34. High-Side and Low-Side Sensing Connections
+7.3.6
+High Common-Mode Rejection
+The INA190 uses a capacitively coupled amplifier on the front end. Therefore, dc common-mode voltages are
+blocked from downstream circuits, resulting in very high common-mode rejection. Typically, the common-mode
+rejection of the INA190 is approximately 150 dB. The ability to reject changes in the dc common-mode voltage
+allows the INA190 to monitor both high- and low-voltage rail currents with very little change in the offset voltage.
+7.3.7
+Rail-to-Rail Output Swing
+The INA190 allows linear current-sensing operation with the output close to the supply rail and ground. The
+maximum specified output swing to the positive rail is VS – 40 mV, and the maximum specified output swing to
+GND is only GND + 1 mV. The close-to-rail output swing is useful to maximize the usable output range,
+particularly when operating the device from a 1.8-V supply.
+
+VOUT
+VS
+1.7 V to 5.5 V
+IN±
+IN+
+VS
+OUT
++
+±
+Bus Voltage 
+up to 40 V
+RSENS E
+Load
+Capacitively 
+Coupled 
+Amplifier
+ENABLE
+INA190
+REF
+GND
+ISENS E
+CBYPASS
+0.1 µF
+16
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+7.4
+Device Functional Modes
+7.4.1
+Normal Operation
+The INA190 is in normal operation when the following conditions are met:
+•
+The power-supply voltage (VS) is between 1.7 V and 5.5 V.
+•
+The common-mode voltage (VCM) is within the specified range of –0.2 V to +40 V.
+•
+The maximum differential input signal times the gain plus VREF is less than the positive swing voltage VSP.
+•
+The ENABLE pin is driven or connected to VS.
+•
+The minimum differential input signal times the gain plus VREF is greater than the zero load swing to GND, VZL
+(see the Rail-to-Rail Output Swing section).
+During normal operation, this device produces an output voltage that is the amplified representation of the
+difference voltage from IN+ to IN– plus the voltage applied to the REF pin.
+7.4.2
+Unidirectional Mode
+This device can be configured to monitor current flowing in one direction (unidirectional) or in both directions
+(bidirectional) depending on how the REF pin is connected. The most common case is unidirectional where the
+output is set to ground when no current is flowing by connecting the REF pin to ground, as shown in Figure 35.
+When the current flows from the bus supply to the load, the input voltage from IN+ to IN– increases and causes
+the output voltage at the OUT pin to increase.
+Figure 35. Typical Unidirectional Application
+The linear range of the output stage is limited by how close the output voltage can approach ground under zero
+input conditions. The zero current output voltage of the INA190 is very small and for most unidirectional
+applications the REF pin is simply grounded. However, if the measured current multiplied by the current sense
+resistor and device gain is less than the zero current output voltage then bias the REF pin to a convenient value
+above the zero current output voltage to get the output into the linear range of the device. To limit common-mode
+rejection errors, buffer the reference voltage connected to the REF pin.
+A less-frequently used output biasing method is to connect the REF pin to the power-supply voltage, VS. This
+method results in the output voltage saturating at 40 mV less than the supply voltage when no differential input
+voltage is present. This method is similar to the output saturated low condition with no differential input voltage
+when the REF pin is connected to ground. The output voltage in this configuration only responds to currents that
+develop negative differential input voltage relative to the device IN– pin. Under these conditions, when the
+negative differential input signal increases, the output voltage moves downward from the saturated supply
+voltage. The voltage applied to the REF pin must not exceed VS.
+
++ 1.8 V
+IN-
+IN+
+VS
+OUT
++
+±
+-3.3 V
+RSENS E
+Capacitively 
+Coupled 
+Amplifier
+ENABLE
+INA190
+REF
+GND
+- 3.3 V
+       ADC
+CBYPASS
+0.1 µF
+Load
+17
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Device Functional Modes (continued)
+Another use for the REF pin in unidirectional operation is to level shift the output voltage. Figure 36 shows an
+application where the device ground is set to a negative voltage so currents biased to negative supplies, as seen
+in optical networking cards, can be measured. The GND of the INA190 can be set to negative voltages, as long
+as the inputs do not violate the common-mode range specification and the voltage difference between VS and
+GND does not exceed 5.5 V. In this example, the output of the INA190 is fed into a positive-biased ADC. By
+grounding the REF pin, the voltages at the output will be positive and not damage the ADC. To make sure the
+output voltage never goes negative, the supply sequencing must be the positive supply first, followed by the
+negative supply.
+Figure 36. Using the REF Pin to Level-Shift Output Voltage
+
+VOUT
+VS
+1.7 V to 5.5 V
+IN±
+IN+
+VS
+OUT
++
+±
+Bus Voltage 
+up to 40 V
+RSENS E
+Load
+Capacitively 
+Coupled 
+Amplifier
+ENABLE
+INA190
+REF
+GND
+ISENS E
++
+±
+Reference
+Voltage
+CBYPASS
+0.1 µF
+18
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Device Functional Modes (continued)
+7.4.3
+Bidirectional Mode
+The INA190 devices are bidirectional current-sense amplifiers capable of measuring currents through a resistive
+shunt in two directions. This bidirectional monitoring is common in applications that include charging and
+discharging operations where the current flowing through the resistor can change directions.
+Figure 37. Bidirectional Application
+The ability to measure this current flowing in both directions is achieved by applying a voltage to the REF pin, as
+shown in Figure 37. The voltage applied to REF (VREF) sets the output state that corresponds to the zero-input
+level state. The output then responds by increasing above VREF for positive differential signals (relative to the IN–
+pin) and responds by decreasing below VREF for negative differential signals. This reference voltage applied to
+the REF pin can be set anywhere between 0 V to VS. For bidirectional applications, VREF is typically set at VS/2
+for equal signal range in both current directions. In some cases, VREF is set at a voltage other than VS/2; for
+example, when the bidirectional current and corresponding output signal do not need to be symmetrical.
+7.4.4
+Input Differential Overload
+If the differential input voltage (VIN+ – VIN–) times gain exceeds the voltage swing specification, the INA190 drives
+its output as close as possible to the positive supply or ground, and does not provide accurate measurement of
+the differential input voltage. If this input overload occurs during normal circuit operation, then reduce the value of
+the shunt resistor or use a lower-gain version with the chosen sense resistor to avoid this mode of operation. If a
+differential overload occurs in a time-limited fault event, then the output of the INA190 returns to the expected
+value approximately 80 µs after the fault condition is removed.
+
+    ADC
+RSENS E
+LOAD
+Microcontroller
+Bus Voltage1
+upto to +40 V
+ENABLE
+VS
+OUT
+REF
+GND
+IN+
+IN±
+RSENS E
+LOAD
+0.1 F
+Supply Voltage
+1.7 V to 5.5 V
+Bus Voltage2
+upto to +40 V
+GPIO1
+GPIO2
+ENABLE
+VS
+OUT
+REF
+GND
+IN+
+IN±
+0.1 F
+Supply Voltage
+1.7 V to 5.5 V
+INA190
+INA190
+19
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Device Functional Modes (continued)
+7.4.5
+Shutdown
+The INA190 features an active-high ENABLE pin that shuts down the device when pulled to ground. When the
+device is shut down, the quiescent current is reduced to 10 nA (typ), and the output goes to a high-impedance
+state. In a battery-powered application, the low quiescent current extends the battery lifetime when the current
+measurement is not needed. When the ENABLE pin is driven to the supply voltage, the device turns back on.
+The typical output settling time when enabled is 130 µs.
+The output of the INA190 goes to a high-impedance state when disabled. Therefore, you can connect multiple
+outputs of the INA190 together to a single ADC or measurement device, as shown in Figure 38.
+When connected in this way, enable only one INA190 at a time, and make sure all devices have the same supply
+voltage.
+Figure 38. Multiplexing Multiple Devices With the ENABLE Pin
+
+    ADC
+ENABLE(1)
+VS
+OUT
+REF
+GND
+IN+
+IN±
+LOAD
+Microcontroller
+ 
+Supply Voltage
+1.7 V to 5.5 V
+Bus Voltage
+±0.2 V to +40 V
+0.5 nA
+(typ)
+0.5 nA
+(typ)
+ 
+0.1 …F
+RSENSE
+INA190
+20
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+8
+Application and Implementation
+NOTE
+Information in the following applications sections is not part of the TI component
+specification, and TI does not warrant its accuracy or completeness. TI’s customers are
+responsible for determining suitability of components for their purposes. Customers should
+validate and test their design implementation to confirm system functionality.
+8.1
+Application Information
+The INA190 amplifies the voltage developed across a current-sensing resistor as current flows through the
+resistor to the load or ground. The high common-mode rejection of the INA190 make it usable over a wide range
+of voltage rails while still maintaining an accurate current measurement.
+8.1.1
+Basic Connections
+Figure 39 shows the basic connections of the INA190. Place the device as close as possible to the current sense
+resistor and connect the input pins (IN+ and IN–) to the current sense resistor through kelvin connections.If
+present, the ENABLE pin must be controlled externally or connected to VS if not used.
+(1)
+The ENABLE pin is available only in the DDF and RSW packages.
+NOTE: To help eliminate ground offset errors between the device and the analog-to-digital converter (ADC), connect
+the REF pin to the ADC reference input. When driving SAR ADCs, filter or buffer the output of the INA190 before
+connecting directly to the ADC.
+Figure 39. Basic Connections for the INA190
+
+MIN
+SENSE
+SN
+REF
+I
+R
+GAIN > V
+V
+u
+u
+
+MAX
+SENSE
+SP
+REF
+I
+R
+GAIN < V
+V
+u
+u
+
+MAX
+SENSE
+2
+MAX
+PD
+R
+I
+
+21
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Application Information (continued)
+8.1.2
+RSENSE and Device Gain Selection
+The accuracy of any current-sense amplifier is maximized by choosing the current-sense resistor to be as large
+as possible. A large sense resistor maximizes the differential input signal for a given amount of current flow and
+reduces the error contribution of the offset voltage. However, there are practical limits as to how large the
+current-sense resistor can be in a given application because of the resistor size and maximum allowable power
+dissipation. Equation 2 gives the maximum value for the current-sense resistor for a given power dissipation
+budget:
+where:
+•
+PDMAX is the maximum allowable power dissipation in RSENSE.
+•
+IMAX is the maximum current that will flow through RSENSE.
+(2)
+An additional limitation on the size of the current-sense resistor and device gain is due to the power-supply
+voltage, VS, and device swing-to-rail limitations. In order to make sure that the current-sense signal is properly
+passed to the output, both positive and negative output swing limitations must be examined. Equation 3 provides
+the maximum values of RSENSE and GAIN to keep the device from exceeding the positive swing limitation.
+where:
+•
+IMAX is the maximum current that will flow through RSENSE.
+•
+GAIN is the gain of the current-sense amplifier.
+•
+VSP is the positive output swing as specified in the data sheet.
+•
+VREF is the externally applied voltage on the REF pin.
+(3)
+To avoid positive output swing limitations when selecting the value of RSENSE, there is always a trade-off between
+the value of the sense resistor and the gain of the device under consideration. If the sense resistor selected for
+the maximum power dissipation is too large, then it is possible to select a lower-gain device in order to avoid
+positive swing limitations.
+The negative swing limitation places a limit on how small the sense resistor value can be for a given application.
+Equation 4 provides the limit on the minimum value of the sense resistor.
+where:
+•
+IMIN is the minimum current that will flow through RSENSE.
+•
+GAIN is the gain of the current-sense amplifier.
+•
+VSN is the negative output swing of the device (see Rail-to-Rail Output Swing).
+•
+VREF is the externally applied voltage on the REF pin.
+(4)
+In addition to adjusting RSENSE and the device gain, the voltage applied to the REF pin can be slightly increased
+above GND to avoid negative swing limitations.
+
+Temperature (qC)
+Input Impedance (M:)
+-50
+-25
+0
+25
+50
+75
+100
+125
+150
+1
+2
+3
+4
+5
+6
+D115
+A1
+A2, A3, A4, A5
+VOUT
+VS
+1.7 V to 5.5 V
+IN±
+IN+
+VS
+OUT
+RF
+CF
+RF
++
+±
+Bus Voltage 
+up to 40 V
+RSENSE
+Load
+Capacitively Coupled 
+Amplifier
+ENABLE
+3dB
+F
+F
+1
+f
+4 R C
+ 
+S
+RDIFF
+INA190
+REF
+GND
+CBYPASS
+0.1 µF
+22
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Application Information (continued)
+8.1.3
+Signal Conditioning
+When performing accurate current measurements in noisy environments, the current-sensing signal is often
+filtered. The INA190 features low input bias currents. Therefore, adding a differential mode filter to the input
+without sacrificing the current-sense accuracy is possible. Filtering at the input is advantageous because this
+action attenuates differential noise before the signal is amplified. Figure 40 provides an example of how to use a
+filter on the input pins of the device.
+Figure 40. Filter at the Input Pins
+The differential input impedance (RDIFF) shown in Figure 40 limits the maximum value for RF. The value of RDIFF
+is a function of the device temperature, as shown in Figure 41.
+Figure 41. Differential Input Impedance vs Temperature
+
+
+
+DIFF
+SENSE
+DIFF
+F
+R
+Error(%) 
+ 1
+100
+R
+R
+2 R
+§
+·
+ 
+
+u
+¨
+¸
+¨
+¸
+
+
+u
+©
+¹
+23
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Application Information (continued)
+As the voltage drop across the sense resistor (VSENSE) increases, the amount of voltage dropped across the input
+filter resistors (RF) also increases. The increased voltage drop results in additional gain error. The error caused
+by these resistors is calculated by the resistor divider equation shown in Equation 5.
+where:
+•
+RDIFF is the differential input impedance.
+•
+RF is the added value of the series filter resistance.
+(5)
+The input stage of the INA190 uses a capacitive feedback amplifier topology in order to achieve high dc
+precision. As a result, periodic high-frequency shunt voltage (or current) transients of significant amplitude (10
+mV or greater) and duration (hundreds of nanoseconds or greater) may be amplified by the INA190, even though
+the transients are greater than the device bandwidth. Use a differential input filter in these applications to
+minimize disturbances at the INA190 output.
+The high input impedance and low bias current of the INA190 provide flexibility in the input filter design without
+impacting the accuracy of current measurement. For example, set RF = 100 Ωand CF = 22 nF to achieve a low-
+pass filter corner frequency of 36.2 kHz. These filter values significantly attenuate most unwanted high-frequency
+signals at the input without severely impacting the current sensing bandwidth or precision. If a lower corner
+frequency is desired, increase the value of CF.
+Filtering the input filters out differential noise across the sense resistor. If high-frequency, common-mode noise is
+a concern, add an RC filter from the OUT pin to ground. The RC filter helps filter out both differential and
+common mode noise, as well as, internally generated noise from the device. The value for the resistance of the
+RC filter is limited by the impedance of the load. Any current drawn by the load manifests as an external voltage
+drop from the INA190 OUT pin to the load input. To select the optimal values for the output filter, use Figure 33
+and see the Closed-Loop Analysis of Load-Induced Amplifier Stability Issues Using ZOUT application report
+
+VOUT
+VS
+1.7 V to 5.5 V
+IN±
+IN+
+VS
+OUT
+RPROTECT
++
+±
+Bus Voltage 
+up to 40 V
+RSENS E
+Load
+Capacitively 
+Coupled 
+Amplifier
+ENABLE
+INA190
+REF
+GND
+< 1 k:
+< 1 k:
+Transorb
+CBYPASS
+0.1 µF
+VOUT
+VS
+1.7 V to 5.5 V
+IN±
+IN+
+VS
+OUT
+RPROTECT
++
+±
+Bus Voltage 
+up to 40 V
+RSENS E
+Load
+Capacitively 
+Coupled 
+Amplifier
+ENABLE
+INA190
+REF
+GND
+< 1 k:
+< 1 k:
+CBYPASS
+0.1 µF
+24
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Application Information (continued)
+8.1.4
+Common-Mode Voltage Transients
+With a small amount of additional circuitry, the INA190 can be used in circuits subject to transients that exceed
+the absolute maximum voltage ratings. The most simple way to protect the inputs from negative transients is to
+add resistors in series to the IN– and IN+ pins. Use resistors that are 1 kΩ or less, and limit the current in the
+ESD structures to less than 5 mA. For example, using 1-kΩ resistors in series with the INA190 allows voltages
+as low as –5 V, while limiting the ESD current to less than 5 mA. If protection from high-voltage or more-
+negative, common-voltage transients is needed, use the circuits shown in Figure 42 and Figure 43. When
+implementing these circuits, use only Zener diodes or Zener-type transient absorbers (sometimes referred to as
+transzorbs); any other type of transient absorber has an unacceptable time delay. Start by adding a pair of
+resistors as a working impedance for the Zener diode, as shown in Figure 42. Keep these resistors as small as
+possible; most often, use around 100 Ω. Larger values can be used with an effect on gain that is discussed in the
+Signal Conditioning section. This circuit limits only short-term transients; therefore, many applications are
+satisfied with a 100-Ωresistor along with conventional Zener diodes of the lowest acceptable power rating. This
+combination uses the least amount of board space. These diodes can be found in packages as small as SOT-
+523 or SOD-523.
+Figure 42. Transient Protection Using Dual Zener Diodes
+In the event that low-power Zener diodes do not have sufficient transient absorption capability, a higher-power
+transzorb must be used. The most package-efficient solution involves using a single transzorb and back-to-back
+diodes between the device inputs, as shown in Figure 43. The most space-efficient solutions are dual, series-
+connected diodes in a single SOT-523 or SOD-523 package. In either of the examples shown in Figure 42 and
+Figure 43, the total board area required by the INA190 with all protective components is less than that of an SO-
+8 package, and only slightly greater than that of an VSSOP-8 package.
+Figure 43. Transient Protection Using a Single Transzorb and Input Clamps
+For more information, see the Current Shunt Monitor With Transient Robustness reference design.
+
+ENABLE
+VS
+OUT
+REF
+GND
+IN+
+IN±
+LOAD
+0.1 F
+5 V
+12 V
+RSENSE ”  1 kO
+INA190
+25
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+8.2
+Typical Applications
+The low input bias current of the INA190 allows accurate monitoring of small-value currents. To accurately
+monitor currents in the microamp range, increase the value of the sense resistor to increase the sense voltage
+so that the error introduced by the offset voltage is small. The circuit configuration for monitoring low-value
+currents is shown in Figure 44. As a result of the differential input impedance of the INA190, limit the value of
+RSENSE to 1 kΩ or less for best accuracy.
+Figure 44. Microamp Current Measurement
+8.2.1
+Design Requirements
+The design requirements for the circuit shown in Figure 44 are listed in Table 1.
+Table 1. Design Parameters
+DESIGN PARAMETER
+EXAMPLE VALUE
+Power-supply voltage (VS)
+5 V
+Bus supply rail (VCM)
+12 V
+Minimum sense current (IMIN)
+1 µA
+Maximum sense current (IMAX)
+150 µA
+Device gain (GAIN)
+25 V/V
+Reference voltage (VREF)
+0 V
+Amplifier current in sleep or disabled state
+< 1 µA
+
+Time (250 Ps/div)
+Voltage (1 V/div)
+0 V
+D030
+Enable
+Output
+OUTMIN
+MIN
+SENSE
+V
+I
+R
+GAIN
+ 
+u
+u
+SP
+SENSE
+MAX
+V
+R
+ < I
+GAIN
+u
+26
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+8.2.2
+Detailed Design Procedure
+The maximum value of the current-sense resistor is calculated based choice of gain, value of the maximum
+current the be sensed (IMAX), and the power supply voltage(VS). When operating at the maximum current, the
+output voltage must not exceed the positive output swing specification, VSP. Using Equation 6, for the given
+design parameters the maximum value for RSENSE is calculated to be 1.321 kΩ.
+(6)
+However, because this value exceeds the maximum recommended value for RSENSE, a resistance value of 1 kΩ
+must be used. When operating at the minimum current value, IMIN the output voltage must be greater than the
+swing to GND (VSN), specification. For this example, the output voltage at the minimum current is calculated
+using Equation 7 to be 25 mV, which is greater than the value for VSN.
+(7)
+8.2.3
+Application Curve
+Figure 45 shows the output of the device when disabled and enabled while measuring a 40-µA load current.
+When disabled, the current draw from the device supply and inputs is less than 106 nA.
+Figure 45. Output Disable and Enable Response
+9
+Power Supply Recommendations
+The input circuitry of the INA190 accurately measures beyond the power-supply voltage, VS. For example, VS
+can be 5 V, whereas the bus supply voltage at IN+ and IN– can be as high as 40 V. However, the output voltage
+range of the OUT pin is limited by the voltage on the VS pin. The INA190 also withstands the full differential input
+signal range up to 40 V at the IN+ and IN– input pins, regardless of whether the device has power applied at the
+VS pin. There is no sequencing requirement for VS and VIN+ or VIN–.
+
+REF
+GND
+VS
+OUT
+IN-
+IN+
+1
+2
+3
+4
+5
+6
+Supply Voltage
+(1.7 V to 5.5 V)
+CBYPASS
+VIA to Ground Plane
+INA190
+RSHUNT
+RF
+CF
+Note: RF and CF are optional in low 
+noise/ripple environments
+RF
+Current Sense 
+Output
+VIA to Ground Plane
+Connect REF to GND for 
+Unidirectional Measurement 
+or to External Reference for 
+Bidirectional Measurement
+27
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+10
+Layout
+10.1
+Layout Guidelines
+•
+Connect the input pins to the sensing resistor using a Kelvin or 4-wire connection. This connection technique
+makes sure that only the current-sensing resistor impedance is detected between the input pins. Poor routing
+of the current-sensing resistor commonly results in additional resistance present between the input pins.
+Given the very low ohmic value of the current resistor, any additional high-current carrying impedance can
+cause significant measurement errors.
+•
+Place the power-supply bypass capacitor as close as possible to the device power supply and ground pins.
+The recommended value of this bypass capacitor is 0.1 µF. Additional decoupling capacitance can be added
+to compensate for noisy or high-impedance power supplies.
+•
+When routing the connections from the current-sense resistor to the device, keep the trace lengths as short
+as possible. The input filter capacitor CF should be placed as close as possible to the input pins of the device.
+10.2
+Layout Examples
+Figure 46. Recommended Layout for SC70 (DCK) Package
+
+VS
+OUT
+IN-
+IN+
+1
+2
+7
+8
+Supply Voltage
+(1.7 V to 5.5 V)
+CBYPASS
+TI Device
+RSHUNT
+RF
+CF
+Note: RF and CF are optional in low 
+noise/ripple environments
+RF
+Current Sense 
+Output
+VIA to Ground Plane
+Connect REF to GND for 
+Unidirectional Measurement 
+or to External Reference for 
+Bidirectional Measurement
+6
+3
+5
+GND
+4
+N.C.
+IN+
+REF
+ENABLE
+Connect to VS 
+if not used
+28
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Layout Examples (continued)
+Figure 47. Recommended Layout for SOT23-8 (DDF) Package
+
+Current 
+Sense Output
+RSHUNT
+VIA to Ground 
+Plane
+CBYPASS
+GND
+IN-
+IN+
+OUT
+VS
+8
+2
+1
+6
+7
+9
+10
+5
+4
+3
+REF
+ENABLE
+NC
+NC
+NC
+RF
+RF
+CF
+Connect to Supply 
+(1.7 V to 5.5 V)
+Connect to Control or VS 
+(Do Not Float)
+Connect REF to GND for 
+Unidirectional Measurement 
+or to External Reference for 
+Bidirectional Measurement
+Note: RF and CF are optional in low 
+noise/ripple environments
+29
+INA190
+www.ti.com
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+Layout Examples (continued)
+Figure 48. Recommended Layout for UQFN (RSW) Package
+
+30
+INA190
+SBOS863D –MARCH 2018–REVISED NOVEMBER 2019
+www.ti.com
+Product Folder Links: INA190
+Submit Documentation Feedback
+Copyright © 2018–2019, Texas Instruments Incorporated
+11
+Device and Documentation Support
+11.1
+Documentation Support
+11.1.1
+Related Documentation
+For related documentation see the following: Texas Instruments, INA190EVM user's guide
+11.2
+Receiving Notification of Documentation Updates
+To receive notification of documentation updates, navigate to the device product folder on ti.com. In the upper
+right corner, click on Alert me to register and receive a weekly digest of any product information that has
+changed. For change details, review the revision history included in any revised document.
+11.3
+Support Resources
+TI E2E™support forums are an engineer's go-to source for fast, verified answers and design help — straight
+from the experts. Search existing answers or ask your own question to get the quick design help you need.
+Linked content is provided "AS IS" by the respective contributors. They do not constitute TI specifications and do
+not necessarily reflect TI's views; see TI's Terms of Use.
+11.4
+Trademarks
+E2E is a trademark of Texas Instruments.
+All other trademarks are the property of their respective owners.
+11.5
+Electrostatic Discharge Caution
+This integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled with
+appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.
+ESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may be more
+susceptible to damage because very small parametric changes could cause the device not to meet its published specifications.
+11.6
+Glossary
+SLYZ022 — TI Glossary.
+This glossary lists and explains terms, acronyms, and definitions.
+12
+Mechanical, Packaging, and Orderable Information
+The following pages include mechanical, packaging, and orderable information. This information is the most
+current data available for the designated devices. This data is subject to change without notice and revision of
+this document. For browser-based versions of this data sheet, refer to the left-hand navigation.
+
+PACKAGE OPTION ADDENDUM
+www.ti.com
+5-Mar-2026
+PACKAGING INFORMATION
+Orderable part number
+Status
+(1)
+Material type
+(2)
+Package | Pins
+Package qty | Carrier
+RoHS
+(3)
+Lead finish/
+Ball material
+(4)
+MSL rating/
+Peak reflow
+(5)
+Op temp (°C)
+Part marking
+(6)
+INA190A1IDCKR
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU | SN
+Level-2-260C-1 YEAR
+-40 to 125
+1DP
+INA190A1IDCKR.A
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DP
+INA190A1IDCKT
+Active
+Production
+SC70 (DCK) | 6
+250 | SMALL T&R
+Yes
+NIPDAU | SN
+Level-2-260C-1 YEAR
+-40 to 125
+1DP
+INA190A1IDCKT.A
+Active
+Production
+SC70 (DCK) | 6
+250 | SMALL T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DP
+INA190A1IDDFR
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZGW
+INA190A1IDDFR.A
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZGW
+INA190A1IDDFRG4
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZGW
+INA190A1IDDFRG4.A
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZGW
+INA190A1IDDFT
+Obsolete
+Production
+SOT-23-THIN (DDF) | 8
+-
+-
+Call TI
+Call TI
+-40 to 125
+1ZGW
+INA190A1IRSWR
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AN
+INA190A1IRSWR.A
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AN
+INA190A1IRSWRG4
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AN
+INA190A1IRSWRG4.A
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AN
+INA190A1IRSWT
+Obsolete
+Production
+UQFN (RSW) | 10
+-
+-
+Call TI
+Call TI
+-40 to 125
+1AN
+INA190A2IDCKR
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU | SN
+Level-2-260C-1 YEAR
+-40 to 125
+1DQ
+INA190A2IDCKR.A
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DQ
+INA190A2IDCKRG4
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DQ
+INA190A2IDCKRG4.A
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DQ
+INA190A2IDCKT
+Active
+Production
+SC70 (DCK) | 6
+250 | SMALL T&R
+Yes
+NIPDAU | SN
+Level-2-260C-1 YEAR
+-40 to 125
+1DQ
+INA190A2IDCKT.A
+Active
+Production
+SC70 (DCK) | 6
+250 | SMALL T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DQ
+INA190A2IDDFR
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZHW
+INA190A2IDDFR.A
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZHW
+INA190A2IDDFT
+Obsolete
+Production
+SOT-23-THIN (DDF) | 8
+-
+-
+Call TI
+Call TI
+-40 to 125
+1ZHW
+INA190A2IRSWR
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AM
+INA190A2IRSWR.A
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AM
+INA190A2IRSWT
+Obsolete
+Production
+UQFN (RSW) | 10
+-
+-
+Call TI
+Call TI
+-40 to 125
+1AM
+INA190A3IDCKR
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU | SN
+Level-2-260C-1 YEAR
+-40 to 125
+1DR
+INA190A3IDCKR.A
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DR
+INA190A3IDCKT
+Obsolete
+Production
+SC70 (DCK) | 6
+-
+-
+Call TI
+Call TI
+-40 to 125
+1DR
+Addendum-Page 1
+
+PACKAGE OPTION ADDENDUM
+www.ti.com
+5-Mar-2026
+Orderable part number
+Status
+(1)
+Material type
+(2)
+Package | Pins
+Package qty | Carrier
+RoHS
+(3)
+Lead finish/
+Ball material
+(4)
+MSL rating/
+Peak reflow
+(5)
+Op temp (°C)
+Part marking
+(6)
+INA190A3IDDFR
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZIW
+INA190A3IDDFR.A
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZIW
+INA190A3IDDFT
+Obsolete
+Production
+SOT-23-THIN (DDF) | 8
+-
+-
+Call TI
+Call TI
+-40 to 125
+1ZIW
+INA190A3IRSWR
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AO
+INA190A3IRSWR.A
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AO
+INA190A3IRSWRG4.A
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AO
+INA190A3IRSWT
+Obsolete
+Production
+UQFN (RSW) | 10
+-
+-
+Call TI
+Call TI
+-40 to 125
+1AO
+INA190A4IDCKR
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU | SN
+Level-2-260C-1 YEAR
+-40 to 125
+1DS
+INA190A4IDCKR.A
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DS
+INA190A4IDCKRG4
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DS
+INA190A4IDCKRG4.A
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DS
+INA190A4IDCKT
+Obsolete
+Production
+SC70 (DCK) | 6
+-
+-
+Call TI
+Call TI
+-40 to 125
+1DS
+INA190A4IDDFR
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZJW
+INA190A4IDDFR.A
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZJW
+INA190A4IDDFT
+Obsolete
+Production
+SOT-23-THIN (DDF) | 8
+-
+-
+Call TI
+Call TI
+-40 to 125
+1ZJW
+INA190A4IRSWR
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AP
+INA190A4IRSWR.A
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AP
+INA190A4IRSWT
+Obsolete
+Production
+UQFN (RSW) | 10
+-
+-
+Call TI
+Call TI
+-40 to 125
+1AP
+INA190A5IDCKR
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU | SN
+Level-2-260C-1 YEAR
+-40 to 125
+1DT
+INA190A5IDCKR.A
+Active
+Production
+SC70 (DCK) | 6
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-2-260C-1 YEAR
+-40 to 125
+1DT
+INA190A5IDCKT
+Obsolete
+Production
+SC70 (DCK) | 6
+-
+-
+Call TI
+Call TI
+-40 to 125
+1DT
+INA190A5IDDFR
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZKW
+INA190A5IDDFR.A
+Active
+Production
+SOT-23-THIN (DDF) | 8
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1ZKW
+INA190A5IDDFT
+Obsolete
+Production
+SOT-23-THIN (DDF) | 8
+-
+-
+Call TI
+Call TI
+-40 to 125
+1ZKW
+INA190A5IRSWR
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AQ
+INA190A5IRSWR.A
+Active
+Production
+UQFN (RSW) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+1AQ
+INA190A5IRSWT
+Obsolete
+Production
+UQFN (RSW) | 10
+-
+-
+Call TI
+Call TI
+-40 to 125
+1AQ
+ 
+(1) Status:  For more details on status, see our product life cycle.
+ 
+Addendum-Page 2
+
+PACKAGE OPTION ADDENDUM
+www.ti.com
+5-Mar-2026
+(2) Material type:  When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+ 
+(3) RoHS values:  Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+ 
+(4) Lead finish/Ball material:  Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+column width.
+ 
+(5) MSL rating/Peak reflow:  The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+ 
+(6) Part marking:  There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+ 
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+ 
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+ 
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+ 
+ OTHER QUALIFIED VERSIONS OF INA190 :
+• Automotive : INA190-Q1
+• Enhanced Product : INA190-EP
+ NOTE: Qualified Version Definitions:
+• Automotive - Q100 devices qualified for high-reliability automotive applications targeting zero defects
+• Enhanced Product - Supports Defense, Aerospace and Medical Applications
+Addendum-Page 3
+
+PACKAGE MATERIALS INFORMATION
+ 
+ 
+www.ti.com
+21-Oct-2026
+TAPE AND REEL INFORMATION
+Reel Width (W1)
+REEL DIMENSIONS
+A0
+B0
+K0
+W
+Dimension designed to accommodate the component length
+Dimension designed to accommodate the component thickness
+Overall width of the carrier tape
+Pitch between successive cavity centers
+Dimension designed to accommodate the component width
+TAPE DIMENSIONS
+K0
+ P1
+B0 W
+A0
+Cavity
+QUADRANT ASSIGNMENTS FOR PIN 1 ORIENTATION IN TAPE
+Pocket Quadrants
+Sprocket Holes
+Q1
+Q1
+Q2
+Q2
+Q3
+Q3
+Q4
+Q4
+User Direction of Feed
+P1
+Reel
+Diameter
+ 
+*All dimensions are nominal
+Device
+Package
+Type
+Package
+Drawing
+Pins
+SPQ
+Reel
+Diameter
+(mm)
+Reel
+Width
+W1 (mm)
+A0
+(mm)
+B0
+(mm)
+K0
+(mm)
+P1
+(mm)
+W
+(mm)
+Pin1
+Quadrant
+INA190A1IDCKR
+SC70
+DCK
+6
+3000
+180.0
+8.4
+2.3
+2.55
+1.2
+4.0
+8.0
+Q3
+INA190A1IDCKT
+SC70
+DCK
+6
+250
+180.0
+8.4
+2.3
+2.55
+1.2
+4.0
+8.0
+Q3
+INA190A1IDDFR
+SOT-23-
+THIN
+DDF
+8
+3000
+180.0
+8.4
+3.2
+3.2
+1.4
+4.0
+8.0
+Q3
+INA190A1IDDFRG4
+SOT-23-
+THIN
+DDF
+8
+3000
+180.0
+8.4
+3.2
+3.2
+1.4
+4.0
+8.0
+Q3
+INA190A1IRSWR
+UQFN
+RSW
+10
+3000
+180.0
+8.4
+1.6
+2.0
+0.7
+4.0
+8.0
+Q1
+INA190A1IRSWRG4
+UQFN
+RSW
+10
+3000
+180.0
+8.4
+1.7
+2.1
+0.7
+4.0
+8.0
+Q1
+INA190A2IDCKR
+SC70
+DCK
+6
+3000
+180.0
+8.4
+2.3
+2.55
+1.2
+4.0
+8.0
+Q3
+INA190A2IDCKRG4
+SC70
+DCK
+6
+3000
+178.0
+9.0
+2.4
+2.5
+1.2
+4.0
+8.0
+Q3
+INA190A2IDCKT
+SC70
+DCK
+6
+250
+180.0
+8.4
+2.3
+2.55
+1.2
+4.0
+8.0
+Q3
+INA190A2IDDFR
+SOT-23-
+THIN
+DDF
+8
+3000
+180.0
+8.4
+3.2
+3.2
+1.4
+4.0
+8.0
+Q3
+INA190A2IRSWR
+UQFN
+RSW
+10
+3000
+180.0
+9.5
+1.6
+2.0
+0.8
+4.0
+8.0
+Q1
+INA190A3IDCKR
+SC70
+DCK
+6
+3000
+180.0
+8.4
+2.3
+2.55
+1.2
+4.0
+8.0
+Q3
+INA190A3IDDFR
+SOT-23-
+THIN
+DDF
+8
+3000
+180.0
+8.4
+3.2
+3.2
+1.4
+4.0
+8.0
+Q3
+Pack Materials-Page 1
+
+PACKAGE MATERIALS INFORMATION
+ 
+ 
+www.ti.com
+21-Oct-2026
+Device
+Package
+Type
+Package
+Drawing
+Pins
+SPQ
+Reel
+Diameter
+(mm)
+Reel
+Width
+W1 (mm)
+A0
+(mm)
+B0
+(mm)
+K0
+(mm)
+P1
+(mm)
+W
+(mm)
+Pin1
+Quadrant
+INA190A3IRSWR
+UQFN
+RSW
+10
+3000
+180.0
+9.5
+1.6
+2.0
+0.8
+4.0
+8.0
+Q1
+INA190A4IDCKR
+SC70
+DCK
+6
+3000
+180.0
+8.4
+2.3
+2.55
+1.2
+4.0
+8.0
+Q3
+INA190A4IDCKRG4
+SC70
+DCK
+6
+3000
+178.0
+9.0
+2.4
+2.5
+1.2
+4.0
+8.0
+Q3
+INA190A4IDDFR
+SOT-23-
+THIN
+DDF
+8
+3000
+180.0
+8.4
+3.2
+3.2
+1.4
+4.0
+8.0
+Q3
+INA190A4IRSWR
+UQFN
+RSW
+10
+3000
+180.0
+9.5
+1.6
+2.0
+0.8
+4.0
+8.0
+Q1
+INA190A4IRSWR
+UQFN
+RSW
+10
+3000
+180.0
+8.4
+1.6
+2.0
+0.7
+4.0
+8.0
+Q1
+INA190A5IDCKR
+SC70
+DCK
+6
+3000
+180.0
+8.4
+2.3
+2.55
+1.2
+4.0
+8.0
+Q3
+INA190A5IDDFR
+SOT-23-
+THIN
+DDF
+8
+3000
+180.0
+8.4
+3.2
+3.2
+1.4
+4.0
+8.0
+Q3
+INA190A5IRSWR
+UQFN
+RSW
+10
+3000
+180.0
+9.5
+1.6
+2.0
+0.8
+4.0
+8.0
+Q1
+INA190A5IRSWR
+UQFN
+RSW
+10
+3000
+180.0
+8.4
+1.6
+2.0
+0.7
+4.0
+8.0
+Q1
+Pack Materials-Page 2
+
+PACKAGE MATERIALS INFORMATION
+ 
+ 
+www.ti.com
+21-Oct-2026
+TAPE AND REEL BOX DIMENSIONS
+Width (mm)
+W
+L
+H
+ 
+*All dimensions are nominal
+Device
+Package Type
+Package Drawing
+Pins
+SPQ
+Length (mm)
+Width (mm)
+Height (mm)
+INA190A1IDCKR
+SC70
+DCK
+6
+3000
+210.0
+185.0
+35.0
+INA190A1IDCKT
+SC70
+DCK
+6
+250
+210.0
+185.0
+35.0
+INA190A1IDDFR
+SOT-23-THIN
+DDF
+8
+3000
+210.0
+185.0
+35.0
+INA190A1IDDFRG4
+SOT-23-THIN
+DDF
+8
+3000
+210.0
+185.0
+35.0
+INA190A1IRSWR
+UQFN
+RSW
+10
+3000
+210.0
+185.0
+35.0
+INA190A1IRSWRG4
+UQFN
+RSW
+10
+3000
+210.0
+185.0
+35.0
+INA190A2IDCKR
+SC70
+DCK
+6
+3000
+210.0
+185.0
+35.0
+INA190A2IDCKRG4
+SC70
+DCK
+6
+3000
+180.0
+180.0
+18.0
+INA190A2IDCKT
+SC70
+DCK
+6
+250
+210.0
+185.0
+35.0
+INA190A2IDDFR
+SOT-23-THIN
+DDF
+8
+3000
+210.0
+185.0
+35.0
+INA190A2IRSWR
+UQFN
+RSW
+10
+3000
+189.0
+185.0
+36.0
+INA190A3IDCKR
+SC70
+DCK
+6
+3000
+210.0
+185.0
+35.0
+INA190A3IDDFR
+SOT-23-THIN
+DDF
+8
+3000
+210.0
+185.0
+35.0
+INA190A3IRSWR
+UQFN
+RSW
+10
+3000
+189.0
+185.0
+36.0
+INA190A4IDCKR
+SC70
+DCK
+6
+3000
+210.0
+185.0
+35.0
+INA190A4IDCKRG4
+SC70
+DCK
+6
+3000
+180.0
+180.0
+18.0
+INA190A4IDDFR
+SOT-23-THIN
+DDF
+8
+3000
+210.0
+185.0
+35.0
+INA190A4IRSWR
+UQFN
+RSW
+10
+3000
+189.0
+185.0
+36.0
+Pack Materials-Page 3
+
+PACKAGE MATERIALS INFORMATION
+ 
+ 
+www.ti.com
+21-Oct-2026
+Device
+Package Type
+Package Drawing
+Pins
+SPQ
+Length (mm)
+Width (mm)
+Height (mm)
+INA190A4IRSWR
+UQFN
+RSW
+10
+3000
+210.0
+185.0
+35.0
+INA190A5IDCKR
+SC70
+DCK
+6
+3000
+210.0
+185.0
+35.0
+INA190A5IDDFR
+SOT-23-THIN
+DDF
+8
+3000
+210.0
+185.0
+35.0
+INA190A5IRSWR
+UQFN
+RSW
+10
+3000
+189.0
+185.0
+36.0
+INA190A5IRSWR
+UQFN
+RSW
+10
+3000
+210.0
+185.0
+35.0
+Pack Materials-Page 4
+
+www.ti.com
+PACKAGE OUTLINE
+C
+0.22
+0.08 TYP
+0.15
+2.4
+1.8
+4X 0.65
+1.1
+0.8
+0.1
+0.0 TYP
+6X 0.30
+0.15
+NOTE 5
+0.46
+0.26 TYP
+8
+0 TYP
+1.3
+4X 0 -12
+4X 4 -15
+A
+2.15
+1.85
+B
+1.4
+1.1
+SOT - 1.1 max height
+DCK0006A
+SMALL OUTLINE TRANSISTOR
+4214835/D   11/2024
+NOTES: 
+ 
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+    per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. Body dimensions do not include mold flash or protrusion. Mold flash and protrusion shall not exceed 0.15 per side.
+4. Falls within JEDEC MO-203 variation AB.
+1
+3
+4
+6
+2
+INDEX AREA
+PIN 1
+NOTE 5
+0.1
+C A B
+GAGE PLANE
+SEATING PLANE
+0.1 C
+SCALE  5.600
+
+www.ti.com
+EXAMPLE BOARD LAYOUT
+0.07 MAX
+ARROUND
+0.07 MIN
+ARROUND
+6X (0.9)
+6X (0.4)
+(2.2)
+4X (0.65)
+(R0.05) TYP
+4214835/D   11/2024
+SOT - 1.1 max height
+DCK0006A
+SMALL OUTLINE TRANSISTOR
+NOTES: (continued)
+ 
+5. Publication IPC-7351 may have alternate designs. 
+6. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+ 
+SYMM
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE:18X
+PKG
+1
+3
+4
+6
+2
+SOLDER MASK
+OPENING
+METAL UNDER
+SOLDER MASK
+SOLDER MASK
+DEFINED
+EXPOSED METAL
+METAL
+SOLDER MASK
+OPENING
+NON SOLDER MASK
+DEFINED
+(PREFERRED)
+SOLDER MASK DETAILS
+EXPOSED METAL
+
+www.ti.com
+EXAMPLE STENCIL DESIGN
+(2.2)
+4X(0.65)
+6X (0.9)
+6X (0.4)
+(R0.05) TYP
+SOT - 1.1 max height
+DCK0006A
+SMALL OUTLINE TRANSISTOR
+4214835/D   11/2024
+NOTES: (continued)
+ 
+7. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+     design recommendations. 
+8. Board assembly site may have different recommendations for stencil design.
+ 
+SOLDER PASTE EXAMPLE
+BASED ON 0.125 THICK STENCIL
+SCALE:18X
+SYMM
+PKG
+1
+3
+4
+6
+2
+
+www.ti.com
+PACKAGE OUTLINE
+C
+2.95
+2.65 TYP
+1.1
+MAX
+6X 0.65
+8X 0.38
+0.22
+2X
+1.95
+0.20
+0.08 TYP
+0 - 8
+0.1
+0.0
+0.25
+GAGE PLANE
+0.6
+0.3
+4X 0 -15
+4X 4 -15
+A
+2.95
+2.85
+NOTE 3
+B
+1.65
+1.55
+4222047/E   07/2024
+SOT-23-THIN - 1.1 mm max height
+DDF0008A
+PLASTIC SMALL OUTLINE
+NOTES: 
+ 
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+    per ASME Y14.5M. 
+2. This drawing is subject to change without notice. 
+3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not
+    exceed 0.15 mm per side.
+ 
+1
+8
+0.1
+C A B
+5
+4
+PIN 1 ID
+AREA
+SEATING PLANE
+0.1 C
+ SEE DETAIL A
+DETAIL A
+TYPICAL
+SCALE  4.000
+
+www.ti.com
+EXAMPLE BOARD LAYOUT
+(2.6)
+0.05 MAX
+ALL AROUND
+0.05 MIN
+ALL AROUND
+8X (1.05)
+8X (0.45)
+6X (0.65)
+(R0.05)
+TYP
+4222047/E   07/2024
+SOT-23-THIN - 1.1 mm max height
+DDF0008A
+PLASTIC SMALL OUTLINE
+SYMM
+SYMM
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE:15X
+1
+4
+5
+8
+NOTES: (continued)
+ 
+4. Publication IPC-7351 may have alternate designs. 
+5. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+ 
+METAL
+SOLDER MASK
+OPENING
+NON SOLDER MASK
+DEFINED
+SOLDER MASK DETAILS
+EXPOSED
+METAL
+SOLDER MASK
+OPENING
+METAL UNDER
+SOLDER MASK
+SOLDER MASK
+DEFINED
+EXPOSED
+METAL
+
+www.ti.com
+EXAMPLE STENCIL DESIGN
+(2.6)
+6X (0.65)
+8X (0.45)
+8X (1.05)
+(R0.05) TYP
+4222047/E   07/2024
+SOT-23-THIN - 1.1 mm max height
+DDF0008A
+PLASTIC SMALL OUTLINE
+NOTES: (continued)
+ 
+6. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+    design recommendations.   
+7. Board assembly site may have different recommendations for stencil design.
+ 
+SYMM
+SYMM
+1
+4
+5
+8
+SOLDER PASTE EXAMPLE
+BASED ON 0.125 mm THICK STENCIL
+SCALE:15X
+
+www.ti.com
+PACKAGE OUTLINE
+C
+1.45
+1.35
+1.85
+1.75
+0.55
+0.45
+NOTE 3
+0.05
+0.00
+6X 0.4
+2X 0.8
+9X 0.45
+0.35
+10X 0.25
+0.15
+0.55
+0.45
+(0.13) TYP
+UQFN - 0.55 mm max height
+RSW0010A
+PLASTIC QUAD FLATPACK - NO LEAD
+4224897/A   03/2019
+0.05 C
+0.07
+C A B
+0.05
+NOTES:
+ 
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+    per ASME Y14.5M. 
+2. This drawing is subject to change without notice. 
+3. This package complies to JEDEC MO-288 variation UDEE, except minimum package height.
+PIN 1 INDEX AREA
+SEATING PLANE
+PIN 1 ID
+SYMM
+SYMM
+1
+2
+3
+5
+6
+7
+8
+10
+SCALE  7.000
+A
+B
+
+www.ti.com
+EXAMPLE BOARD LAYOUT
+(R0.05) TYP
+0.05 MAX
+ALL AROUND
+0.05 MIN
+ALL AROUND
+9X (0.6)
+(0.7)
+10X (0.2)
+(1.2)
+(1.6)
+6X (0.4)
+UQFN - 0.55 mm max height
+RSW0010A
+PLASTIC QUAD FLATPACK - NO LEAD
+4224897/A   03/2019
+NOTES: (continued)
+ 
+4. This package is designed to be soldered to a thermal pad on the board. For more information, see Texas Instruments literature
+    number SLUA271 (www.ti.com/lit/slua271).
+5. Vias are optional depending on application, refer to device data sheet. If any vias are implemented, refer to their locations shown
+    on this view. It is recommended that vias under paste be filled, plugged or tented.
+SYMM
+SYMM
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE: 30X
+SEE SOLDER MASK
+DETAIL
+1
+2
+3
+5
+6
+7
+8
+10
+METAL EDGE
+SOLDER MASK
+OPENING
+EXPOSED METAL
+METAL UNDER
+SOLDER MASK
+SOLDER MASK
+OPENING
+EXPOSED
+METAL
+NON SOLDER MASK
+DEFINED
+(PREFERRED)
+SOLDER MASK DEFINED
+SOLDER MASK DETAILS
+
+www.ti.com
+EXAMPLE STENCIL DESIGN
+9X (0.6)
+10X (0.2)
+6X (0.4)
+(1.2)
+(1.6)
+(R0.05) TYP
+(0.7)
+UQFN - 0.55 mm max height
+RSW0010A
+PLASTIC QUAD FLATPACK - NO LEAD
+4224897/A   03/2019
+NOTES: (continued)
+ 
+6. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+   design recommendations. 
+ 
+SYMM
+SOLDER PASTE EXAMPLE
+BASED ON 0.125 MM THICK STENCIL
+SCALE: 30X
+SYMM
+1
+2
+3
+5
+6
+7
+8
+10
+
+IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE 
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS” 
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY 
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD 
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate 
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable 
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an 
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license 
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully 
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on 
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable 
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products 
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+Copyright © 2026, Texas Instruments Incorporated
+Last updated 10/2025
