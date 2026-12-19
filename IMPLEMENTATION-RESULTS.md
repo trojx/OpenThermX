@@ -40,3 +40,5 @@ KiCad 打包运行时会打印“找不到 /usr/share/kicad/schemas/api.v1.schem
 采购元数据修复只写 V5，保留修改前备份，未重建 KiCad 布局/布线。原生包的文档 UUID、焊盘、网络和铜记录均与备份一致，仅封装/器件标题、采购属性及四个容量显示文字改变。默认 BOM 与包含 Device/Name 的分组导出均逐位号验证通过，六项反例回归及代码检查通过，见 [质量记录](checks/assembly-quality.json)。本地导出仅作为验证证据，嘉立创在线检查尚未执行。
 
 本轮只写 V5，未创建 Trellis 任务，未生成制造/贴片/钻孔交付，未上传、下单。最终文件散列见 [artifact-sha256.json](checks/artifact-sha256.json)；完整重建和采购元数据局部重建分别见 [工具说明](tools/README.md)。
+
+2026-12-19 增补顶层极性丝印：U8/U1/U2、D1–D4、ZD1–ZD3、LED1–LED3 均有可见位号；U8/U1/U2 的 1 脚用圆点标记，二极管/稳压管/LED 的阴极短线保留。此项只在现有 PCB 上加图形，焊盘、网络、走线、过孔和铺铜与改动前一致。KiCad 与嘉立创离线读回均为 0 DRC/未连接/飞线，13 个位号、3 个 1 脚圆点和 10 个 K 侧标记通过专项检查，见 [silkscreen.json](checks/silkscreen.json)；原生工程及预览已更新，BOM 仍为 23 行/36 颗，在线工厂复检尚未执行。

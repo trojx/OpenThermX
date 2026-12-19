@@ -16,10 +16,10 @@
     "LINE": 249,
     "VIA": 57,
     "REGION": 8,
-    "FILL": 10,
-    "STRING": 47
+    "FILL": 13,
+    "STRING": 58
   },
-  "client_persisted_PCB_sha256": "f784c3e7778949333b238bbee1bfdfb4864ccc3aad31e7cd454dc196a4fd5167",
+  "client_persisted_PCB_sha256": "d5c23a4cc14d16d71e915b6863970da2881534a0461f502866c400d26f599bd4",
   "polyline_API_outline_matches_persisted_PCB": false,
   "polyline_API_outline_mm": [
     2.00000108,

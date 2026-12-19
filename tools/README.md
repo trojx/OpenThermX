@@ -12,6 +12,8 @@ bash tools/build.sh
 
 顺序是 prepare → layout → schematic → board/router → KiCad 网表/ERC/DRC → 实际铜面几何 → 原生打包 → 离线客户端读回 → 跨文件一致性及保护检查。`board.py` 读取生成后的原理图网表，给未用模组脚保留独立 NC 网络，不通过空网消除检查。ERC/DRC 使用 `--exit-code-violations`，一致性检查不接受过期的原生包散列。读取现有结果可单独运行：
 
+`add_silkscreen.py` 在完成布线的板上增量添加 U8/U1/U2、D1–D4、ZD1–ZD3、LED1–LED3 位号，保留二极管阴极短线，并在 U8/U1/U2 的 1 脚旁加圆点；它不会改动焊盘、走线或铺铜。`verify_silkscreen.py` 检查这些位号、圆点与极性线；`--native` 还会核对 EPRO2 和客户端读回中的位号及 1 脚圆点。构建流程会在 KiCad 生成后、原生客户端读回后各检查一次。
+
 ```bash
 source /tmp/ot-kicad/env.sh
 python3 -B tools/verify_consistency.py

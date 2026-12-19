@@ -1,6 +1,6 @@
 # V5：36 颗原版/newpcb 方案已实施
 
-2026-12-17。已完成原理图、**50×35 mm 两层 PCB**的实际顶面布局布线及可编辑嘉立创EDA专业版工程。36 颗＝34 SMT 顶面＋CN1/U11 两个顶面 THT/混合接口；四个 Ø2.2 NPTH 安装孔另计。单 USB-C 5 V，外置天线 ESP32-S3-WROOM-1U-N4，保留双光耦 OT、RC 复位、RESET/BOOT 和三灯。
+2026-12-17。已完成原理图、**50×35 mm 两层 PCB**的实际顶面布局布线及可编辑嘉立创EDA专业版工程。36 颗＝34 SMT 顶面＋CN1/U11 两个顶面 THT/混合接口；四个 Ø2.2 NPTH 安装孔另计。单 USB-C 5 V，外置天线 ESP32-S3-WROOM-1U-N4，保留双光耦 OT、RC 复位、RESET/BOOT 和三灯。2026-12-19 增加 U8/U1/U2、D1–D4、ZD1–ZD3、LED1–LED3 位号与关键极性标识，见 [丝印检查](checks/silkscreen.json)。
 
 当前 epro2 已修正 `V5_位号` 封装名及同料号 BOM 拆行问题。客户端重新导入后的原理图/PCB 默认 BOM，以及包含器件名称的 BOM，均为 **23 行、36 颗**；C6/C8、U1/U2 等七组同料号正确汇总。封装名与采购映射一致，布局、焊盘和布线保持原样，见 [BOM 与改动边界检查](checks/assembly.json)。修改前原生包和生成器保存在 [备份](history/before-bom-metadata-fix/manifest.json)。尚未执行嘉立创在线复检。
 

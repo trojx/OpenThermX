@@ -2,8 +2,8 @@
   "name": "OTGateway-V5",
   "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
-  "created_at": "2026-12-17 17:17:42",
-  "updated_at": "2026-12-17 17:17:42",
+  "created_at": "2026-12-19 15:45:08",
+  "updated_at": "2026-12-19 15:45:08",
   "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "content": "",
   "archive": false,
@@ -81,7 +81,7 @@
     "panels": {},
     "blockSymbols": {},
     "owner": {
-      "uuid": "/tmp/v5-native-hs6fd99b/",
+      "uuid": "/tmp/v5-native-ct9k3_m_/",
       "username": "",
       "nickname": ""
     }

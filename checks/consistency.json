@@ -19,14 +19,14 @@
     "LINE": 249,
     "VIA": 57,
     "REGION": 8,
-    "FILL": 10,
-    "STRING": 47
+    "FILL": 13,
+    "STRING": 58
   },
-  "native_archive_sha256": "8c44164c1a278da165ff8d2a061c6aba5ce0e7cc845332adc1d86be9a1fa6ddc",
+  "native_archive_sha256": "f01644aaa99a057dbb983515b16c6111624ce9c8d3f0ccf24a548f88c8723d6d",
   "native_recorded_check_matches_package": true,
   "native_assembly": {
     "status": "PASS",
-    "archive_sha256": "8c44164c1a278da165ff8d2a061c6aba5ce0e7cc845332adc1d86be9a1fa6ddc",
+    "archive_sha256": "f01644aaa99a057dbb983515b16c6111624ce9c8d3f0ccf24a548f88c8723d6d",
     "exports": {
       "sch-default": {
         "rows": 23,
@@ -62,25 +62,13 @@
       }
     },
     "change_boundary": {
-      "unchanged_inputs": [
-        "OTGateway.kicad_pcb",
-        "OTGateway.kicad_sch",
-        "OTGateway.kicad_pro",
-        "V5.kicad_sym",
-        "bom-plan.csv",
-        "design/parts.json",
-        "design/placement.json",
-        "tools/footprints.json"
-      ],
-      "native_document_ids_unchanged": true,
-      "native_non_metadata_records_unchanged": true,
-      "changed_records": {
-        "FOOTPRINT/ATTR": 36,
-        "FOOTPRINT/META": 36,
-        "DEVICE/META": 36,
-        "SCH_PAGE/ATTR": 4,
-        "PCB/COMPONENT": 36
-      }
+      "scope": "Additive component-side reference and polarity silkscreen update",
+      "KiCad_baseline_comparison": "PASS: footprints, pads, nets, segments, vias, zones and existing silkscreen drawings unchanged",
+      "added_reference_labels": 11,
+      "existing_LED2_LED3_reference_labels_reused": true,
+      "added_pin1_dots": 3,
+      "native_source_and_client_readback_match_current_KiCad": true,
+      "BOM_and_procurement_identity_unchanged": true
     },
     "online_factory_check_performed": false
   },
@@ -107,10 +95,10 @@
       "LINE": 249,
       "VIA": 57,
       "REGION": 8,
-      "FILL": 10,
-      "STRING": 47
+      "FILL": 13,
+      "STRING": 58
     },
-    "client_persisted_PCB_sha256": "f784c3e7778949333b238bbee1bfdfb4864ccc3aad31e7cd454dc196a4fd5167",
+    "client_persisted_PCB_sha256": "d5c23a4cc14d16d71e915b6863970da2881534a0461f502866c400d26f599bd4",
     "polyline_API_outline_matches_persisted_PCB": false,
     "polyline_API_outline_mm": [
       2.00000108,

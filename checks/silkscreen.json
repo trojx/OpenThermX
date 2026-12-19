@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "board_sha256": "028014376b1a61af9b66fe418e241aa744b08f49f399d60d7086a3311d634c8e",
+  "native_archive_sha256": "f01644aaa99a057dbb983515b16c6111624ce9c8d3f0ccf24a548f88c8723d6d",
+  "native_imported_pcb_sha256": "d5c23a4cc14d16d71e915b6863970da2881534a0461f502866c400d26f599bd4",
+  "reference_labels": [
+    "U8",
+    "U1",
+    "U2",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "ZD1",
+    "ZD2",
+    "ZD3",
+    "LED1",
+    "LED2",
+    "LED3"
+  ],
+  "new_reference_labels": 11,
+  "existing_LED2_LED3_reference_labels_reused": true,
+  "reference_text_height_mm": 0.8,
+  "reference_text_stroke_mm": 0.15,
+  "pin1_marks": {
+    "U8": {
+      "mark": "filled dot",
+      "position_top_left_mm": [
+        18.48,
+        1.32
+      ],
+      "pad1_position_top_left_mm": [
+        18.05,
+        1.85
+      ]
+    },
+    "U1": {
+      "mark": "filled dot",
+      "position_top_left_mm": [
+        34.0,
+        9.2
+      ],
+      "pad1_position_top_left_mm": [
+        31.8,
+        10.23
+      ]
+    },
+    "U2": {
+      "mark": "filled dot",
+      "position_top_left_mm": [
+        43.3,
+        17.9
+      ],
+      "pad1_position_top_left_mm": [
+        41.6,
+        18.97
+      ]
+    }
+  },
+  "cathode_marks": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "ZD1",
+    "ZD2",
+    "ZD3",
+    "LED1",
+    "LED2",
+    "LED3"
+  ],
+  "KiCad_silkscreen_check": "PASS",
+  "KiCad_ERC_violations": 0,
+  "KiCad_DRC_violations": 0,
+  "KiCad_unconnected": 0,
+  "native_format_valid": true,
+  "native_ERC_violations": 0,
+  "native_DRC_violations": 0,
+  "native_ratlines": 0,
+  "native_schematic_and_client_readback_silkscreen": "PASS",
+  "BOM_rows": 23,
+  "BOM_quantity": 36,
+  "copper_placement_and_routing_changed": false,
+  "online_factory_check_performed": false
+}

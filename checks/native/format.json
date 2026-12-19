@@ -2,11 +2,11 @@
   "ok": true,
   "input": {
     "kind": "file",
-    "bytes": 1190784,
-    "records": 3814,
+    "bytes": 1195312,
+    "records": 3828,
     "bom": false,
     "crlf": false,
-    "path": "/tmp/v5-native-hs6fd99b/OTGateway-V5.epru"
+    "path": "/tmp/v5-native-ct9k3_m_/OTGateway-V5.epru"
   },
   "docs": [
     {
@@ -1012,8 +1012,8 @@
       "index": 111,
       "uuid": "e9651d22586b5a9a8ebfa4caedf93cda",
       "docType": "PCB",
-      "records": 876,
-      "atoms": 875,
+      "records": 890,
+      "atoms": 889,
       "deleted": false,
       "startLine": 2936
     },
@@ -1024,7 +1024,7 @@
       "records": 3,
       "atoms": 2,
       "deleted": false,
-      "startLine": 3812
+      "startLine": 3826
     }
   ],
   "summary": {

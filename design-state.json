@@ -125,11 +125,11 @@
     "total_positions": 36
   },
   "input_sha256": {
-    "README.md": "2fdc10fe21c624bb2fab806b03c6560b9fe84d12c23441297faf70bc7a1ceb6d",
+    "README.md": "fc31236c7ab64bd032eefaa7f01ff649f9ae6e3d76836a9d21c0e62652e9ea17",
     "IMPLEMENTATION-HANDOFF.md": "3e64a3bdce3a4b53432bc84a53e388270a871598849002d3f20ebea73ffdd67e",
     "bom-plan.csv": "8961d49644f07aef75cc1460c52527bdcb24a9049cc580a175450c110920f05a",
     "design/parts.json": "26c83e1ea43aa41434a855142f3346f75814f98e1d6f0604a832826ffedc9078",
-    "tools/README.md": "29698a55c31ccea7d9440689619c5da5cb2df7626790a912929676c7b914562a",
+    "tools/README.md": "b2588e0580de06bee866cca180dc4bc92cbcf1f964ba5e9455d8885e4eb7ad15",
     "research/source-baseline/README.md": "d4bf96f1f11759a4ab57683bd29f241d13addbb3ffda1f7819e9efa9832ae834",
     "research/source-baseline/source-evidence.json": "15b9b9ac74e70fcee1fa28ff0c1ab362bb356f898c3ea582b336a513a6f97b19",
     "research/source-baseline/free-fee-matches.json": "4e01543d5506dc77b1b9f1d1960fa0560aa30ec73c5ec4c26a0786daf9844453",
@@ -157,15 +157,16 @@
     "manufacturing_exports": false,
     "uploads_or_orders": false,
     "reports": [
-      "checks/erc.json",
-      "checks/drc.json",
-      "checks/consistency.json",
-      "checks/geometry.json",
-      "checks/native/native.json",
-      "checks/native/geometry.json",
-      "checks/protection.json",
+      "checks/assembly-quality.json",
       "checks/assembly.json",
-      "checks/assembly-quality.json"
+      "checks/consistency.json",
+      "checks/drc.json",
+      "checks/erc.json",
+      "checks/geometry.json",
+      "checks/native/geometry.json",
+      "checks/native/native.json",
+      "checks/protection.json",
+      "checks/silkscreen.json"
     ],
     "native_BOM_export_rows": 23,
     "native_BOM_export_quantity": 36,
@@ -178,7 +179,13 @@
     "native_standard_procurement_packages_checked": true,
     "BOM_regression_tests_passed": 6,
     "online_factory_check_performed": false,
-    "BOM_verification_exports": true
+    "BOM_verification_exports": true,
+    "silkscreen_labels": 13,
+    "silkscreen_pin1_marks": 3,
+    "silkscreen_cathode_marks": 10,
+    "silkscreen_KiCad_native_readback_passed": true,
+    "silkscreen_update_preserved_copper_placement_routing": true,
+    "native_package_sha256": "f01644aaa99a057dbb983515b16c6111624ce9c8d3f0ccf24a548f88c8723d6d"
   },
   "outputs": {
     "KiCad_schematic": "OTGateway.kicad_sch",

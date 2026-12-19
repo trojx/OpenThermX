@@ -2,7 +2,7 @@
   "client": "JLCEDA Pro 4.1.128.eafc08c8",
   "mode": "OFFLINE",
   "network": "bwrap --unshare-all; no network namespace access",
-  "archive_sha256": "8c44164c1a278da165ff8d2a061c6aba5ce0e7cc845332adc1d86be9a1fa6ddc",
+  "archive_sha256": "f01644aaa99a057dbb983515b16c6111624ce9c8d3f0ccf24a548f88c8723d6d",
   "format_ok": true,
   "native_erc": [],
   "native_drc": {
@@ -10,7 +10,7 @@
     "totalCount": 0,
     "failedItems": 0,
     "violations": [],
-    "checkedAt": 1797499111300
+    "checkedAt": 1797666348348
   },
   "ratlines": {
     "items": [],
@@ -65,13 +65,13 @@
   "logical_pins": 137,
   "connected_pins": 108,
   "session_closed": {
-    "sessionId": "85d24718-ce41-41a2-94e2-7ade648d5a24",
+    "sessionId": "35b17206-5648-4e96-9eb4-38b26574092d",
     "status": "closed",
     "headless": true
   },
   "manufacturing_exports": false,
   "client_imported_project_preserved": "checks/native/imported-project",
-  "client_persisted_PCB_sha256": "f784c3e7778949333b238bbee1bfdfb4864ccc3aad31e7cd454dc196a4fd5167",
+  "client_persisted_PCB_sha256": "d5c23a4cc14d16d71e915b6863970da2881534a0461f502866c400d26f599bd4",
   "post_import_geometry_verifier": "tools/verify_consistency.py",
   "post_import_geometry": {
     "component_pads": 148,
@@ -91,10 +91,10 @@
       "LINE": 249,
       "VIA": 57,
       "REGION": 8,
-      "FILL": 10,
-      "STRING": 47
+      "FILL": 13,
+      "STRING": 58
     },
-    "client_persisted_PCB_sha256": "f784c3e7778949333b238bbee1bfdfb4864ccc3aad31e7cd454dc196a4fd5167",
+    "client_persisted_PCB_sha256": "d5c23a4cc14d16d71e915b6863970da2881534a0461f502866c400d26f599bd4",
     "polyline_API_outline_matches_persisted_PCB": false,
     "polyline_API_outline_mm": [
       2.00000108,
